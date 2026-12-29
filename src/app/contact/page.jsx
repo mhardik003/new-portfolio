@@ -42,7 +42,7 @@ export default function Speaking() {
           icon={LinkedInIcon}
         />
         <SocialLink
-          href="https://twitter.com/mhardik003"
+          href="https://twitter.com/snookie_thought"
           target="_blank" // Opens link in a new tab
           aria-label="Follow on X"
           icon={XIcon}

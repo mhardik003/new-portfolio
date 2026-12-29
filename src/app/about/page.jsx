@@ -132,7 +132,7 @@ export default function About() {
               Follow on GitHub
             </SocialLink>
             <SocialLink
-              href="https://twitter.com/mhardik003"
+              href="https://twitter.com/snookie_thought"
               target="_blank" // Opens link in a new tab
               rel="noopener noreferrer" 
               icon={XIcon}

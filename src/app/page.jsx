@@ -417,7 +417,7 @@ export default async function Home() {
               icon={VscGithubAlt}
             />
             <SocialLink
-              href="https://twitter.com/mhardik003"
+              href="https://twitter.com/snookie_thought"
               target="_blank" // Opens link in a new tab
               aria-label="Follow on X"
               icon={SlSocialTwitter}
