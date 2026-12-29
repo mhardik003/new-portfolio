@@ -22,9 +22,6 @@ export function Footer() {
         <div className="border-t border-zinc-100 pb-16 pt-10 dark:border-zinc-700/40">
           <ContainerInner>
             <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
-              <p className="text-sm text-zinc-400 dark:text-zinc-500 text-center sm:text-left">
-                &copy; {new Date().getFullYear()} Hardik Mittal. All rights reserved.
-              </p>
               <p className="text-sm text-zinc-400 dark:text-zinc-500 sm:text-right">
                 Last updated in {lastUpdated}.
               </p>
