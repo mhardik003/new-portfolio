@@ -1,10 +1,8 @@
 import { ArticleLayout } from '@/components/ArticleLayout'
-import HowToWriteCode from './how-to-write-code.jpg'
 
 export const article = {
   author: 'Hardik Mittal',
   date: '2023-12-13',
-  url: 'https://dev.to/mhardik003/how-to-safely-remove-a-linux-distro-from-a-dual-boot-setup-5aeh',
   title: `Safest way to remove a Linux Distro from Dual boot`,
   description: `I tried installing various Linux Distros across years but the only issue I faced was while removing them from the system, I always somehow f*cked my system up leading to grub issues and booting issues. Here, I show the safest way to remove Linux distros from a dual boot setup.`,
 }
@@ -13,3 +11,15 @@ export const metadata = {
   title: article.title,
   description: article.description,
 }
+
+{/* `children` only, never `{...props}`: see the note in ../iiit-blog/page.mdx. */}
+
+export default ({ children }) => (
+  <ArticleLayout article={article}>{children}</ArticleLayout>
+)
+
+- Find the boot order number of the distro using `efibootmgr`
+- Remove the distro from the boot menu using `sudo efibootmgr -b <the number found above> -B`
+- Remove the distro’s efi file. You can find where the EFI file of your distro is located online. Example for Ubuntu it is located in `/boot/efi/EFI/ubuntu/grubx64.efi`
+- After this if you reboot, your system will directly boot into windows.
+- Now you can safely delete the partition that you would have made earlier for ubuntu from Windows without worrying that the PC will crash next time on booting.

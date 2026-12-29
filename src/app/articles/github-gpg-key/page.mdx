@@ -5,10 +5,19 @@ export const article = {
   date: '2023-12-14',
   title: `Tired of entering Github GPG key each time?`,
   description: `Easiest solution to save you from the hassle of copy-pasting your Github GPG each time you make a commit.`,
-  url: 'https://dev.to/mhardik003/tired-of-entering-github-gpg-key-each-time-5hm1',
 }
 
 export const metadata = {
   title: article.title,
   description: article.description,
 }
+
+{/* `children` only, never `{...props}`: see the note in ../iiit-blog/page.mdx. */}
+
+export default ({ children }) => (
+  <ArticleLayout article={article}>{children}</ArticleLayout>
+)
+
+Use `gh auth login`
+
+(May have to install `gh` first using `sudo apt install gh`)

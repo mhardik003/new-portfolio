@@ -1,15 +1,33 @@
 import { ArticleLayout } from '@/components/ArticleLayout'
-import LearningResourcesForWebDevelopers from './learning-resources-for-web-developers.jpg'
 
 export const article = {
   author: 'Hardik Mittal',
   date: '2023-05-23',
   title: `Resources to get started with Computer Vision`,
   description: `Confused about where to start with Machine Learning and Computer Vision from? Here I tell where and how I started my journey and resources for the same.`,
-  url: 'https://dev.to/mhardik003/resources-to-get-started-with-computer-vision-1k6e'
 }
 
 export const metadata = {
   title: article.title,
   description: article.description,
 }
+
+{/* `children` only, never `{...props}`: see the note in ../iiit-blog/page.mdx. */}
+
+export default ({ children }) => (
+  <ArticleLayout article={article}>{children}</ArticleLayout>
+)
+
+[Great resource for resources and pathway related to how to start with Machine Learning](https://sgfin.github.io/learning-resources/)
+
+## Good Courses
+
+- [Andrew Ng Coursera ML basic ML course](https://www.coursera.org/learn/machine-learning) : if you are totally new to machine learning (else you can skip it)
+- [Stanford CS229](https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU) : Haven’t myself done it yet, but looks very cool for those who are just starting with ML in general
+- [3B1B’s series of neural nets](https://youtu.be/aircAruvnKk) : Very helpful for building a strong base and intuition
+- [Stanford CS231n Youtube Course](https://youtube.com/playlist?list=PLC1qU-LWwrF64f4QKQT-Vg5Wr4qEE1Zxk) & [Its website](https://cs231n.github.io/) : Very good resource to start with, clears out the basics of ML in the first few videos along with building an intuition of CV
+
+  **OR**
+
+  [Michigan University’s EECS 498](https://www.youtube.com/watch?v=QytpbYkGxKo) : Almost the similar content but explained in depth and in an easier fashion (*by the same instructor*)
+- [3B1B Convolutions Video](https://youtu.be/KuXjwB4LzSA) : Before starting off the CNN in CS231n, I’d do this first, since it gives you a very good base and intuition of what Convolutions in actual math mean and then go back to 231n since I feel it starts on a bit of coarse note this way.

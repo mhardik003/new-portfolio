@@ -113,7 +113,7 @@ function CertificationsIcon(props) {
 function Article({ article }) {
   return (
     <Card as="article">
-      <Card.Title href={article.url}>
+      <Card.Title href={article.url ?? `/articles/${article.slug}`}>
         {article.title}
       </Card.Title>
       <Card.Eyebrow as="time" dateTime={article.date} decorate>
@@ -445,7 +445,7 @@ export default async function Home() {
             .sort((a, b) => new Date(b.date) - new Date(a.date)) // Sort articles by date in descending order
             .slice(0, 3) // Take the top 3 articles
             .map((article) => (
-              <Article key={article.url} article={article} />
+              <Article key={article.slug} article={article} />
             ))}
           </div>
           <div className="space-y-10 lg:pl-16 xl:pl-24">
