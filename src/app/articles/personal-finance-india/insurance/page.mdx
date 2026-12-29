@@ -5,62 +5,74 @@ export const metadata = {
 
 # 9. Insurance
 
-*What your offer letter's group cover actually gives you, where it stops, and how the three products work.*
+You're at a hospital admission desk, and they ask which room you'd like. Your health policy has a daily limit on room rent. The room you pick costs more than that.
 
----
+<Guess
+  question="Which part of the bill can the insurer cut?"
+  options={['Only the extra room rent', 'The rent, plus surgeon and nursing fees', 'Nothing, if the total is within your cover']}
+  answer={1}
+>
+
+It's called **proportionate deduction**. Go over the room limit and the insurer also scales down costs linked to the room, such as surgeon and nursing fees. Medicines, implants, tests and ICU charges are left out of the cut.
+
+So you can be well within your total cover and still pay part of the surgery yourself. Check the limit before you need it.
+
+</Guess>
+
+You probably already have some insurance through work, and it's easy to stop thinking there. But that cover has limits you haven't been shown, and it usually ends on your last working day. The good news is that filling the gaps is cheapest right now, while you're young and healthy.
 
 <ChapterIndex slug="insurance" />
 
 ## 9.1 What insurance is for
 
-Insurance transfers a low-probability, high-severity financial loss to a pool, in exchange for a certain, small premium. It is not an investment, and products that combine the two generally do both badly.
+Insurance is for the rare event you couldn't pay for yourself. You accept a small, certain cost (the premium) so that a large, unlikely one lands on a shared pool instead of on you.
 
-On life insurance specifically: high expenses, high fees, and punitive exit clauses make bundled life-insurance-plus-investment products a poor long-term investment vehicle. That holds in India, where ULIPs and endowment policies remain heavily sold.
+Early in your career, three risks matter:
 
-**The three risks an early-career engineer is actually exposed to:**
+- **You need expensive medical care, or your family does.** That's **health insurance**, and everyone needs it.
+- **You're disabled and can't earn.** That's **personal accident or disability cover**, for everyone who earns.
+- **You die while people depend on your income.** That's **term life insurance**, and you need it only if someone does depend on you.
 
-| Risk | Product | Who needs it |
+Insurance isn't an investment. Products that combine the two generally do both badly: high expenses, high fees and harsh penalties for leaving. They're still heavily sold in India, so [§9.8](#98-sold-as-insurance-really-an-investment) lists the names to watch for.
+
+## 9.2 What your employer gives you
+
+Most Indian employers provide three group policies. They show up in your CTC as a premium line of roughly ₹8,000–₹25,000 a year.
+
+| Policy | What it does | Typical cover |
 |---|---|---|
-| You die while people depend on your income | **Term life insurance** | Only if someone depends on your income |
-| You or your family incur large medical costs | **Health insurance** | Everyone |
-| You are disabled and can no longer earn | **Personal accident / disability cover** | Everyone earning |
+| **Group medical** (<Term>GMC</Term>, or group mediclaim) | Pays hospital bills | ₹3–10 lakh, shared by the family. Sometimes parents, at extra cost |
+| **Group term life** (<Term>GTLI</Term>) | Pays your family if you die | 1×–5× annual CTC, or a flat ₹25–50 lakh |
+| **Group personal accident** (<Term>GPA</Term>) | Pays for accidental death and disability | 1×–3× annual CTC |
 
----
+You don't pay tax on the premium your employer pays, so this is cover at zero tax cost. Take it.
 
-## 9.2 What your offer letter gives you
-
-Indian employers typically provide three group policies. They appear in your CTC as a premium line of roughly ₹8,000–₹25,000 a year.
-
-| Policy | Common name | Typical cover |
-|---|---|---|
-| **Group Medical Coverage** | GMC / group mediclaim | ₹3–10 lakh family floater; sometimes parents at extra cost |
-| **Group Term Life Insurance** | GTLI | 1×–5× annual CTC, or a flat ₹25–50 lakh |
-| **Group Personal Accident** | GPA | 1×–3× annual CTC for accidental death and disability |
-
-**The employer-paid premium is not a taxable perquisite.** This is genuinely valuable: you receive cover at zero tax cost.
-
-Separately, **EDLI** under the EPF scheme provides your nominee up to **₹7,00,000** if you die in service (see [§7.8](/articles/personal-finance-india/epf-eps-form-11#78-withdrawals-and-advances)).
+There's a fourth you may not know about. Your provident fund (EPF) comes with life cover called <Term>EDLI</Term>, which pays your nominee up to **₹7,00,000** if you die while employed. See [§7.8](/articles/personal-finance-india/epf-eps-form-11#78-withdrawals-and-advances).
 
 ### Where group cover stops
 
-This is the operative point, and it is why group cover is a supplement rather than a plan.
+**It ends when the job ends.** Resign, get laid off or take a career break, and cover usually stops on your last working day. Losing a job and falling ill are often linked, so it can disappear just when you need it.
 
-| Limitation | Consequence |
-|---|---|
-| **It ends when employment ends** | Resignation, termination, layoff, or a career break: cover ceases, usually on the last working day |
-| **It ends when you need it most** | The scenario in which you lose your job is often correlated with the scenario in which you get ill |
-| **The employer can change or withdraw it** | Sum insured, parental inclusion and co-pay terms are renegotiated annually. Many Indian employers reduced parental cover or added co-pays through 2023–25 |
-| **Sums insured are modest** | A ₹5 lakh floater does not cover a serious cardiac or oncology episode in a metro private hospital |
-| **You build no personal claim history** | Continuous coverage under a personal policy is what clears waiting periods and the moratorium ([§9.5](#95-health-insurance)). Years on a group policy do not carry over to a new personal policy, except through specific portability provisions |
-| **Buying later costs more, and may not be possible** | Premiums rise with age, and a condition diagnosed while on group cover becomes a pre-existing disease on any policy you buy afterwards |
+**It may be too small.** A ₹5 lakh policy shared by a family won't cover a serious heart or cancer episode in a private hospital in a metro.
 
-The last row is the one that matters most. **The cheapest and most certain time to buy personal cover is while you are young and healthy, which is precisely when the employer's policy makes it feel unnecessary.**
+**Waiting has a price.** Premiums rise with age. And if you're diagnosed with something while on group cover, it counts as a pre-existing disease on any policy you buy later. You may not be able to buy one at all.
 
----
+**So the cheapest and most certain time to buy your own cover is while you're young and healthy**, which is exactly when the office policy makes it feel unnecessary.
 
-## 9.3 The GST change
+<More title="Two more limits of group cover">
 
-On **3 September 2025** the GST Council exempted individual life and health insurance. Effective **22 September 2025**:
+- **Your employer can change or withdraw it.** The sum insured, cover for parents and your share of each claim are renegotiated every year. Many Indian employers reduced parental cover or added co-pays through 2023–25.
+- **You build no claim history of your own.** Continuous cover under a personal policy is what clears waiting periods and the moratorium ([§9.5](#95-health-insurance)). Years on a group policy don't carry over to a new personal policy, except through specific portability provisions.
+
+</More>
+
+## 9.3 Your own policy got cheaper
+
+If someone quoted you a price before late 2025, it's out of date. On **3 September 2025** the GST Council exempted individual life and health insurance from goods and services tax (GST). From **22 September 2025** the rate on those policies went from 18% to **0%**, which cuts the total price by up to 15%.
+
+Group policies still carry **18%**. So the price gap between cover arranged by your employer and cover you buy yourself has narrowed.
+
+<More title="Which policies the GST change covers">
 
 | Policy type | GST before | GST from 22 Sep 2025 |
 |---|---:|---:|
@@ -68,41 +80,43 @@ On **3 September 2025** the GST Council exempted individual life and health insu
 | **Individual** health insurance: individual, family floater, senior citizen | 18% | **0%** |
 | **Group** insurance: employer-sponsored GMC and GTLI | 18% | **18%** |
 
-Individual policies became up to 18% cheaper. **Group policies did not change.** So the price gap between employer-arranged cover and a personal policy narrowed materially.
-
----
+</More>
 
 ## 9.4 Term life insurance
 
-### What it is
-
-Pure protection. You pay a level premium for a defined term; if you die within it, the nominee receives the sum assured. If you survive the term, nothing is paid and nothing is returned. That absence of a maturity value is what makes it cheap.
+Term insurance is the plain kind. You pay the same premium for a fixed number of years. If you die in that time, the person you named (your nominee) gets the money. If you don't, nothing comes back, and that's why it's cheap.
 
 ### Do you need it?
 
-**Only if someone would suffer financially if your income stopped.** A 24-year-old with no dependants, no home loan and no financial obligation to parents has no economic case for life insurance. The same person at 30 with a spouse, a child and a ₹60 lakh home loan clearly does.
+**Only if someone would struggle financially without your income.**
 
-Life insurance is typically bought at marriage or when planning a child; that is the point at which dependants exist.
+At 24, with no dependants, no home loan and parents who don't rely on you, there's no economic case for it. At 30, with a spouse, a child and a ₹60 lakh home loan, there clearly is. People typically buy it when they marry or plan a child, because that's when someone starts to depend on them.
 
 ### How much
 
-Common benchmarks in India are **10–15× annual income**, with some insurers now arguing for 15–20× given medical and education inflation. Reporting in 2026 suggests ₹1.5 crore is displacing ₹1 crore as the reference figure for urban families.
+The common shortcut in India is **10–15× your annual income**. Some insurers now argue for 15–20×, given medical and education inflation. Reporting in 2026 suggests ₹1.5 crore is displacing ₹1 crore as the reference figure for urban families.
 
-The benchmark is a shortcut for an actual calculation:
+Your own number is better than a shortcut:
 
-```
-Cover needed =   outstanding debts (home loan, education loan, personal loan)
-               + years of income replacement your dependants require
-               + specific future costs (children's education, marriage)
-               − existing assets that could be liquidated
-               − existing cover (group + EDLI)
-```
+1. **Add** your debts: home, education and personal loans.
+2. **Add** the years of income your dependants would need replaced.
+3. **Add** specific future costs, such as children's education or marriage.
+4. **Subtract** assets that could be sold.
+5. **Subtract** cover you already have, including group cover and EDLI.
 
-### Why costs are non-linear
+### Why age matters
 
-The probability of death rises with age, so a 30-year policy is far more than three times the cost of a 10-year policy. Buying young locks a low level premium for the entire term. **Premiums for a healthy non-smoker in their twenties are extremely low relative to the cover**; this is the single cheapest protection available to an Indian engineer.
+The chance of dying rises with age, so a 30-year policy costs far more than three times a 10-year one. Buy young and you lock in a low, level premium for the whole term. For a healthy non-smoker in their twenties, premiums are extremely low relative to the cover. It's the cheapest protection an Indian engineer can buy.
 
-### The forms, and which to avoid
+### Before you sign
+
+**Tell the insurer everything:** medical history, family history, smoking, alcohol, hazardous activities and existing policies. Non-disclosure is the leading cause of rejected claims, and your family would be the ones dealing with it.
+
+The law does put a time limit on this. Under **Section 45 of the Insurance Act, 1938**, an insurer can question a life policy for its first **3 years**, counted from when it starts or is revived. After that it can't be questioned on any ground, fraud included.
+
+<More title="The types of life insurance, and which to avoid">
+
+For pure protection, the answer is level term cover. The costs of the bundled products aren't visible when you're being sold one.
 
 | Type | Structure | Notes |
 |---|---|---|
@@ -113,92 +127,105 @@ The probability of death rises with age, so a 30-year policy is far more than th
 | **ULIP** | Insurance bundled with market-linked investment | High charges, 5-year lock-in; the insurance component is typically small |
 | **Whole life** | Cover to age 99/100 | Expensive; relevant mainly for estate-planning cases |
 
-The conclusion that follows: **for pure protection, term life insurance.** The bundled products' costs are not visible at the point of sale.
+</More>
 
-### Practical points specific to India
+<More title="Claim ratios, add-ons and tax">
 
-- **Disclose everything** on the proposal form: medical history, smoking, alcohol, hazardous activities, family history, and existing policies. Non-disclosure is the leading cause of claim rejection.
-- **Section 45 of the Insurance Act, 1938:** after **3 years** from commencement (or revival), a life policy cannot be repudiated on grounds of misstatement or suppression of fact. Fraud is treated separately.
-- **Claim settlement ratio** is published annually by IRDAI and is worth checking, though it should be read alongside claim *amount* settled and average settlement time.
-- **Riders** (critical illness, accidental death benefit, waiver of premium) add cost; evaluate each against a standalone product.
-- **Section 126 (80D)** covers health, not life. Life insurance premium falls under **Section 123 (formerly 80C)**: **old regime only**.
-- Death benefit received by the nominee is **exempt from tax**. Note that for policies issued after 1 April 2023 with annual premium above ₹5 lakh (₹2.5 lakh for ULIPs), the *maturity* proceeds may be taxable; this does not affect pure term policies, which have no maturity proceeds.
+- **Claim settlement ratio:** the insurance regulator (<Term>IRDAI</Term>) publishes it every year. Check it, but read it alongside the claim *amount* settled and the average settlement time.
+- **Riders:** add-ons such as critical illness, accidental death benefit and waiver of premium cost extra. Compare each with a standalone product.
+- **Tax on premiums:** life insurance premiums fall under **Section 123 (formerly 80C)**, in the **old regime only**. Section 126 (80D) covers health, not life.
+- **Tax on the payout:** a death benefit is **exempt from tax** for the nominee.
+- **Tax at maturity:** if your yearly premiums across policies exceed ₹5 lakh (policies from 1 April 2023), or ₹2.5 lakh for ULIPs (from 1 February 2021), the *maturity* proceeds may be taxable. Pure term policies have no maturity proceeds, so this doesn't affect them.
 
----
+</More>
 
 ## 9.5 Health insurance
 
-The product everybody needs and almost nobody reads.
+This is the one everybody needs and almost nobody reads. Four things decide whether it pays when you're ill.
 
-### The mechanics that determine whether a policy actually pays
+**The room-rent limit.** This is the most damaging clause in Indian health insurance. The cap is often 1%–2% of your cover per day, so on ₹5 lakh that's ₹5,000 to ₹10,000. Go over it and surgeon and nursing fees are scaled down too.
+
+**The waiting periods.** A new policy doesn't cover everything on day one:
+
+- Typically **30 days** before any claim that isn't an accident.
+- Typically **24 months** for specific problems such as hernia, cataract and joint replacement. It varies by insurer.
+- Up to **36 months** for anything diagnosed before the policy starts, called a pre-existing disease (<Term>PED</Term>). That's IRDAI's cap, reduced from 48.
+
+**The sum insured.** This is the most the policy pays in a year. In a private metro hospital, heart, cancer or neurological treatment routinely exceeds ₹10 lakh. If your family shares one amount (a "floater"), one serious claim can use it up for everyone.
+
+**Your share of the bill.** A **co-pay** makes you pay a percentage of every claim. **Sub-limits** cap specific procedures such as cataract, knee replacement or maternity, frequently far below the actual cost.
+
+<More title="The rest of the policy, feature by feature">
 
 | Feature | What it means | What to check |
 |---|---|---|
-| **Sum insured** | Maximum payable per policy year | Metro private hospital costs for cardiac, oncology or neuro episodes routinely exceed ₹10 lakh |
-| **Individual vs family floater** | Floater shares one sum insured across the family | One serious claim can exhaust the floater for everyone |
-| **Room rent limit** | Cap on daily room charges, often 1%–2% of sum insured | **The most damaging clause in Indian health insurance.** If you exceed the limit, *proportionate deduction* applies: the insurer scales down the *entire* bill, not just the room charge |
 | **Co-pay** | A percentage of each claim you bear | Common on senior-citizen and some group policies |
-| **Sub-limits** | Caps on specific procedures: cataract, knee replacement, maternity | Frequently far below actual cost |
-| **Initial waiting period** | Typically 30 days for non-accident claims | Standard |
-| **Specific-ailment waiting period** | Typically 24 months for hernia, cataract, joint replacement, etc. | Varies by insurer |
-| **Pre-existing disease (PED) waiting** | **Capped at 36 months by IRDAI** (reduced from 48) | Anything diagnosed before the policy starts |
 | **Pre- and post-hospitalisation** | Typically 30 and 60 days of related expenses | Covers diagnostics before and follow-up after |
 | **Daycare procedures** | Treatments needing under 24 hours | Should be broadly covered; most modern procedures are daycare |
 | **Restoration / refill** | Sum insured is reinstated after exhaustion | Check whether it applies to the same illness or only a different one |
 | **No-claim bonus** | Sum insured increases each claim-free year | Typically 10%–50% a year up to a cap |
 | **Network hospitals** | Where cashless treatment is available | Check that hospitals near you and near your parents are in-network |
 
-### IRDAI rules currently in force
+</More>
+
+### The rules on your side
+
+Two are useful at the hospital itself. An insurer must decide a request for cashless treatment **within 1 hour** of receiving it. Final approval at discharge must come **within 3 hours** of the hospital's request.
+
+A third rewards starting early. After **60 months** of continuous cover, called the moratorium, the insurer can't contest a claim for non-disclosure or misrepresentation. Proven fraud is still an exception. Permanent exclusions, sub-limits and co-pays that were always in the policy still apply.
+
+<More title="Where these rules come from, and what else they changed">
 
 The **Master Circular on Health Insurance Business dated 29 May 2024** consolidated 55 earlier circulars and reset several core rules. As at August 2026:
 
-- **Cashless pre-authorisation must be decided within 1 hour** of the insurer receiving the request.
-- **Final discharge authorisation within 3 hours** of the hospital's request.
-- **PED waiting period capped at 36 months** (previously up to 48).
-- **Moratorium of 60 months** (reduced from 96): after 60 months of continuous coverage, a claim **cannot be contested on grounds of non-disclosure or misrepresentation**. Proven fraud remains an exception, and the moratorium does **not** override a permanent exclusion, a sub-limit, or a co-pay that was in the policy all along.
-- **No age limit** on the sale of health policies.
-- Policyholders may **port** between insurers, and switch between products of the same insurer, carrying accrued waiting-period credit.
+- The hospital time limits above are in force.
+- The **PED waiting period** is capped at 36 months (previously up to 48).
+- The **moratorium** is 60 months (reduced from 96).
+- There's **no age limit** on the sale of health policies.
+- You can **port** between insurers, or switch between products of the same insurer, and carry your accrued waiting-period credit with you.
 
-### Top-up and super top-up
+</More>
 
-Cheap ways to raise total cover:
+### More cover for less money
 
-| | **Top-up** | **Super top-up** |
+A **top-up** policy starts paying only after a set amount, the deductible. A plain top-up applies that deductible to each claim. A **super top-up** adds up your claims over the policy year, and that difference matters.
+
+Say you have two ₹4 lakh claims in one year:
+
+| | Top-up | Super top-up |
 |---|---|---|
-| Deductible applies to | Each individual claim | **Cumulative claims** in the policy year |
-| Example | ₹5 lakh deductible: a ₹4 lakh claim pays nothing, even twice over | ₹5 lakh deductible: two ₹4 lakh claims aggregate to ₹8 lakh, and ₹3 lakh is paid |
-| Practical | Weaker | **Materially better for the same premium** |
+| ₹5 lakh deductible applies to | Each claim | **All claims in the year, added up** |
+| What it sees | ₹4 lakh, twice | ₹8 lakh |
+| What it pays | Nothing | **₹3 lakh** |
 
-A common structure is a base personal policy plus a super top-up with a deductible set near the base sum insured; total cover rises steeply for a small premium, because the top-up insurer only pays in rare, large events.
+For the same premium, the super top-up is materially better. A common setup is a personal base policy plus a super top-up, with the deductible set near the base cover. Your total rises steeply for a small premium, because the second policy pays only for rare, large events.
 
-### Parents
+### Your parents
 
-Parental cover is where Indian household health economics differs most from the US model.
+**Start their waiting-period clock early.** A 36-month wait that begins at 58 is over at 61. Begin at 68 and it's over at 71.
 
-- Employer group policies often include parents, sometimes at employee cost, and terms are renegotiated annually.
-- Buying a separate senior-citizen policy for parents is markedly more expensive and involves longer PED waiting periods and higher co-pays.
-- **The waiting-period clock is the reason to buy early.** A 36-month PED wait started at 58 completes at 61. Started at 68, it completes at 71.
+Employer policies often include parents, sometimes at your cost, but the terms are renegotiated every year. A separate senior-citizen policy is markedly more expensive, with longer waits for pre-existing conditions and higher co-pays.
 
----
+## 9.6 If you couldn't work
 
-## 9.6 Personal accident and disability cover
-
-Underweighted relative to its importance. **Disability is financially worse than death** for an earning individual: income stops and expenses rise simultaneously.
+For someone who earns, **disability is financially worse than death**: the income stops and the expenses rise at the same time. It still gets far less attention than life cover.
 
 A personal accident policy typically covers:
 
-- **Accidental death**
-- **Permanent total disablement**
-- **Permanent partial disablement**, on a scheduled percentage basis
-- **Temporary total disablement**: a weekly benefit while unable to work, in some policies
+- **accidental death**
+- **permanent total disablement**
+- **permanent partial disablement**, paid as a percentage from a schedule
+- **temporary total disablement**, a weekly benefit while you can't work, in some policies
 
-Employer GPA cover is common but ends with employment. Standalone personal accident cover is inexpensive relative to the sum insured.
+Your employer's version is common, but it ends with the job. Buying your own is inexpensive for the amount it covers.
 
----
+## 9.7 The tax deduction on health insurance
 
-## 9.7 Section 126: tax deduction on health insurance
+You can deduct health premiums under **Section 126 (formerly 80D)**, but in the **old regime only**. It's **₹25,000** a year for you, your spouse and dependent children, plus another **₹25,000** for your parents. Each limit becomes ₹50,000 with senior citizens involved, so the most you can claim is **₹1,00,000**.
 
-**Old regime only.** Formerly Section 80D.
+On the new regime there's no deduction. You're buying it for the cover, which is the right reason anyway.
+
+<More title="Section 126 limits, and the health check-up">
 
 | Premium paid for | Deduction limit |
 |---|---:|
@@ -208,28 +235,40 @@ Employer GPA cover is common but ends with employment. Standalone personal accid
 | Parents: senior citizens (60+) | Additional ₹50,000 |
 | **Maximum combined** | **₹1,00,000** |
 
-**Preventive health check-up:** up to **₹5,000**, **within** the above limits, not in addition. Uniquely, this component may be paid in cash; all other premiums must be paid by non-cash means to qualify.
+**Preventive health check-up:** up to **₹5,000**, **within** the limits above, not in addition. This part may be paid in cash. All other premiums must be paid by non-cash means to qualify.
 
-**Not available in the new regime.** For an engineer on the new regime, health insurance is bought for cover, not for deduction (which is the correct reason to buy it in any case).
+</More>
 
----
+## 9.8 Sold as insurance, really an investment
 
-## 9.8 What is not insurance
+Sooner or later, someone will offer you a policy that also "grows your money". It'll usually be one of these:
 
-Products routinely sold to young Indian engineers as insurance that are principally investment products with an insurance wrapper:
+- **Unit Linked Insurance Plan (<Term>ULIP</Term>):** a market-linked investment with a small life cover attached. Your money is locked in for five years. The charges (premium allocation, policy administration, fund management, mortality) are hard to compare with a mutual fund's single expense ratio.
+- **Endowment and money-back policies:** low cover, low return, a long commitment and harsh penalties for leaving early.
+- **Guaranteed return plans:** the guarantee is typically 5%–6% a year over a long horizon. That's comparable to a fixed deposit, but far harder to get out of.
+- **Child plans:** an endowment policy with a marketing story attached.
 
-- **ULIP**: Unit Linked Insurance Plan. Market-linked investment with a small life cover attached. Five-year lock-in, and charges (premium allocation, policy administration, fund management, mortality) that are hard to compare with a mutual fund's single expense ratio.
-- **Endowment and money-back policies**: low cover, low return, long commitment, punitive early surrender values.
-- **Guaranteed return plans**: the "guarantee" is typically an internal rate of return in the 5%–6% range over a long horizon, comparable to a fixed deposit but far less liquid.
-- **Child plans**: an endowment policy with a marketing narrative attached.
+None of these are frauds. They're expensive, hard to exit and hard to see through. Term insurance plus a separate investment keeps the two jobs apart, and you can judge each one on its own.
 
-None of these are frauds; they are simply expensive, illiquid, and opaque relative to the alternative of *term insurance plus a separate investment*. That separation is the whole point.
+## 9.9 What to do next
 
----
+<OneThing
+  title="Ask HR what your health cover leaves out"
+  message={`Hi, could you help me with a few details of our group health policy?
 
-## 9.9 Checklist
+1. What is the sum insured, and are my parents covered?
+2. Is there a room rent limit, a co-pay or any sub-limits?
+3. Are pre-existing diseases covered from day one?
+4. On my last working day, what happens to the health, life and accident policies? Can I port the health cover to a personal policy?
 
-- [ ] Find the actual **sum insured** on your employer's GMC, and whether parents are covered
+Could you also share the policy document?`}
+>
+  The answers tell you how big the gap is, and whether you need a personal policy to fill it.
+</OneThing>
+
+<More title="The full checklist">
+
+- [ ] Find the actual **sum insured** on your employer's group health policy, and whether parents are covered
 - [ ] Check the **room rent limit** on the group policy; proportionate deduction is where group cover most often disappoints
 - [ ] Establish what happens to all three group policies **on your last working day**
 - [ ] Decide whether anyone depends on your income; if so, size **term cover** and buy it while young
@@ -237,4 +276,8 @@ None of these are frauds; they are simply expensive, illiquid, and opaque relati
 - [ ] Check whether **personal accident cover** exists outside the employer policy
 - [ ] **Nominate** on every policy, including the employer's
 - [ ] Disclose medical history completely on every proposal form
-- [ ] If on the **old regime**, confirm Section 126 (80D) is claimed; if on the **new regime**, note that it is not available and buy on cover, not tax
+- [ ] If on the **old regime**, confirm Section 126 (80D) is claimed; if on the **new regime**, it isn't available, so buy on cover, not tax
+
+</More>
+
+Insurance handles the big, rare bills. [Chapter 10](/articles/personal-finance-india/credit-cards-cibil) is about a small one that comes every month, and what happens if you pay slightly less than all of it.

@@ -5,192 +5,233 @@ export const metadata = {
 
 # 3. Equity Compensation
 
-*ESOPs, RSUs and ESPPs, and how Indian tax law treats each of them.*
+You hold 1,000 vested stock options in a startup that isn't on any stock exchange. Each one lets you buy a share for ₹100. The shares are now valued at ₹600, and you decide to buy all of them.
 
----
+<Guess
+  question="You're in the 30% tax slab. How much cash do you need to find?"
+  options={['₹1 lakh, the price of the shares', 'About ₹2.5 lakh', 'About ₹1.5 lakh, once you sell']}
+  answer={1}
+>
+
+You pay **₹1 lakh** for the shares. Then you owe tax on the ₹5 lakh discount as if it were salary: **₹1.5 lakh**, before surcharge and cess.
+
+You haven't sold anything, and you may not be able to. Some start-up employees can [postpone the tax](#35-the-start-up-deferral), but the conditions are narrow.
+
+</Guess>
+
+Shares from your employer can be worth a lot. They can also hand you a bill before they hand you any money, and the rules depend on which kind you hold and where the company is listed. It's worth knowing yours before a vesting date, a resignation or a tax return forces the question.
 
 <ChapterIndex slug="equity-compensation" />
 
-## 3.1 What equity is
+## 3.1 What you actually own
 
-A share is a unit of ownership. Your fraction of a company is:
+A share is a slice of the company. To know how big your slice is, divide your shares by **all** the shares, including options and convertible investments that haven't become shares yet. That total is called **fully diluted**.
 
-```
-(shares you own) / (total shares outstanding, fully diluted)
-```
+If someone quotes you a percentage of issued shares only, the number is larger and less honest.
 
-"Fully diluted" matters: it includes options and convertible instruments not yet exercised. A percentage quoted against issued shares only is a larger, and less honest, number.
+Your slice also isn't the same kind as an investor's. You get **common** (or equity) shares. Investors in private companies hold **preference** shares, which usually get paid first when the company is sold.
 
-Private companies have **multiple share classes**. Employees receive *common* (or *equity*) shares; investors hold *preference* shares carrying liquidation preferences, anti-dilution rights and other terms that sit ahead of you in a payout waterfall. Two consequences:
+Say those investors are owed the first ₹500 crore, their **liquidation preference**. If the company sells for ₹500 crore or less, the common shares are worth nothing. So you can't judge private-company equity without knowing how much was raised, and on what terms.
 
-- Common stock is valued at a discount to preference stock while a company is private. That discount disappears at IPO.
-- You cannot evaluate private-company equity without knowing how much has been raised and on what terms. A ₹500 crore liquidation preference stack means the common shares are worth nothing below a ₹500 crore exit.
+<More title="Preference terms, the common-share discount and dilution">
 
-**Dilution:** future financing rounds issue new shares, so your percentage falls. Your *value* may rise anyway if the price per share rises faster than the dilution. Both facts are true simultaneously and neither on its own tells you anything.
+- **Preference shares** can also carry anti-dilution rights and other terms that sit ahead of you in the order of payment.
+- **Common shares are valued at a discount** to preference shares while a company is private. That discount disappears when the company lists on a stock exchange (its IPO).
+- **Dilution:** later funding rounds issue new shares, so your percentage falls. Your value can still rise, if the price per share grows faster than the dilution. Neither fact tells you much without the other.
 
----
+</More>
 
-## 3.2 The three instruments
+## 3.2 Options, RSUs and ESPPs
+
+Your grant letter will use one of three names.
+
+- **Stock options (<Term id="ESOP">ESOPs</Term>)** give you the right to buy shares later at a fixed price. If the shares fall below that price, the options are worthless. Common at unlisted Indian companies and startups.
+- **Restricted stock units (<Term id="RSU">RSUs</Term>)** are a promise to give you shares. You pay nothing. Common at listed companies, especially the foreign parents of Indian offices.
+- **A share purchase plan (<Term>ESPP</Term>)** lets you buy shares at a discount through payroll. Common at listed companies, mostly with US parents.
+
+Usually the shares become yours over **4 years**, which is called **vesting**. Nothing vests in the first year. After that, a little vests every month or quarter.
+
+The expensive clause is what happens to options when you leave. You commonly get **90 days** to buy the shares or lose them. That means finding the purchase price *and* the tax in cash, for shares you may not be able to sell.
+
+<More title="Compare all three side by side">
 
 | | **ESOP** (stock option) | **RSU** (restricted stock unit) | **ESPP** (share purchase plan) |
 |---|---|---|---|
 | What you get | The *right to buy* shares at a fixed price | A *promise to deliver* shares | The right to *buy at a discount* |
-| Exercise price | Yes, set at FMV on grant date | None | Usually 85% of the lower of two reference prices ("lookback") |
+| Price you pay (exercise price) | Fixed at fair market value on the grant date | None | Usually 85% of the lower of two reference prices ("lookback") |
 | You pay cash? | Yes, to exercise | No | Yes, via payroll deduction |
 | Can be worthless | Yes, if share price falls below exercise price | Only if price reaches zero | Rarely, given the discount |
-| Typical issuer | Unlisted Indian companies and startups | Listed companies, especially foreign parents of GCCs | Listed companies, mostly US parents |
+| Typical issuer | Unlisted Indian companies and startups | Listed companies, especially foreign parents of <Term id="GCC">GCCs</Term> | Listed companies, mostly US parents |
 | Typical ratio | You get ~3× as many options as RSUs for equivalent grant value | n/a | n/a |
 | Taxed when | **Exercise** | **Vesting / allotment** | **Purchase** |
 
-**Vesting** is standard across all three: typically **4 years with a 1-year cliff**, vesting monthly or quarterly thereafter. Nothing vests before the cliff.
+</More>
 
-**Grant date** is when the board approves the grant. **Vesting start date** is usually your first day. The two differ, and the exercise price is set at fair market value on the *grant* date.
+<More title="The dates in your grant letter">
 
-**Expiration:** ESOPs typically expire 7–10 years from grant, but leaving the company triggers a much shorter window, commonly **90 days** to exercise or forfeit. This is the single most expensive clause in most Indian ESOP agreements, because it forces you to fund the exercise price *and* the perquisite tax in cash, on illiquid shares you cannot sell.
+- **Grant date:** when the board approves the grant. An option's exercise price is set at fair market value on this date.
+- **Vesting start date:** usually your first day, so it can differ from the grant date.
+- **Cliff:** the first year, when nothing vests.
+- **Expiry:** typically 7–10 years from grant for options, but leaving the company triggers the much shorter window above.
 
----
+</More>
 
-## 3.3 Taxation: the two-point model
+## 3.3 You're taxed twice, on different gains
 
-Indian law taxes equity compensation **twice, at two different points, under two different heads**.
+**First, when you get the shares.** The discount counts as salary (a **perquisite**, in tax language). It's the shares' fair market value (<Term>FMV</Term>) that day, minus whatever you paid, taxed at your slab rate. Your employer collects it as <Term>TDS</Term>, under Section 392 (formerly 192).
 
-```
-POINT 1: at exercise (ESOP) or vesting/allotment (RSU)
-   Taxed as: SALARY PERQUISITE
-   Amount:   (FMV on that date − amount you paid) × number of shares
-   Rate:     your income tax slab
-   Collected via: TDS by your employer under Section 392 (formerly 192)
+**Then, when you sell.** Only the growth since that day is taxed, as a **capital gain**. The value you already paid tax on becomes your cost, so the same rupee isn't taxed twice (the rule formerly at Section 49(2AA)).
 
-POINT 2: at sale
-   Taxed as: CAPITAL GAINS
-   Amount:   Sale price − FMV on the date used at Point 1
-   Rate:     depends on listed/unlisted and holding period
-```
+How the first bill feels depends on what you hold:
 
-The cost basis rule prevents the same gain being taxed twice: the FMV already taxed as perquisite becomes your cost of acquisition for capital gains (the rule formerly at Section 49(2AA)).
+- **RSUs:** you paid nothing, so the full value is taxed. Employers almost always sell some of the shares to cover it and give you the rest, which is called **sell-to-cover**.
+- **Options:** the tax is due when you **exercise**, meaning when you buy the shares. No cash comes in. If the shares are unlisted, there may be nobody to sell them to.
+- **ESPPs:** you're taxed on the discount when you buy.
 
-### Point 1 in practice
+### The second bill depends on where the shares are listed
 
-**RSUs** have no exercise price, so the entire FMV on the vesting/allotment date is a perquisite. Employers almost always **sell-to-cover**: they sell a portion of the vesting shares to fund the TDS and deliver the rest.
+These are the rates for the financial year 2026-27.
 
-**ESOPs** require you to actively exercise and pay the exercise price. At that moment you owe slab-rate tax on the spread, in cash, even though you have received no cash. For unlisted shares this is the classic trap.
-
-**ESPPs** are taxed on the discount at purchase: the difference between FMV and your discounted purchase price.
-
-### FMV determination
-
-| Share type | FMV for perquisite purposes |
-|---|---|
-| Listed on a recognised Indian stock exchange | Average of opening and closing price on the exercise/vest date |
-| Unlisted Indian company | Merchant banker valuation as on a date within 180 days prior |
-| Listed on a foreign exchange | Market price on that exchange, converted to INR at the prescribed rate |
-
-### Point 2 in practice: capital gains, FY 2026-27
-
-| Asset | Holding period for long-term | Short-term rate | Long-term rate |
+| What you sell | Long-term after | Short-term rate | Long-term rate |
 |---|---|---|---|
-| **Indian listed shares** (with STT) | > 12 months | **20%** | **12.5%** on gains above ₹1.25 lakh per year |
+| **Indian listed shares** (with <Term>STT</Term> paid) | > 12 months | **20%** | **12.5%** on gains above ₹1.25 lakh per year |
 | **Unlisted shares** (Indian private company) | > 24 months | Slab rate | **12.5%**, no indexation |
 | **Foreign listed shares** (US parent RSUs) | > 24 months | Slab rate | **12.5%**, no indexation |
 
-**The asymmetry that catches GCC employees:** RSUs in a US-listed parent are treated as **unlisted** for Indian holding-period purposes, because they are not listed on a *recognised Indian* stock exchange. You need **24 months**, not 12, to reach long-term treatment, and short-term gains are taxed at your **slab rate** (up to 30% plus surcharge and cess), not at 20%.
+The last row catches people. Your American parent may be on every stock ticker in the world, but India treats its shares as **unlisted**, because they're not on a *recognised Indian* exchange. You need **24 months** to reach the long-term rate. Sell sooner and the gain is taxed at your slab rate, up to 30% plus surcharge and cess.
 
----
+### Check this: how your foreign shares are valued
+
+For shares that aren't on a recognised Indian exchange, the rule asks for a valuation by a merchant banker, as if they were unlisted. Many payrolls use the market price instead, and we found no official ruling that allows it. If you hold these, ask payroll which one it uses.
+
+<More title="How fair market value is set for each type of share">
+
+| Share type | Value used for the salary tax |
+|---|---|
+| Listed on a recognised Indian stock exchange | Average of opening and closing price on the exercise/vest date |
+| Unlisted Indian company | Merchant banker valuation as on a date within 180 days prior |
+| Listed only on a foreign exchange | Merchant banker valuation, as for unlisted shares. Many payrolls use the market price instead |
+
+</More>
 
 ## 3.4 Foreign shares: the compliance layer
 
-If you hold shares in a foreign company at any point during the year (which describes most GCC employees), additional obligations attach.
+If you held even one share of a foreign company during the year, you have to tell the tax department. That covers most people at a foreign company's Indian office.
 
-### Schedule FA
-Foreign assets must be disclosed in **Schedule FA** of your income tax return, **regardless of value**. There is no de-minimis threshold. This requires filing **ITR-2** or **ITR-3**; you cannot use ITR-1.
+You do it in **Schedule FA**, a section of your tax return, **whatever the shares are worth**. There's no minimum. You'll need the **ITR-2** or **ITR-3** form, because the simple ITR-1 doesn't allow it.
 
-Non-disclosure is not treated as a minor omission. The Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 provides for a flat penalty of ₹10 lakh for failure to disclose foreign assets, independent of the tax involved. In practice, the department has run large-scale matching exercises against foreign-reported data and issued notices to salaried RSU holders.
+The penalty for not disclosing foreign assets can be **₹10 lakh**. Since October 2024 it doesn't apply if your foreign assets, other than property, total **₹20 lakh or less**. You still have to disclose them. The department has matched returns against foreign data on a large scale and sent notices to salaried people with RSUs.
 
-**What to disclose:** the shares themselves, any foreign bank or brokerage account (E*TRADE, Morgan Stanley, Fidelity, Schwab), peak balance during the period, and dividends received.
+**Dividends are taxed here too**, at your slab rate. The US takes its share first: 25% if you've filed Form W-8BEN with your broker, 30% if you haven't. You can claim that tax back as a credit in India, but only if you file **Form 44** *before* your return.
 
-**Calendar mismatch:** Schedule FA reports on a *calendar year* basis for most items while your return covers the *tax year* (April–March). Read the schedule's instructions rather than assuming.
+<More title="What to put in Schedule FA">
 
-### Dividends
-Dividends on foreign shares are taxable in India as income from other sources at your slab rate. The US withholds tax at 25% on dividends paid to Indian residents under the India–US treaty (reduced from the statutory 30% by filing Form W-8BEN with your broker). You may claim **foreign tax credit** for the withheld amount by filing **Form 67** before filing your return.
+- The shares themselves
+- Any foreign bank or brokerage account (E*TRADE, Morgan Stanley, Fidelity, Schwab)
+- The peak balance during the period
+- Dividends received
 
-### Repatriation
-Sale proceeds must be repatriated in accordance with FEMA. The Liberalised Remittance Scheme cap of USD 250,000 per financial year applies to *outward* remittance; bringing proceeds home is not constrained by it. TCS on outward remittance under LRS was reduced to a flat **2%** for most categories from 1 April 2026.
+**Watch the dates.** Schedule FA uses the *calendar year* for most items, while your return covers the *tax year* (April–March). Read the schedule's instructions rather than assuming.
 
----
+The penalty comes from the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015.
+
+</More>
+
+<More title="Dividends, tax credits and moving the money">
+
+- **Dividends** count as income from other sources. The 25% US rate comes from the India–US treaty; 30% is the statutory rate.
+- **Foreign tax credit:** Form 44 was formerly Form 67. A chartered accountant must certify it if the foreign tax is ₹1 lakh or more.
+- **Bringing sale money home** has to follow <Term>FEMA</Term>. The USD 250,000 a year cap under the Liberalised Remittance Scheme (<Term>LRS</Term>) applies to money going *out*, so it doesn't limit this.
+- **Sending money out** can attract tax collected upfront (<Term>TCS</Term>): **2%** above ₹10 lakh for education and medical costs, 2% from the first rupee for tour packages, and **20%** above ₹10 lakh for investments and everything else.
+
+</More>
 
 ## 3.5 The start-up deferral
 
-Employees of **DPIIT-recognised eligible start-ups** may defer payment of the perquisite tax on ESOPs. The deferral runs to the earliest of:
+Some start-up employees can postpone that first tax bill on their options. It then falls due at the **earliest** of these:
 
-- **48 months** from the end of the tax year in which the option was exercised, or
-- the date you **sell** the shares, or
-- the date you **leave** the company.
+- **60 months** after the end of the tax year in which you were allotted the shares (it was 48 months under the old Act)
+- the date you **sell** the shares
+- the date you **leave** the company
 
-This addresses the cash-flow problem directly: tax on illiquid shares becomes payable when liquidity arrives, or after four years, whichever is first. The employer must deduct and deposit the tax within 14 days of the earliest trigger.
+Look at the last one. Resigning can bring the whole bill forward, whether or not you can sell. Your employer has to deduct and deposit the tax within 14 days of the first trigger.
 
-The eligibility criteria are narrow. Confirm DPIIT recognition and the specific eligibility certificate before assuming it applies.
-
----
+It only covers eligible start-ups recognised by <Term>DPIIT</Term>, and the conditions are narrow. Ask to confirm both the recognition and the specific eligibility certificate before you count on it.
 
 ## 3.6 What happens when you leave
 
-The clause structure that matters most, and the one least often read at signing.
+Unvested shares are normally gone the day you leave. That's why they vest over four years.
+
+So the date on your resignation matters. If you quit two weeks before a vesting date, you can forfeit shares worth several lakh rupees. **Check your next four vesting dates before you resign.** Notice usually counts towards vesting if you're still on the rolls, and that alone can be worth a whole tranche.
+
+For options that have vested, find out how long you have to buy. The usual answer is 90 days. Some companies offer 5–10 years, which is a very different deal.
+
+<More title="Six questions to ask about leaving">
 
 | Question | Typical answer | Why it matters |
 |---|---|---|
-| What happens to **unvested** equity? | Forfeited | This is the retention mechanism; it is why equity vests over four years |
-| How long to exercise **vested** ESOPs? | **90 days** | Requires cash for both exercise price and perquisite tax, on shares you cannot sell |
+| What happens to **unvested** equity? | Forfeited | This is the retention mechanism |
+| How long to exercise **vested** ESOPs? | **90 days** | Requires cash for both exercise price and the salary tax, on shares you may not be able to sell |
 | Are there **extended exercise windows**? | Some companies offer 5–10 years | Increasingly common at Indian startups; ask explicitly, it is a material term |
-| Is there a **buyback or secondary** programme? | Company-specific | The only realistic liquidity for unlisted ESOPs before an exit |
+| Is there a **buyback or secondary** programme? | Company-specific | The only realistic way to sell unlisted ESOPs before the company is sold or listed |
 | Are RSUs accelerated on **change of control**? | Sometimes, single or double trigger | Read the plan document, not the grant letter |
 | Does a **notice period** count toward vesting? | Usually yes, if you remain on the rolls | Can be worth an entire vesting tranche; check the date |
 
-**A recurring and expensive pattern:** an engineer resigns two weeks before a vesting date, forfeits a tranche worth several lakh rupees, and discovers it afterwards. Before resigning, pull your vesting schedule and check the next four dates.
-
----
+</More>
 
 ## 3.7 Concentration risk
 
-An engineer at a listed technology company frequently holds a position where:
+Your salary depends on your employer. So do your vested shares, your unvested shares and, partly, how attractive you look to the next company. If things go badly there, all four can suffer together.
 
-- Their **salary** depends on the company
-- Their **vested equity** depends on the company
-- Their **unvested equity** depends on the company
-- Their **next job's marketability** depends partly on the company
+Nobody chooses this. It builds up by itself, and it takes a decision to undo. [Chapter 12](/articles/personal-finance-india/investing#128-portfolio-construction) makes the general case for spreading your money out.
 
-That is four correlated exposures to one entity. The general case for diversification is in [§12.8](/articles/personal-finance-india/investing#128-portfolio-construction); the specific application here is that equity compensation creates concentration automatically, and it takes a deliberate decision to unwind it.
+**If you hold RSUs in a listed company**, you've already paid salary tax on their full value at vesting. Sell that day and there's almost no further gain to tax. So keeping them is the same decision as buying the stock at today's price. Would you?
 
-The mechanics of unwinding differ by instrument:
+**If you hold shares in an unlisted company**, you usually can't fix this until there's a chance to sell. Keep it in mind when you invest everything else.
 
-- **RSUs** are already taxed as salary at vest. Selling immediately on vest realises zero additional capital gain: the sale price equals the cost basis, subject to small movements. Holding is therefore an active decision to buy the stock at that price.
-- **ESOPs in an unlisted company** cannot be unwound. The concentration is structural until a liquidity event.
+**You may not be free to sell whenever you like.** If you have price-sensitive information that isn't public, insider trading rules apply. Listed companies also close trading around their results, and may need to approve your sale first. Check before you plan around the money.
 
-**Insider trading and trading windows:** if you have access to unpublished price-sensitive information, SEBI's Prohibition of Insider Trading Regulations, 2015 apply. Listed companies operate closed trading windows around results, maintain designated-person lists, and often require pre-clearance above a threshold. This constrains *when* you can sell, which is worth knowing before you plan around a sale.
+<More title="The insider trading rules">
 
----
+The law is the Prohibition of Insider Trading Regulations, 2015, from <Term>SEBI</Term>. Listed companies operate closed trading windows around results, maintain lists of designated persons, and often require pre-clearance above a threshold.
+
+</More>
 
 ## 3.8 Valuing an offer that includes equity
 
-A framework, not a recommendation:
+**Listed-company RSUs are the easy case.** Divide the grant by the number of years it vests over, then take off tax. For most engineers at these levels, that's roughly 30% plus cess. The price will move, but at least there is one.
 
-**For listed-company RSUs:**
-```
-Annual equity value ≈ (grant value) / (vesting years)
-```
-This is reasonably reliable. The share price will move, but the grant is denominated in a liquid, observable asset. Apply your marginal tax rate to get the post-tax figure; for most engineers at these levels, roughly 30% plus cess.
+**Unlisted options are a guess with a formula around it:**
 
-**For unlisted-company ESOPs:**
 ```
-Annual equity value = number of options × (plausible exit price − exercise price) / vesting years × P(exit)
+(number of options × (exit price − exercise price) ÷ vesting years) × chance of an exit
 ```
-Every term on the right is uncertain and the last one is usually far below 1. The honest treatment is to value it at a range, treat the low end as zero, and decide whether the offer works on cash alone.
 
-Questions that make the range narrower:
+You don't know the exit price, and the chance of an exit is usually far below 1. So work out a range and treat the low end as zero. Then ask whether you'd take the job on the cash alone.
+
+<More title="Six questions that narrow the range">
+
 1. Total shares outstanding, fully diluted
-2. Last round valuation, date, and whether it was a down round
-3. Total liquidation preference stack ahead of common
+2. Last round valuation, date, and whether it was a down round (priced below the one before)
+3. Total liquidation preference ahead of common shares
 4. Exercise price and expiry
-5. Post-termination exercise window
+5. How long you have to exercise after leaving
 6. Whether any secondary sale or buyback has ever occurred, and at what price
 
-A company that will not answer (1) and (2) is asking you to accept an unpriced instrument.
+</More>
+
+If a company won't answer the first two, total shares and last valuation, it's asking you to accept something without a price on it.
+
+<OneThing
+  title="Find out what happens to your shares if you leave"
+  message={`Hi, could you help me with a few questions about my equity grant?
+
+1. Could you share my full vesting schedule, and the plan document?
+2. If I ever left, how long would I have to exercise vested options?
+3. Do shares keep vesting during the notice period?
+4. Has the company run a buyback or secondary sale, and is another planned?`}
+>
+  Ask while you're settled in the job, well before the answer is urgent. Already have the plan document? Look for the exercise window and your next four vesting dates.
+</OneThing>
+
+That's the part of your pay that might be worth something one day. Next is the part that gets taxed this month: [chapter 4](/articles/personal-finance-india/tax-regimes) helps you choose between the two tax regimes.

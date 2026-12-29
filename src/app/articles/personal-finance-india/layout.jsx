@@ -21,7 +21,14 @@ export default function PersonalFinanceLayout({ children }) {
           title="Personal Finance for Engineers in India"
         />
         <div className="min-w-0">
-          <Prose data-mdx-content>{children}</Prose>
+          {/* The shared prose theme bleeds `hr` 3rem past the column at `lg`,
+              which here runs it through the sidebar's border. */}
+          <Prose
+            data-mdx-content
+            className="lg:[&_hr]:mx-0 [&_hr]:my-12"
+          >
+            {children}
+          </Prose>
           <ChapterPager chapters={chapters} />
         </div>
       </div>

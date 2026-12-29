@@ -5,17 +5,42 @@ export const metadata = {
 
 # 1. First Principles
 
-*The mechanics that hold regardless of jurisdiction, with Indian numbers substituted.*
+Say you invest ₹20,000 a month from age 25 to 35, then never add another rupee. Your friend spends those ten years enjoying the money, starts at 35, and invests ₹20,000 a month all the way to 65.
 
----
+<Guess
+  question="You both earn 12% a year. Who has more at 65?"
+  options={['Your friend, easily', 'You, by more than double', 'You end up about level']}
+  answer={1}
+>
+
+You put in **₹24 lakh** and finish with roughly **₹16.7 crore**. Your friend puts in **₹72 lakh** and finishes with roughly **₹7.1 crore**.
+
+That's three times the money for under half the result. Your early rupees had 30 more years to grow, and no later effort made up for that.
+
+Both totals are in the rupees of forty years from now, which will buy far less than today's. Look at the gap between them, not the size.
+
+</Guess>
+
+Nothing in this chapter depends on this year's tax rules. It covers how money grows, how debt grows, how much cash to keep within reach, and why sensible people still get it wrong. Every later chapter leans on it.
 
 <ChapterIndex slug="first-principles" />
 
 ## 1.1 Compounding
 
-A ₹20,000 monthly SIP for 20 years at 12% turns **₹48 lakh of contributions into roughly ₹2.00 crore**. The same ₹48 lakh contributed at 8.25% produces roughly **₹1.22 crore**. Same money in, same discipline, ₹78 lakh of difference, arising entirely from the rate.
+Compounding means your returns start earning returns of their own. Two things decide how far that goes: time and the rate.
 
-That is compounding, and it is the mechanism by which every other decision in this document either helps or hurts you. It is worth stating precisely rather than rhetorically.
+Time first, because it starts out dull. At 12% a year, every rupee you invest becomes about three after ten years. Leave it for twenty and it's nearly ten. Leave it for thirty and it's about thirty. The third decade adds more than the first two put together, and you did nothing extra to earn it.
+
+The rate matters for the same reason. Put ₹20,000 a month into a mutual fund through an automatic monthly investment (a <Term>SIP</Term>). Do it for 20 years and you've contributed **₹48 lakh**:
+
+- At 8.25%, it becomes roughly **₹1.22 crore**.
+- At 12%, it becomes roughly **₹2.00 crore**.
+
+The same money, with the same discipline, ends **₹78 lakh** apart. The rate did all of that.
+
+The 12% is a long-run anchor for Indian shares, not a promise. The Nifty 50 Total Return Index, which tracks 50 large companies and counts their dividends, returned **12.44%** a year over the 20 years to 27 February 2026. It has also spent multi-year stretches below zero.
+
+<More title="The formula, and what Indian rates turn one rupee into">
 
 If a sum grows at rate *r* per period for *n* periods, its multiple is:
 
@@ -23,11 +48,9 @@ If a sum grows at rate *r* per period for *n* periods, its multiple is:
 multiple = (1 + r) ^ n
 ```
 
-In a spreadsheet: `=POWER(1+rate, years)`.
+In a spreadsheet: `=POWER(1+rate, years)`. The rate sits in the base and time sits in the exponent, which is why those two dominate everything else.
 
-The rate sits in the base and time sits in the exponent, which is why those two dominate every other variable in this document.
-
-### What Indian rates actually produce
+PPF is the Public Provident Fund, a government-backed savings account. EPF is the Employees' Provident Fund, the retirement savings cut from your salary.
 
 | Years | At 7.1% (PPF) | At 8.25% (EPF) | At 12% (equity index, long-run) |
 |---:|---:|---:|---:|
@@ -38,213 +61,202 @@ The rate sits in the base and time sits in the exponent, which is why those two 
 | 30 | 7.83× | 10.79× | 29.96× |
 | 40 | 15.54× | 23.83× | 93.05× |
 
-The 12% figure is not a promise. The Nifty 50 Total Return Index delivered a 20-year annualised return of **12.44%** for the period ending 27 February 2026, and the 20-year CAGR has historically ranged between roughly 8.7% and 13.2%. It has also spent multi-year stretches below zero. Twelve percent is a long-run historical anchor, not an entitlement.
+</More>
 
 ### The Rule of 72
 
-Divide 72 by the annual compound rate to approximate the years required to double.
+You can do this in your head. Divide 72 by the yearly rate, and you get roughly how many years your money takes to double.
 
-| Rate | Years to double |
-|---:|---:|
-| 7.1% (PPF) | ~10.1 |
-| 8.25% (EPF) | ~8.7 |
-| 12% (equity, long-run) | ~6.0 |
-| 42% (credit card revolving) | ~1.7 |
+| Where the money is | Yearly rate | Years to double |
+|---|---:|---:|
+| Public Provident Fund (<Term>PPF</Term>), a government-backed savings account | 7.1% | ~10.1 |
+| Provident fund cut from your salary (<Term>EPF</Term>) | 8.25% | ~8.7 |
+| Shares, long-run | 12% | ~6.0 |
+| Unpaid credit card balance | 42% | ~1.7 |
 
-That last row is the one to hold on to. The same arithmetic that builds a retirement corpus over four decades destroys a balance sheet over eighteen months when the sign flips.
+In the last row, the thing doubling is what you owe. The arithmetic that builds a retirement over four decades can wreck your finances in eighteen months when it runs the other way.
 
-### Why starting early dominates
+### Why starting early wins
 
-Because the exponent is time, contributions made early are multiplied by a larger factor than contributions made late. In most retirement models, money saved between ages 25 and 35 produces more terminal wealth than everything saved between 35 and 65.
+The opening question wasn't a trick. In most retirement models, money saved between 25 and 35 ends up worth more than everything saved between 35 and 65.
 
-The ₹78 lakh above is a difference of rate; this is a difference of timing. At 12%, ₹20,000 a month from 25 to 35 — ₹24 lakh of contributions, then nothing further — is worth roughly **₹16.7 crore** at 65. ₹20,000 a month from 35 to 65, ₹72 lakh of contributions, is worth roughly **₹7.1 crore**. Three times the money, started ten years later, finishes at under half. Both figures are nominal rupees forty years out; the ratio between them is the point, not the level.
-
----
+If you're past 35, the same logic still helps you: this year's money has more time than next year's.
 
 ## 1.2 APR is not APY
 
-**APR** — *annual percentage rate* — is the periodic rate multiplied out over a year, with compounding ignored. **APY** — *annual percentage yield*, also called the *effective annual rate* — is what that same periodic rate actually produces once interest starts earning interest within the year.
+A credit card that charges **3.5% a month** advertises **42% a year**. You actually pay **51.1%**.
 
-Two loans quoting the same headline rate can therefore cost different amounts, because the quoted figure may or may not include that within-year compounding.
+The 42% is the **APR**, the annual percentage rate. It's the monthly rate times twelve, and it ignores interest charged on interest. The 51.1% is the **APY**, the annual percentage yield, also called the effective annual rate. It counts all of it.
+
+Those nine percentage points don't appear in the advertisement. So two loans quoting the same rate can cost different amounts.
+
+The gap also hides in **"flat rate"** personal and auto loans, which are still occasionally advertised. They charge interest on the full original amount for the whole loan, even after you've repaid most of it. A "6% flat" loan over 3 years really costs roughly **11%**. Before you sign, always ask: is this rate flat or reducing?
+
+<More title="The two formulas, and how cards, FDs and home loans quote rates">
 
 ```
 APR = periodic rate × number of periods per year        (simple)
 APY = (1 + periodic rate) ^ periods − 1                 (compound)
 ```
 
-A credit card charging **3.5% per month** quotes an APR of **42%**. Its APY — the rate you actually pay — is:
+For the card above:
 
 ```
 (1.035)^12 − 1 = 51.1%
 ```
 
-Nine percentage points that do not appear in the advertisement.
-
-**Where this bites in India specifically:**
-
 - **Credit cards** quote a monthly rate. Multiply by 12 for APR, compound for the real number.
-- **Fixed deposits** quote an annual rate but compound quarterly. A 7.00% FD compounded quarterly yields `(1 + 0.07/4)^4 − 1 = 7.19%` effective.
-- **Home loans** quote an annual rate applied monthly on a reducing balance. The *effective* cost is close to the quoted rate, but see §11 for what the total interest outflow actually looks like.
-- **"Flat rate" personal loans and auto loans**: occasionally still advertised; they compute interest on the original principal for the entire tenure, not the reducing balance. A "6% flat" loan over 3 years has an effective reducing-balance rate of roughly 11%. Always ask whether a quoted rate is flat or reducing.
+- **Fixed deposits (FDs)** quote an annual rate but compound quarterly, which works in your favour. A 7.00% FD yields `(1 + 0.07/4)^4 − 1 = 7.19%` effective.
+- **Home loans** quote an annual rate, applied monthly to what you still owe (the reducing balance). The effective cost is close to the quoted rate, but [chapter 11](/articles/personal-finance-india/loans-and-debt) shows what the total interest looks like.
+- **Flat-rate loans** compute interest on the original principal for the entire tenure, not the reducing balance.
 
----
+</More>
 
 ## 1.3 Savings rate
+
+Your savings rate is the share of your income you don't spend:
 
 ```
 Savings = Income − Spending
 ```
 
-This single line dominates everything downstream, and the commonly-quoted targets (10%, 15%) have no mathematical basis: 10% is round-number preference, 15% is back-solved from a set of American assumptions about working life, returns, wage inflation, and an 80% income replacement goal.
+You've probably heard you should save 10% or 15%. Neither number has any mathematical basis. The 10% is popular because it's round. The 15% is worked backwards from American assumptions about working life, returns, wage growth and replacing 80% of your income in retirement.
 
-The structurally interesting point is that **saving helps twice**:
+What matters is that **saving helps twice**. You have more money growing. You also get used to a life that costs less, so you need a smaller pot to retire on. Someone who spends ₹6 lakh a year needs far less than someone who spends ₹18 lakh.
 
-1. It increases the capital available to compound.
-2. It lowers the lifestyle that the eventual corpus must sustain, which lowers the target itself.
+People tend to miss that second effect. A few things push on the number in India:
 
-The second effect is the one people miss. Someone spending ₹6 lakh a year needs a far smaller corpus than someone spending ₹18 lakh a year, and the difference is not linear in effort.
-
-### India-specific pressures on savings rate
-
-| Pressure | Mechanism |
-|---|---|
-| **Forced savings already exist** | EPF removes 12% of Basic+DA before you see it, and the Labour Codes raised Basic. Your *measured* savings rate is higher than your *voluntary* one. Count it. |
-| **Variable pay is not salary** | A 10–20% variable component paid annually is routinely spent before it arrives. If it lands and is not spent, it is a large one-shot addition to savings rate. |
-| **Family obligations** | Indian household finance frequently includes transfers to parents or siblings that Western frameworks do not model. These are real, recurring, and belong in the budget as a fixed line, not as an irregular surprise. |
-| **Lifestyle is sticky, income is not** | Tech compensation in India rose steeply through 2021–22 and flattened after. Expenses established at peak income do not retreat on their own. |
-| **Weddings** | Frequently the largest single discretionary outflow in an Indian engineer's twenties or thirties, and often partly funded by others. It belongs in the goals framework (§14), not the monthly budget. |
-
----
+- **You already save more than you think.** 12% of your basic pay (plus dearness allowance, if you get one) goes into your provident fund before you see it. Many employers raised Basic after the Labour Codes, so that amount may have grown too. Count it.
+- **Variable pay gets spent before it arrives.** If 10–20% of your pay comes once a year, treat it as a windfall. Leave it unspent and it's a large one-time boost.
+- **Money you send home is a regular expense.** Support for parents or siblings is real and recurring. Give it a fixed line in the budget, so it isn't a surprise every month.
+- **Spending doesn't fall when pay does.** Tech pay in India rose steeply through 2021–22 and flattened after. Habits set at the peak don't retreat on their own.
+- **Weddings are their own category.** Yours may be the largest single discretionary expense of your twenties or thirties, often partly funded by others. Plan it as a goal ([chapter 14](/articles/personal-finance-india/goals-and-planning)), outside the monthly budget.
 
 ## 1.4 Liquidity
 
-**Liquidity is how fast you can convert an asset into spendable cash without moving its price against you.**
+You can't pay a hospital bill with a flat, however much the flat has gone up.
 
-Put plainly: *liquidity is the only thing that matters when you need to pay for something.* You cannot settle a hospital bill with an appreciating flat.
+**Liquidity** is how fast you can turn something into cash without having to accept a worse price. It's a separate question from safety, and people mix the two up:
 
-Two independent properties are routinely conflated:
+- A 5-year tax-saving FD is **safe but locked**. You can't break it before maturity at all.
+- Shares in a listed company are **easy to sell but jumpy**.
+- Stock options in a private company (<Term id="ESOP">ESOPs</Term>) are **neither safe nor easy to sell**. The chance to sell may never come.
 
-- **Safety**: will the value hold?
-- **Liquidity**: can you get to it?
+Several of India's highest-return, most tax-friendly options are also the hardest to get out of. That's the price of the tax break. Before you lock money away, check how long it's gone for.
 
-They are not the same. A 5-year tax-saving FD is safe and *illiquid*; it cannot be broken at all before maturity. Shares in a listed company are liquid and volatile. Unlisted ESOPs in a private company are neither safe nor liquid.
-
-### The Indian liquidity ladder
+<More title="How long each investment takes to become cash">
 
 | Instrument | Time to cash | Notes |
 |---|---|---|
 | Savings account | Instant | 2.5%–7.5% p.a. depending on bank and balance slab |
 | Sweep-in / flexi FD | Instant | Auto-breaks in units; earns FD rate on the swept portion |
-| Liquid mutual fund | T+1; up to ₹50,000/day instant redemption | ~6.25%–7% recent 1-year returns |
+| Liquid mutual fund | T+1 (one working day after you ask); instant redemption up to ₹50,000 a day or 90% of your holding, whichever is lower | ~6.25%–7% recent 1-year returns |
 | Bank FD | Same day, with penalty | Premature withdrawal penalty typically 0.5%–1% |
-| Equity mutual fund | T+2 to T+3 | Plus exit load if within the load period |
-| EPF | Weeks; only on permitted grounds | Advances allowed for specified purposes only |
+| Equity mutual fund | T+2 to T+3 | Plus exit load (a fee for leaving early) if within the load period |
+| EPF | Weeks; only on permitted grounds | About 75% after 12 months' membership, for listed purposes |
 | PPF | 15-year lock-in | Partial withdrawal from year 7; loan from year 3 |
-| NPS Tier I | Age 60 | Partial withdrawal of up to 25% of *own* contributions after 3 years, specified grounds only |
-| ELSS | 3-year lock-in per instalment | Each SIP instalment locks separately |
+| National Pension System (<Term>NPS</Term>) Tier I | Age 60 through an employer; 15 years or age 60 otherwise | Partial withdrawal of up to 25% of *own* contributions, for listed purposes only |
+| Tax-saving equity fund (<Term>ELSS</Term>) | 3-year lock-in per instalment | Each SIP instalment locks separately |
 | Tax-saving FD | 5-year lock-in | Cannot be broken |
-| Unlisted ESOPs | Until a liquidity event | May never occur |
-| Residential property | Months | Plus 5–8% transaction cost on exit |
+| Unlisted ESOPs | Until a liquidity event, such as a buyback or listing | May never occur |
+| Residential property | Months | Plus 1–2% brokerage on sale, and possibly capital gains tax |
 
-Note that several of the highest-return, most tax-favoured Indian instruments are also the most illiquid. That is not a coincidence; it is the price of the tax treatment.
-
----
+</More>
 
 ## 1.5 The emergency fund
 
-The practical expression of the need for liquidity.
+Keep **3–6 months of expenses** somewhere boring, where you can reach it at once. That's expenses, not income.
 
-- **Purpose:** protect long-term assets and plans from short-term shocks, so that a job loss or a medical event does not force you to sell equity at a bad price or borrow at 42%.
-- **Standard sizing:** 3–6 months of *expenses* (not income). Sized from the impact of losing employment; Indian tech hiring cycles have not been reliably short since 2022, and senior roles take longer to replace than junior ones.
-- **Where it lives:** liquidity and safety dominate. Return is not the objective and optimising for it defeats the purpose.
-- **Discipline:** first goal to fill, first to refill after use, and not to be tapped for planned expenses. A wedding is not an emergency; a wedding is a goal with a known date.
+It's there so that a lost job or a medical bill doesn't force you to sell shares on a bad day, or borrow at 42%. Size it by how long you'd need to replace your salary. Indian tech hiring slumps haven't been reliably short since 2022, and senior roles take longer to replace than junior ones.
 
-This is a deliberate, useful application of *mental accounting* — treating fungible money as ring-fenced buckets — normally a bias but here harnessed on purpose.
-
----
+- **Keep it safe and reachable.** A savings account, a sweep-in FD or a liquid fund will do. Chasing a better return here defeats the purpose.
+- **Fill it first**, before your other goals. If you use it, refill it first too.
+- **Don't spend it on things you saw coming.** A wedding isn't an emergency. It has a date, a venue and a guest list.
 
 ## 1.6 Net worth and the personal balance sheet
+
+A high salary doesn't make you wealthy. It's money passing through. **Net worth** is what stays:
 
 ```
 Net worth = Assets − Liabilities
 ```
 
-Distinct from cash flow, and routinely confused with it. A high salary is cash flow. Net worth is a stock.
+List what you own, subtract what you owe, and you have it. Three items trip up Indian engineers in particular:
 
-**Assets**: anything with economic value:
+1. **Your provident fund counts.** Look up your balance in the EPFO member passbook, using your Universal Account Number (<Term>UAN</Term>). The pension part (<Term>EPS</Term>) is a right to a future pension, not a balance you can withdraw, so list it separately.
+2. **Unvested shares don't count.** They're a promise with conditions. Shares that have vested but you haven't sold do count, at their value after tax.
+3. **The family gold counts.** It's often physical, often inherited and often forgotten. Use the market price, minus the making charges you'd lose.
 
-- *Financial*: bank balances, FDs, mutual funds, stocks, bonds, EPF, PPF, NPS, gold ETFs
-- *Real*: property, physical gold, vehicles (depreciating)
+One debt is easy to miss: **tax due on company shares (<Term id="RSU">RSUs</Term>) that have vested but you haven't sold.**
+
+If your flat is 80% of your net worth, work out a second number without it. This **liquid net worth** leaves out the home you live in, its loan, and anything else you can't sell quickly. It's often the more honest figure.
+
+<More title="Everything to list, on both sides">
+
+**Assets**: anything with economic value.
+
+- *Financial*: bank balances, FDs, mutual funds, stocks, bonds, EPF, PPF, NPS, gold ETFs (gold funds traded like shares)
+- *Real*: property, physical gold, vehicles (which lose value)
 - *Receivable*: money genuinely owed to you
 
-**Liabilities**: financial obligations:
+**Liabilities**: what you owe.
 
 - Home loan, education loan, auto loan, personal loan
 - Credit card outstanding
-- Tax liability accrued but unpaid, including, for engineers, **the perquisite tax due on RSUs that have vested but not been sold**
+- Tax you owe but haven't paid, including the perquisite tax due on RSUs that have vested but not been sold
 
-Two useful variants:
-
-- **Total net worth**: everything.
-- **Liquid net worth**: excludes the primary residence and its mortgage, plus other illiquid holdings. Often the more honest number for someone whose flat is 80% of the balance sheet.
-
-### The Indian additions
-
-Three items belong on an Indian engineer's balance sheet that a US template omits:
-
-1. **EPF and EPS balances.** Visible in the EPFO member passbook against your UAN. EPS is a pension entitlement, not a withdrawable balance; carry it separately.
-2. **Unvested equity is not an asset.** Vested-but-unsold equity is, at its post-tax value. Unvested equity is a conditional future claim.
-3. **Gold.** Frequently held physically, frequently inherited, frequently uncounted. It is an asset. Value it at market less making charges lost.
-
----
+</More>
 
 ## 1.7 The personal income statement
 
-The flow counterpart to the balance sheet: income, expenses and savings over a defined period.
+To find out where your money goes, look at what you did, not what you meant to do.
 
-- **Best source for income:** your payslip. Not your offer letter; the offer letter states CTC, which includes money you never touch (see §2).
-- **Best source for expenses:** the last three months of bank and card statements, averaged. Do not construct a budget from intention; construct it from evidence, then decide what to change.
-- **Do not forget annual and irregular items:** insurance premiums, festival spending, travel home, professional certifications, advance tax instalments if you have non-salary income.
+- **For income, use your payslip.** Your offer letter shows cost to company (<Term>CTC</Term>), which includes money you never touch. [Chapter 2](/articles/personal-finance-india/offer-letter) explains the gap.
+- **For expenses, average your last three months** of bank and card statements. Then decide what to change.
+- **Add what doesn't come monthly:** insurance premiums, festivals, travel home, professional certifications, and advance tax instalments if you have income besides your salary.
 
 ### Budgeting
 
-A budget is a breakdown of spending by category. One durable framework is Elizabeth Warren's **Needs / Wants / Savings-and-Debt**, popularised as 50/30/20, with the explicit caveat that those three numbers are unlikely to be yours.
+A budget that lasts needs only three buckets. This version comes from Elizabeth Warren and is widely known as 50/30/20, though those three numbers are unlikely to be yours:
 
-- **Needs**: keeping a roof over your head, staying safe, healthy, and able to work.
-- **Wants**: all other consumption.
-- **Savings and debt**: debt repayment above the minimum, emergency fund, long-term goals.
+- **Needs:** a roof over your head, and staying safe, healthy and able to work.
+- **Wants:** everything else you spend on.
+- **Savings and debt:** your emergency fund, long-term goals, and debt payments above the minimum.
 
-Two empirical findings worth knowing:
+Budgets do work. One study found that people who set one spent less even when they overshot it.
 
-- The act of constructing a budget by itself reduces spending, independent of whether the budget is followed.
-- A category budget can function as a licence to spend up to it. A ₹15,000 monthly clothing allocation tends to produce ₹15,000 of clothing spending: the label converts available money into assigned money. That is **mental accounting** running against you rather than for you.
-
----
+They can also backfire. Give yourself ₹15,000 a month for clothes and you'll tend to spend ₹15,000 on clothes. A limit starts to feel like an allowance.
 
 ## 1.8 Humans are not rational
 
-This material transfers without modification. The mechanisms are human, not jurisdictional.
+You can know everything above and still get it wrong. These mistakes are human, and being clever doesn't protect you. See how many you recognise.
 
-| Bias | Mechanism | How it shows up for an Indian engineer |
-|---|---|---|
-| **Anchoring** | Estimates are dragged toward an available reference point | Refusing to sell a stock "until it gets back to what I paid." The purchase price is information about the past, not the future. |
-| **Mental accounting** | Money is fungible; humans bucket it anyway | Running a ₹2 lakh "travel fund" at 3% while carrying a ₹80,000 credit card balance at 42%. |
-| **Confirmation bias** | Selectively seeking supporting evidence | Reading only bullish coverage of a stock you already own. |
-| **Hindsight bias** | Overestimating past predictability | "Obviously that IPO was going to fall." It was not obvious; you are reconstructing. |
-| **Gambler's fallacy** | Seeing pattern in independent events | "The index has fallen four days running, it's due for a bounce." Days are close to independent. |
-| **Herd behaviour** | Mimicking the group | Every colleague buying the same small-cap fund, the same city's property, the same token. Crowd psychology contributes to bubbles, and it is easier to be wrong with everyone than right alone. |
-| **Overconfidence** | Competence in one domain leaking into another | The most India-specific hazard on this list. Being excellent at distributed systems produces no edge in equity selection, but reliably produces the belief that it does. |
-| **Recency and availability bias** | Overweighting recent and easily-recalled data | Checking portfolio value daily. Studies consistently show frequent price-checking increases trading and worsens returns. |
-| **Loss aversion** | Losses hurt roughly 2–3× more than equivalent gains please | Holding a losing position to avoid realising the loss; refusing to switch out of a poorly-performing fund because switching makes the loss "real." |
+| Have you ever... | What's going on |
+|---|---|
+| Refused to sell a stock "until it gets back to what I paid"? | **Anchoring.** Your estimate gets dragged towards a number you already have. What you paid tells you about the past, not the future. |
+| Kept ₹2 lakh in a "travel fund" at 3% while carrying ₹80,000 on a credit card at 42%? | **Mental accounting.** Money is interchangeable, but we put it in labelled jars anyway. |
+| Read only the good news about a stock you own? | **Confirmation bias.** We look for evidence that we were right. |
+| Said "obviously that IPO was going to fall"? | **Hindsight bias.** It wasn't obvious. You're rebuilding the memory now that you know the ending. |
+| Thought "it's fallen four days running, it's due for a bounce"? | **Gambler's fallacy.** Days are close to independent. The market isn't keeping count. |
+| Bought the small-cap fund, the flat or the token that every colleague was buying? | **Herd behaviour.** Being wrong with everyone is easier than being right alone. Crowds help build bubbles. |
+| Felt that being good at your job makes you good at picking stocks? | **Overconfidence.** Skill at distributed systems gives you no edge in shares. It reliably gives you the feeling of one. For engineers in India, this is the one to watch most. |
+| Checked your portfolio every day? | **Recency and availability bias.** Recent, easily remembered news gets too much weight. Studies consistently show that frequent checking increases trading and worsens returns. |
+| Held on to a losing stock or a bad fund because getting out would make the loss "real"? | **Loss aversion.** Losing hurts roughly twice as much as an equal gain pleases. |
 
-The useful conclusion: **it is fine not to be rational.** Humans are *predictably* irrational, which means the flaws can be engineered around. Reduce the frequency at which you look. Write down the rule before the moment arrives. And automate the decisions you would make badly under pressure.
+**It's fine not to be rational.** People are *predictably* irrational, so you can plan around it. Look less often. Write your rule down before you need it. Automate the decisions you'd make badly under pressure.
+
+You can even put a bias to work. An emergency fund is mental accounting done on purpose: a jar labelled "don't touch".
 
 ### Automation
 
-The single highest-leverage structural change: move money before you see it.
+The most useful change you can make is to move money before you see it. You're less likely to spend what never seemed available.
 
-- Standing instruction from salary account to investments on the day after payday.
-- Auto-debit SIPs dated 1st–3rd of the month.
-- Increase the SIP amount when salary increases, before the increment reaches your spending.
+Your provident fund already works this way, which is exactly why it builds up. Nobody asks you each month whether you feel like contributing.
 
-Opt-out beats opt-in; automatic escalation beats manual escalation. Money not seen is less likely to be spent. EPF already works this way, which is precisely why it accumulates.
+You can copy it. Have your SIPs debited automatically, and raise the amount whenever your salary goes up, before the raise reaches your spending. A plan you have to opt out of beats one you have to remember to join.
+
+<OneThing title="Put your savings on autopilot">
+  Open your bank app and set up a standing instruction that moves money out of your salary account the day after payday. If you already have SIPs, date them between the 1st and 3rd of the month. If your emergency fund isn't full, send the money there first. Start with an amount you won't miss, and raise it with your next increment.
+</OneThing>
+
+All of this needs an income to work on, and yours may be smaller than your offer letter suggests. [Chapter 2](/articles/personal-finance-india/offer-letter) finds out what actually reaches your bank.

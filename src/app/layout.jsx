@@ -4,13 +4,17 @@ import { Analytics } from '@vercel/analytics/react'
 
 import '@/styles/tailwind.css'
 
+const description =
+  'Hardik Mittal is a software engineer at Stripe in Bengaluru with a background in computer vision and NLP research. Projects, papers and writing.'
+
 export const metadata = {
+  // Makes relative social and canonical URLs absolute.
+  metadataBase: new URL('https://hardik-mittal.in'),
   title: {
     template: '%s - Hardik Mittal',
-    default: 'Hardik Mittal - CV/NLP Researcher.',
+    default: 'Hardik Mittal - Software Engineer',
   },
-  description:
-    ' I’m a CV/NLP Undergraduate Researcher from India. I love learning and playing around with models. I always keep an eye on the ecosystem for what comes next and I’m excited to continue and contribute to it.',
+  description,
 }
 
 export default function RootLayout({ children }) {

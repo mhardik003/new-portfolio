@@ -88,15 +88,19 @@ export function InteractiveCompoundChart() {
   return (
     <div className="not-prose my-8 rounded-2xl border border-zinc-100 bg-zinc-50/60 p-6 dark:border-zinc-700/40 dark:bg-zinc-800/30">
       <h3 className="mb-4 text-xl font-bold text-zinc-800 dark:text-zinc-100">
-        The Cost of Delayed Investing
+        What five extra points of return do
       </h3>
 
       <div className="mb-6 grid gap-6 md:grid-cols-2">
         <div>
-          <label className="mb-2 block text-sm font-medium text-zinc-600 dark:text-zinc-300">
+          <label
+            htmlFor="compound-monthly"
+            className="mb-2 block text-sm font-medium text-zinc-600 dark:text-zinc-300"
+          >
             Monthly Contribution: ₹{monthlyContribution.toLocaleString('en-IN')}
           </label>
           <input
+            id="compound-monthly"
             type="range"
             min="5000"
             max="100000"
@@ -107,10 +111,14 @@ export function InteractiveCompoundChart() {
           />
         </div>
         <div>
-          <label className="mb-2 block text-sm font-medium text-zinc-600 dark:text-zinc-300">
+          <label
+            htmlFor="compound-years"
+            className="mb-2 block text-sm font-medium text-zinc-600 dark:text-zinc-300"
+          >
             Time Horizon: {years} Years
           </label>
           <input
+            id="compound-years"
             type="range"
             min="5"
             max="30"

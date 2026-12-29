@@ -5,50 +5,101 @@ export const metadata = {
 
 # 11. Loans and Getting Out of Debt
 
-*Indian instruments, Indian rates, and where the money actually goes.*
+Say you borrow ₹50 lakh for a flat, at 8% over 20 years. The first instalment leaves your account: ₹41,822.
 
----
+<Guess
+  question="How much of that first payment goes towards the ₹50 lakh you borrowed?"
+  options={['About a fifth', 'About half', 'About four-fifths']}
+  answer={0}
+>
+
+Only **₹8,489**. The other **₹33,333** is interest.
+
+Interest is charged on what you still owe, and in month one you owe all of it. The split improves slowly: on this loan, it takes until **year 12** for more than half of a payment to go to the loan itself.
+
+</Guess>
+
+That's why two loans with similar monthly payments can cost wildly different amounts, and why paying a little extra early does so much.
+
+**If your debts already feel like too much, start here:**
+
+1. **Write them all down:** balance, interest rate, minimum payment, time left. One list is easier to face than several apps.
+2. **Make every minimum payment.** A missed one stays on your credit record for years.
+3. **Put anything extra on the highest rate**, usually a credit card. If you have no cash set aside at all, a small emergency fund can reasonably come first.
+
+[§11.7](#117-paying-off-debt-efficiently) works through an example with four debts. You can skip straight to it.
 
 <ChapterIndex slug="loans-and-debt" />
 
 ## 11.1 Secured versus unsecured
 
-| | **Secured** | **Unsecured** |
-|---|---|---|
-| Backed by | An asset the lender can seize | Nothing |
-| Examples | Home loan, auto loan, loan against property, gold loan, loan against securities | Personal loan, credit card, most education loans below ₹7.5 lakh |
-| Rate | Lower | Higher |
-| If you default | The asset is repossessed or auctioned | Recovery action, credit record damage, legal proceedings |
+A home loan costs around 8% and a personal loan around 14%. The gap is the price of the lender's risk.
 
-The rate difference is the price of the lender's risk. It is the reason a home loan costs around 8% and a personal loan around 14%.
+A **secured** loan is backed by something the lender can take: a home, a car, gold, shares or other property. If you default, that asset is repossessed or auctioned. In exchange, the rate is lower.
 
----
+An **unsecured** loan is backed by nothing. Personal loans, credit cards and most education loans below ₹7.5 lakh work this way. The rate is higher, and a default means recovery action, a damaged credit record and legal proceedings.
 
-## 11.2 The Indian debt landscape, August 2026
+## 11.2 What loans cost
 
-Indicative rates for a salaried borrower with a strong credit record. Actual pricing depends on your bureau score, employer category, loan amount and tenure.
+Find your own loan in this table. These are indicative August 2026 rates for a salaried borrower with a strong credit record, except where a row gives its own date.
 
-| Instrument | Typical rate | Tenure | Secured? |
+| Loan | Typical rate | Tenure | Secured? |
 |---|---:|---|---|
-| **Home loan** | 7.25%–8.50% | 15–30 years | Yes, the property |
+| **Home loan** (SBI, October 2026, before a half-point rise in December) | 7.50%–8.80% | 15–30 years | Yes, the property |
+| **Education loan** | 8.5%–13% | 5–15 years | Above ₹7.5 lakh, usually |
+| **New car loan** | 8.5%–10% | 3–7 years | Yes, the vehicle |
+| **Used car loan** | 12%–16% | 3–5 years | Yes |
+| **Personal loan** | 11%–20% | 1–5 years | No |
+| **Buy-now-pay-later** | 0% headline, 18%–36% on default | 3–12 months | No |
+| **Credit card balance** | **30%–48%** | Revolving | No |
+
+What you're offered depends on your credit score, your employer's category, the loan amount and the tenure.
+
+**Your rate can move after you sign.** Home loans and most other retail loans are floating. They follow an outside benchmark (the External Benchmark Lending Rate, or <Term>EBLR</Term>) linked to the repo rate set by the Reserve Bank of India (<Term>RBI</Term>). When the repo rate changes, so does your monthly instalment (<Term>EMI</Term>) or the length of your loan. The RBI raised it by 0.50 points to **6.00%** on 4 December 2026, and home loan rates have been rising since.
+
+On top of the benchmark, you pay a spread. It varies with your credit score and with how much you borrow against the asset's value (the loan-to-value ratio, or <Term>LTV</Term>).
+
+<More title="Rates for borrowing against property, gold, investments or EPF">
+
+| Loan | Typical rate | Tenure | Secured? |
+|---|---:|---|---|
 | **Loan against property** | 9.5%–11% | 10–15 years | Yes |
 | **Loan against securities / mutual funds** | 9%–12% | Revolving | Yes |
 | **Gold loan** | 9%–18% | 6–36 months | Yes |
-| **Education loan** | 8.5%–13% | 5–15 years | Above ₹7.5 lakh, usually |
-| **Auto loan: new car** | 8.5%–10% | 3–7 years | Yes, the vehicle |
-| **Auto loan: used car** | 12%–16% | 3–5 years | Yes |
-| **Personal loan** | 11%–20% | 1–5 years | No |
-| **Loan against EPF** | n/a | n/a | Not a loan; an advance from your own balance |
-| **Credit card revolving** | **30%–48%** | Revolving | No |
-| **Buy-now-pay-later** | 0% headline, 18%–36% on default | 3–12 months | No |
+| **Loan against <Term>EPF</Term>** | n/a | n/a | Not a loan; an advance from your own balance |
 
-Home loans and most other retail loans are priced off an **External Benchmark Lending Rate (EBLR)** linked to the RBI repo rate, plus a spread that varies with your credit score and the loan-to-value ratio. Since these are floating, your EMI or tenure changes when the repo rate moves.
-
----
+</More>
 
 ## 11.3 Amortisation: where the money actually goes
 
-An EMI is constant, but its composition is not. Early payments are almost entirely interest; late payments are almost entirely principal.
+Your EMI stays the same every month, but what it pays for doesn't. **Early payments are mostly interest. Late payments are almost entirely the loan itself**, the part called principal. That shift is amortisation.
+
+Here's the first EMI on ₹50,00,000 at 8% over 20 years:
+
+<Ledger
+  title="Where the first EMI goes"
+  rows={[
+    { label: 'Interest (₹50,00,000 × 8% ÷ 12)', amount: 33333, note: '80%' },
+    { label: 'Principal', amount: 8489, note: '20%' },
+    ['EMI', 41822, 'total'],
+  ]}
+/>
+
+Roughly 80% of what you pay in the first year clears no debt at all.
+
+Now see what the length of the loan does:
+
+| Tenure | EMI | Total paid | **Total interest** |
+|---:|---:|---:|---:|
+| 15 years | ₹47,783 | ₹86,00,940 | **₹36,00,940** |
+| **20 years** | **₹41,822** | **₹1,00,37,280** | **₹50,37,280** |
+| 30 years | ₹36,688 | ₹1,32,07,680 | **₹82,07,680** |
+
+Going from 15 years to 20 saves you ₹5,961 a month and costs **₹14,36,340** more in interest. At 20 years, you repay almost exactly twice what you borrowed. At 30, the interest alone exceeds the loan by 64%.
+
+So when a lender offers a lower EMI, ask for the total interest too.
+
+<More title="The EMI formula, spreadsheet functions, and car and personal loan examples">
 
 ```
               P × i × (1+i)^n
@@ -58,177 +109,172 @@ EMI  =      ───────────────────
 P = principal   i = monthly rate (annual ÷ 12)   n = number of months
 ```
 
-Spreadsheet functions: `PMT()` for the instalment, `IPMT()` for the interest component of a given period, `PPMT()` for the principal component.
-
-### Home loan: ₹50,00,000 at 8.0%
-
-| Tenure | EMI | Total paid | **Total interest** |
-|---:|---:|---:|---:|
-| 15 years | ₹47,784 | ₹86,01,120 | **₹36,01,120** |
-| **20 years** | **₹41,822** | **₹1,00,37,280** | **₹50,37,280** |
-| 30 years | ₹36,687 | ₹1,32,07,320 | **₹82,07,320** |
-
-**At 20 years, you repay almost exactly twice what you borrowed.** At 30 years, the interest alone exceeds the loan by 64%.
-
-Extending from 15 to 20 years reduces the EMI by ₹5,962 a month and increases total interest by **₹14,36,160**. That is the price of the lower monthly payment, stated explicitly.
-
-### The composition of the first EMI
-
-On the 20-year loan above:
-
-```
-EMI                                          ₹41,822
-   of which interest (₹50,00,000 × 8%/12)  = ₹33,333   ← 80%
-   of which principal                      = ₹ 8,489   ← 20%
-```
-
-Roughly 80% of your first year's payments extinguish no debt at all. The crossover (where principal exceeds interest) occurs around year 11 on a 20-year loan at this rate.
-
-### Other worked examples
+In a spreadsheet, `PMT()` gives the instalment, `IPMT()` the interest part of a given period and `PPMT()` the principal part.
 
 | Loan | Amount | Rate | Tenure | EMI | Total interest |
 |---|---:|---:|---:|---:|---:|
 | New car | ₹10,00,000 | 9% | 5 years | ₹20,758 | ₹2,45,480 |
-| Personal loan | ₹5,00,000 | 14% | 3 years | ₹17,088 | ₹1,15,168 |
+| Personal loan | ₹5,00,000 | 14% | 3 years | ₹17,089 | ₹1,15,204 |
 
----
+</More>
 
 ## 11.4 Education loans
 
-The most common first debt for an Indian engineer.
+You usually pay no EMI while you study, or for **6–12 months** after. The interest doesn't wait. It builds from the start, and at the end of that break (the moratorium) it's usually added to the loan. From then on you pay interest on it too.
+
+If you or your family can pay just the interest during the course, you'll owe materially less at the end. A rate cut of 0.5%–1% for doing this is common.
+
+Interest on an education loan is deductible under **Section 129 (formerly 80E)**, in the **old regime only**. There's no cap on the amount, but it lasts at most **8 years**. **The clock starts in the tax year you first pay interest**, so paying while you study starts it early.
+
+Because there's no cap, a large education loan is one of the few things that can make the old regime worth choosing for a young engineer without a home loan. [§4.5](/articles/personal-finance-india/tax-regimes#45-the-break-even-calculation) shows how to check.
+
+<More title="Rates, collateral and guarantees on education loans">
 
 | Feature | Detail |
 |---|---|
 | **Rate** | 8.5%–13%, floating, linked to the lender's benchmark |
 | **Moratorium** | Course duration **plus 6–12 months**. No EMI during this period |
-| **Interest during moratorium** | **Continues to accrue**, and is usually capitalised (added to the principal at the end of the moratorium). Servicing interest during study materially reduces the eventual outstanding |
-| **Collateral** | Generally not required up to ₹7.5 lakh; required above it. A co-applicant (usually a parent) is almost always required |
+| **Collateral** | Generally not required up to ₹7.5 lakh. Often required above it, except at institutions the lender lists. A co-applicant (usually a parent) is almost always required |
 | **Credit guarantee** | The Credit Guarantee Fund Scheme for Education Loans (CGFSEL) backs eligible loans up to ₹7.5 lakh, which is why collateral is waived below that threshold |
 | **Concessions** | 0.5%–1% rate reduction is common for women borrowers and for servicing interest during the moratorium |
-| **Foreign study** | Larger amounts, collateral almost always required; forex rate risk is borne by you |
+| **Foreign study** | Larger amounts, collateral often required; forex rate risk is borne by you |
 
-### Section 129 (formerly 80E)
+</More>
+
+<More title="Section 129: who can claim, and for how long">
 
 | Feature | Detail |
 |---|---|
 | What is deductible | **Interest only**, not principal |
 | Limit | **No cap** |
-| Duration | **8 years** from the year repayment begins, or until the interest is fully paid, whichever is earlier |
+| Duration | **8 years**, starting in the tax year you first pay interest, or until the interest is fully paid, whichever is earlier |
 | Whose education | Self, spouse, children, or a student for whom you are legal guardian |
 | Lender | A bank or a notified financial institution or approved charitable institution, not a loan from a relative |
 | **Regime** | **Old regime only** |
 
-**Note the asymmetry:** because Section 129 has no cap, a large education loan is one of the few things that can plausibly push a young engineer past the old-regime break-even point (see [§4.5](/articles/personal-finance-india/tax-regimes#45-the-break-even-calculation)) without a home loan.
-
----
+</More>
 
 ## 11.5 Home loans and tax
+
+"Buy a house, save tax" is only half true now. **On the new regime, a loan on the flat you live in carries no tax benefit at all.**
+
+On the old regime, it's one of the largest deductions a salaried person can get: up to **₹2,00,000** a year of interest, plus principal within the shared **₹1,50,000** limit.
+
+**Buying with someone?** Each of you can claim the full limits, but only if you're **both co-owners and co-borrowers**. Being only a co-borrower doesn't qualify.
+
+**Buying a flat that's still being built?** You can't deduct the interest in the years you pay it. It's added up and claimed in **five equal instalments** from the year construction is completed, within the ₹2 lakh annual ceiling.
+
+<More title="Every home loan deduction, by section and regime">
 
 | Component | Section | Limit | Old regime | **New regime** |
 |---|---|---|---|---|
 | **Interest: self-occupied** | 22 (formerly 24(b)) | ₹2,00,000/yr | ✅ | ❌ |
-| **Interest: let-out property** | 22 (formerly 24(b)) | **No limit**, but house-property loss set-off against other income capped at ₹2,00,000/yr | ✅ | ✅ |
+| **Interest: let-out property** | 22 (formerly 24(b)) | **No limit**. A loss can reduce other income only in the old regime, up to ₹2,00,000/yr | ✅ | ✅ (no set-off) |
 | **Principal repayment** | 123 (formerly 80C) | Within ₹1,50,000 | ✅ | ❌ |
 | **Stamp duty and registration** | 123 (formerly 80C) | Within ₹1,50,000, year of purchase only | ✅ | ❌ |
 
-**Joint ownership:** where two people are **both co-owners and co-borrowers**, each may claim the full limits independently (₹2 lakh each under Section 22 and ₹1.5 lakh each under Section 123). Co-ownership and co-borrowing must both be satisfied; being only a co-borrower does not qualify.
+Joint owners who are also co-borrowers can each claim ₹2 lakh under Section 22 and ₹1.5 lakh under Section 123.
 
-**Under construction:** interest paid during construction is not deductible in the year paid. It is aggregated and claimed in **five equal instalments** starting from the year construction is completed, within the ₹2 lakh annual ceiling.
+</More>
 
-**The regime interaction is significant.** A home loan is one of the largest deductions available to a salaried individual, and it exists **only in the old regime** for a self-occupied property. If you are on the new regime, a home loan on the flat you live in carries no tax benefit at all.
+## 11.6 Paying a loan off early
 
----
+Paying extra on a loan is called prepayment, and on a floating-rate loan it's usually free. If the loan is to an individual, isn't for business, and was sanctioned or renewed from **1 January 2026**, an RBI rule bans both prepayment charges and lock-ins. That covers home, personal, auto and education loans. Older floating-rate home loans are protected too, but for any other older loan, check your agreement.
 
-## 11.6 Prepayment
+**Fixed-rate loans can still charge you**, typically 2%–6% depending on the loan, and some have a lock-in. Check before you send the money.
+
+When you prepay a home loan, the lender can do one of two things with it:
+
+- **Shorten the loan and keep the EMI.** This saves substantially more interest.
+- **Lower the EMI and keep the end date.** This frees up monthly cash but saves much less.
+
+Lenders pick one by default, and it's usually the less valuable one. **Ask for the shorter loan explicitly**, unless you need the monthly room.
+
+Earlier is better, because that's when you owe the most. The same sum removes far more interest in year 2 of a 20-year loan than in year 15.
+
+<More title="Prepayment charges by loan type">
 
 | Loan type | Prepayment charge |
 |---|---|
-| **Home loan: floating rate, individual borrower** | **Prohibited.** The RBI does not permit foreclosure or prepayment penalties on floating-rate home loans to individual borrowers |
-| Home loan: fixed rate | Charges permitted; typically 2%–3% |
-| **Personal loan** | Typically 2%–5%, often with a lock-in of 6–12 months |
-| **Auto loan** | Typically 3%–6% |
-| Education loan | Usually nil |
+| **Any floating-rate, non-business loan to an individual**, sanctioned or renewed from 1 January 2026 | **None, and no lock-in.** This is an RBI rule, and it covers home, personal, auto and education loans alike |
+| Floating-rate home loan to an individual, sanctioned earlier | Also prohibited, under earlier RBI rules |
+| Other older floating-rate loans | Check your loan agreement |
+| **Fixed-rate loan** | The lender's policy. Typically 2%–3% on home loans, 2%–5% on personal loans and 3%–6% on auto loans, sometimes with a lock-in |
 
-### What prepayment does
-
-Two options exist when you prepay a home loan; lenders default to one and it is usually the less valuable one:
-
-| Option | Effect |
-|---|---|
-| **Reduce tenure**, keep EMI constant | Saves substantially more interest |
-| **Reduce EMI**, keep tenure constant | Improves monthly cash flow, saves much less interest |
-
-Ask explicitly. Many lenders reduce the EMI by default.
-
-**When prepayment is arithmetically strongest:** early in the loan, because that is when the outstanding principal (and therefore the interest accruing on it) is largest. A prepayment in year 2 of a 20-year loan removes far more total interest than the same sum in year 15.
-
----
+</More>
 
 ## 11.7 Paying off debt efficiently
 
-Applied to a realistic Indian position.
+With several debts, the order you pay them in matters. This one follows from the arithmetic:
 
-**Assume ₹40,000 a month is available for debt repayment.**
+1. **Make every minimum payment.** Missing one damages your credit record for years and costs more than any clever ordering gains.
+2. **Set aside a small emergency fund if you have no cash at all.** Having none is what creates card debt in the first place.
+3. **Clear credit card balances.** Nothing else gives you a risk-free 42%. After that, build the emergency fund to full size.
+4. **Then take the rest by rate**, highest first.
+5. **Leave the home loan out of this.** It's long-term and secured, has tax benefits in the old regime, and costs close to what diversified investments have historically returned.
 
-| | Education loan | Credit card | Personal loan | Auto loan |
-|---|---:|---:|---:|---:|
-| Outstanding | ₹4,00,000 | ₹1,20,000 | ₹3,00,000 | ₹6,00,000 |
-| **Rate** | **9.0%** | **42.0%** | **14.0%** | **9.5%** |
-| Minimum / EMI | ₹5,000 | ₹6,000 | ₹10,300 | ₹12,600 |
+### An example with four debts
 
-Total minimums: ₹33,900. Surplus available: **₹6,100.**
+Say you can put ₹40,000 a month towards these:
 
-### Three approaches
+| | You owe | **Rate** | Minimum or EMI |
+|---|---:|---:|---:|
+| Credit card | ₹1,20,000 | **42.0%** | ₹6,000 |
+| Personal loan | ₹3,00,000 | **14.0%** | ₹10,300 |
+| Auto loan | ₹6,00,000 | **9.5%** | ₹12,600 |
+| Education loan | ₹4,00,000 | **9.0%** | ₹5,000 |
 
-| Strategy | How it allocates the surplus | Rationale |
-|---|---|---|
-| **Peanut butter** | Spread evenly across all four | Feels balanced; achieves least |
-| **Snowball** | All surplus to the **smallest balance** first (credit card, ₹1.2 lakh) | Emotional: clearing a whole loan is motivating and frees its minimum payment |
-| **Avalanche** | All surplus to the **highest rate** first (credit card, 42%) | Mathematically optimal: minimises total interest |
+The minimums take ₹33,900. That leaves **₹6,100** to aim, and there are three common ways to do it:
 
-**In this case snowball and avalanche agree**, because the credit card is both the smallest and the most expensive. That is common, because high-rate debt is usually revolving consumer debt and therefore small.
+- **Avalanche:** all of it to the highest rate. You pay the least interest.
+- **Snowball:** all of it to the smallest balance. Clearing a whole loan is motivating, and it frees that loan's minimum payment.
+- **Peanut butter:** spread evenly across all four. It feels balanced and achieves the least.
 
-Where they diverge, the trade-off is explicit: **avalanche minimises rupees; snowball maximises the probability of persisting.** The specific drawback of avalanche is that you get no cash-flow relief until a loan is fully cleared, whereas snowball frees up a minimum payment sooner.
+Here, avalanche and snowball agree: the card is both the smallest and the most expensive. So it gets the full ₹6,100.
 
-### The order that follows from the arithmetic
+When they disagree, **avalanche saves the most money, and snowball gives you the best chance of sticking with it**. Avalanche's drawback is that a large first loan can take a long time to clear, and your monthly budget gets no relief until it does. If quick wins keep you going, snowball is a sound choice.
 
-1. **Make every minimum payment.** Missing one damages your credit record for years and costs more than any optimisation gains.
-2. **Clear revolving credit card debt.** Nothing else returns 42% risk-free.
-3. **Build the emergency fund**: this can reasonably precede debt payoff, because absence of liquidity is what creates card debt in the first place.
-4. **Then attack remaining debt by rate**, highest first.
-5. **Exclude the home loan from this calculation.** It is long-term, secured, tax-advantaged in the old regime, and priced close to what diversified investments have historically returned.
+### Rolling several loans into one
 
-### Consolidation
+Replacing expensive loans with one cheaper loan lowers your rate and leaves you one payment to track. Check two things first:
 
-Replacing several expensive loans with one cheaper loan reduces the rate and simplifies administration. Two cautions:
-
-- **Extending the tenure lowers the EMI and raises total interest.** Check the total outflow, not just the monthly figure.
-- **A balance transfer on a credit card** typically carries a processing fee and a promotional period. Read what the rate becomes after the promotional window ends.
-
----
+- **The total you'll repay.** A longer loan lowers the EMI and raises the total interest.
+- **What happens after the offer ends.** Moving a card balance to another card typically carries a processing fee and a promotional rate. Read what the rate becomes afterwards.
 
 ## 11.8 Is debt bad?
 
-The theoretical answer comes from **Modigliani–Miller**: in a frictionless world with no taxes, transaction costs or bankruptcy costs, market value is determined by the earning power and risk of the underlying assets, not by how they are financed. The real world has all three frictions, which is why the **trade-off theory of leverage** posits an optimal capital structure rather than zero debt.
+It depends on the rate, and on what the money bought. An 8% home loan on an asset that's gaining value and a 42% card balance from last month's dinners are very different things.
 
-Applied to a personal balance sheet:
+**Debt always adds risk.** You can't go bankrupt without it. It also makes compounding work against you: at 42%, a balance doubles in about **20 months**.
 
-- **More debt is more risk.** You cannot go bankrupt without debt.
-- **Not all debt is the same.** An 8% home loan against an appreciating asset and a 42% card balance against last month's dinners are different objects.
-- **Compounding works in reverse.** At 42%, a balance doubles in about 20 months.
-- **Some debt is subsidised**: education loans through interest concessions and the uncapped Section 129 deduction; home loans through Section 22 and Section 123 in the old regime.
-- **Paying off cheap debt can be emotionally satisfying but financially suboptimal**, if the same money could earn more elsewhere at comparable risk. The comparison must be after-tax and risk-adjusted.
-- **But paying off debt reliably improves savings rate over time**, because the freed EMI becomes available and the psychological effect is real.
+**Some debt is subsidised.** Education loans get interest concessions and the uncapped Section 129 deduction. Home loans get Section 22 and Section 123, in the old regime.
 
----
+**Rushing to clear cheap debt can cost you**, if the same money could earn more elsewhere at similar risk, after tax. But there's a good argument on the other side: once a loan is gone, its EMI is yours to save, and the relief is real. Paying off debt reliably improves how much people save over time.
 
-## 11.9 Checklist
+<More title="The theory: Modigliani–Miller and the trade-off">
+
+The **Modigliani–Miller** result says that in a frictionless world with no taxes, transaction costs or bankruptcy costs, market value is determined by the earning power and risk of the underlying assets, not by how they are financed.
+
+The real world has all three frictions. That's why the **trade-off theory of leverage** argues for an optimal capital structure rather than zero debt.
+
+</More>
+
+## 11.9 What to do next
+
+<OneThing title="List every debt, then circle the highest rate">
+  Open your loan and card apps and write down four things for each: balance, rate, minimum payment and time left. Check that every minimum is being paid. The one with the highest rate gets your next spare rupee.
+</OneThing>
+
+<More title="The full checklist">
 
 - [ ] List every debt: balance, **rate**, minimum payment, tenure
 - [ ] Confirm you are never missing a minimum
 - [ ] Clear any **revolving credit card balance** before any other optimisation
-- [ ] Check whether **prepayment charges** apply; they are prohibited on floating-rate home loans to individuals
+- [ ] Check whether **prepayment charges** apply; they are prohibited on floating-rate, non-business loans to individuals sanctioned or renewed from 1 January 2026
 - [ ] When prepaying, ask the lender to **reduce tenure, not EMI**
 - [ ] If you have an education loan, confirm you are claiming **Section 129**, and note it works only in the old regime
 - [ ] Before extending any tenure to reduce an EMI, compute the **additional total interest**
-- [ ] Understand that on a 20-year home loan, roughly **80% of your first year's payments are interest**
+
+</More>
+
+Once the expensive debt is gone, that monthly payment can start working for you. [Chapter 12](/articles/personal-finance-india/investing) covers how investing works.

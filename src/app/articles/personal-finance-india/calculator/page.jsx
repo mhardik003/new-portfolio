@@ -40,8 +40,8 @@ export default function CalculatorPage() {
       </p>
       <ul>
         <li>
-          <strong>Basic</strong> defaults to 50% of CTC, the floor the Labour
-          Codes have required since 21 November 2025.
+          <strong>Basic</strong> defaults to 50% of CTC, which many employers use since
+          the Labour Codes took effect on 21 November 2025.
         </li>
         <li>
           <strong>
@@ -51,8 +51,8 @@ export default function CalculatorPage() {
           because none of them reach your bank account.
         </li>
         <li>
-          <strong>Employer NPS</strong> is excluded from taxable salary in both
-          regimes, up to 14% of Basic, under Section 124(2).
+          <strong>Employer NPS</strong> is left out of taxable salary up to 14% of
+          Basic in the new regime and 10% in the old.
         </li>
         <li>
           <strong>HRA exemption</strong> is the least of actual HRA, rent minus

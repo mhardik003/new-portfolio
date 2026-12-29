@@ -5,21 +5,43 @@ export const metadata = {
 
 # 4. Old Regime vs New Regime: FY 2026-27
 
-*Tax Year 2026-27. First year under the Income-tax Act, 2025.*
+Payroll wants to know: old regime or new? The new one has lower rates and few deductions. The old one has higher rates and a long list of deductions. If you ignore the email, you get the new one.
 
----
+<Guess
+  question="On a gross salary of about ₹16.4 lakh, how much in deductions would you need before the old regime wins?"
+  options={['About ₹6.3 lakh', 'About ₹4 lakh', 'About ₹2 lakh']}
+  answer={0}
+>
 
-**The new regime is the default.** If you do nothing, you are taxed under it. The old regime must be actively opted into, and it only wins if your deductions are large enough to offset its higher rates.
+Of that, ₹50,000 is the old regime's standard deduction, which every salaried person gets. You'd have to find the other **₹5.81 lakh** yourself.
 
-The Income-tax Act, 2025 replaced the Income-tax Act, 1961 on 1 April 2026, after 65 years. It is a restatement rather than a change of policy — rates, slabs and most substantive rules carried over — but the vocabulary moved. **Tax Year** replaces both **Previous Year** and **Assessment Year**, so what was "FY 2026-27, AY 2027-28" is now simply **Tax Year 2026-27**. **Form 16 became Form 130**, and the other form numbers moved with it. Sections were renumbered throughout, and are given here as "Section 123 (formerly 80C)"; the full form and section maps are in [§17](/articles/personal-finance-india/numbers) and [§18](/articles/personal-finance-india/forms-and-links). Both numbering systems stay in circulation for another year, because your Form 16 for FY 2025-26 reports a year governed by the old Act.
+The famous "80C" basket stops at ₹1.5 lakh. So filling it, on its own, doesn't get you close.
 
----
+</Guess>
+
+**If you're early in your career, renting, with no home loan, the new regime usually wins, often by a wide margin.** The old one generally wins only if you pay significant rent in a metro *and* have a home loan, *or* you carry large education loan interest.
+
+If that second description sounds like you, go to [§4.5](#45-the-break-even-calculation) and do the sum. Otherwise the new regime is probably your answer, and the rest of this chapter tells you what you get with it.
 
 <ChapterIndex slug="tax-regimes" />
 
+A quick word on names. The Income-tax Act, 2025 replaced the 1961 Act on 1 April 2026, and almost everything got a new number. This book gives both, like this: "Section 123 (formerly 80C)".
+
+<More title="What the new Act renamed, and what it left alone">
+
+The Income-tax Act, 2025 replaced the Income-tax Act, 1961 after 65 years. It restates the law more than it changes policy: rates, slabs and most substantive rules carried over. The vocabulary moved.
+
+- **Tax Year** replaces both **Previous Year** and **Assessment Year**. What was "FY 2026-27, AY 2027-28" is now simply **Tax Year 2026-27**.
+- **Form 16 became Form 130**, and the other form numbers moved with it.
+- Sections were renumbered throughout. The full section and form maps are in [§17](/articles/personal-finance-india/numbers) and [§18](/articles/personal-finance-india/forms-and-links).
+
+Both numbering systems stay in circulation for another year, because your Form 16 for FY 2025-26 reports a year governed by the old Act.
+
+</More>
+
 ## 4.1 The new regime: slabs for FY 2026-27
 
-Budget 2026 made **no changes** to slabs or the basic exemption limit. FY 2026-27 rates are identical to FY 2025-26.
+You pay each rate only on the slice of income inside its band. Budget 2026 made **no changes** to the slabs or the basic exemption limit, so these are identical to FY 2025-26.
 
 | Total income | Rate |
 |---|---:|
@@ -31,14 +53,15 @@ Budget 2026 made **no changes** to slabs or the basic exemption limit. FY 2026-2
 | ₹20,00,001 – ₹24,00,000 | 25% |
 | Above ₹24,00,000 | 30% |
 
-**Plus:**
-- **Standard deduction for salaried:** ₹75,000
-- **Rebate under Section 156 (formerly 87A):** up to **₹60,000**, available where total income does not exceed ₹12,00,000
-- **Health and education cess:** 4% on tax plus surcharge
+Three things adjust the result:
 
-### The ₹12.75 lakh figure
+- **Standard deduction:** if you're salaried, ₹75,000 comes off your income before the slabs apply.
+- **Rebate under Section 156 (formerly 87A):** up to **₹60,000** off your tax, if your total income does not exceed ₹12,00,000.
+- **Health and education cess:** 4%, added on top of tax plus surcharge.
 
-This is where "salary up to ₹12.75 lakh is tax-free" comes from:
+### Why people say ₹12.75 lakh is tax-free
+
+The standard deduction and the rebate do it together:
 
 <Ledger
   rows={[
@@ -55,11 +78,17 @@ This is where "salary up to ₹12.75 lakh is tax-free" comes from:
   ]}
 />
 
-The rebate is a **cliff**, not a taper: at ₹12,00,001 of total income it vanishes entirely.
+**It has a gap.** The rebate doesn't cover capital gains taxed at special rates, such as gains on listed shares. You can owe tax on those even below ₹12 lakh. And the rebate is for resident individuals only.
 
-### Marginal relief
+### The odd stretch just above ₹12 lakh
 
-Without a correction, earning ₹1 more than ₹12 lakh would cost ₹60,000 in tax, or ₹62,400 with cess. Marginal relief prevents that: **tax payable cannot exceed the amount by which total income exceeds ₹12,00,000.**
+The rebate is a cliff, not a taper. At ₹12,00,001 of total income it vanishes entirely. On its own, that would make one extra rupee cost you ₹60,000 in tax, or ₹62,400 with cess.
+
+A rule called **marginal relief** softens the fall: your tax before cess cannot exceed the amount by which your total income exceeds ₹12,00,000. Cess then goes on top, so ₹10,000 over the line costs you **₹10,400**. For a short stretch, a raise leaves you slightly worse off.
+
+If your total income is heading for somewhere between ₹12,00,000 and about ₹12,73,934, that's worth knowing before you ask for a small bump.
+
+<More title="Marginal relief, worked at five income levels">
 
 | Total income | Tax before relief | Marginal relief | Tax after relief (+ 4% cess) |
 |---:|---:|---:|---:|
@@ -71,11 +100,19 @@ Without a correction, earning ₹1 more than ₹12 lakh would cost ₹60,000 in 
 
 Relief applies from ₹12,00,001 up to about **₹12,70,588** of total income, where the ordinary tax and the relief cap converge. Above that, normal slab tax applies.
 
-The cap applies to tax *before* cess, and the 4% cess is then charged on the capped figure. Every additional rupee earned inside the relief band therefore carries ₹1.04 of tax: **an effective marginal rate of 104%.** At the top of the band, ₹12,70,588 of total income attracts ₹73,412 of tax on the ₹70,588 by which it exceeds ₹12,00,000, leaving **₹2,824 less in hand than a total income of exactly ₹12,00,000**; income does not net more than ₹12,00,000 again until about ₹12,73,934.
+The cap applies to tax *before* cess, and the 4% cess is then charged on the capped figure. So every additional rupee earned inside the band carries ₹1.04 of tax: **an effective marginal rate of 104%.**
 
----
+At the top of the band, ₹12,70,588 of total income attracts ₹73,412 of tax on the ₹70,588 by which it exceeds ₹12,00,000. That leaves **₹2,824 less in hand than a total income of exactly ₹12,00,000**. Income does not net more than ₹12,00,000 again until about ₹12,73,934.
+
+</More>
 
 ## 4.2 The old regime: slabs for FY 2026-27
+
+The old regime gets expensive early. Its 30% rate starts above ₹10,00,000, while the new regime's starts above ₹24,00,000. Your deductions have to make up for that.
+
+The smaller numbers are less generous too: a standard deduction of ₹50,000, and a rebate only if your total income does not exceed ₹5,00,000.
+
+<More title="Old-regime slabs, rebate and senior citizen limits">
 
 | Total income | Rate |
 |---|---:|
@@ -84,18 +121,21 @@ The cap applies to tax *before* cess, and the 4% cess is then charged on the cap
 | ₹5,00,001 – ₹10,00,000 | 20% |
 | Above ₹10,00,000 | 30% |
 
-**Plus:**
 - **Standard deduction for salaried:** ₹50,000
 - **Rebate under Section 156 (formerly 87A):** ₹12,500, where total income does not exceed ₹5,00,000
 - **Cess:** 4%
 
-Higher basic exemption thresholds apply for senior citizens (₹3,00,000, age 60–79) and super senior citizens (₹5,00,000, age 80+) under this regime.
+Higher basic exemption thresholds apply under this regime for senior citizens (₹3,00,000, age 60–79) and super senior citizens (₹5,00,000, age 80+).
 
----
+</More>
 
 ## 4.3 Surcharge
 
-Applies to both regimes on tax, before cess.
+Below ₹50 lakh of total income, skip this. Above it, both regimes add a surcharge: a percentage of your tax, charged before cess. It starts at 10%.
+
+The two regimes differ only above ₹5 crore, where the old one charges 37% and the new one stops at 25%.
+
+<More title="Surcharge rates, and the relief at each threshold">
 
 | Total income | Old regime | New regime |
 |---|---:|---:|
@@ -105,55 +145,69 @@ Applies to both regimes on tax, before cess.
 | ₹2 crore – ₹5 crore | 25% | 25% |
 | Above ₹5 crore | **37%** | **25%** |
 
-The new regime **caps surcharge at 25%**, taking the maximum marginal rate from 42.744% (old) to **39%** (new) at the top.
+The new regime's **25% cap** takes the maximum marginal rate from 42.744% (old) to **39%** (new) at the top.
 
-Marginal relief applies at each surcharge threshold on the same principle as the rebate. New-regime tax on a total income of exactly ₹50,00,000 is ₹10,80,000 with no surcharge; at ₹50,01,000 the 10% surcharge would add ₹1,08,030, so relief caps the total at **₹10,81,000** — the tax at the threshold plus the ₹1,000 of excess. The cap binds up to a total income of about **₹51,61,194**.
+Marginal relief applies at each surcharge threshold on the same principle as the rebate. New-regime tax on a total income of exactly ₹50,00,000 is ₹10,80,000 with no surcharge. At ₹50,01,000 the 10% surcharge would add ₹1,08,030, so relief caps the total at **₹10,81,000**: the tax at the threshold plus the ₹1,000 of excess. The cap binds up to a total income of about **₹51,61,194**.
 
----
+</More>
 
 ## 4.4 What survives in the new regime
 
-This is the operative question for most salaried engineers. The new regime is not "no deductions"; it is "a short, specific list."
+"No deductions" is the popular summary, and it's wrong. There's a short, specific list, and most of it comes through your employer:
 
-### Available in the new regime
+- **The standard deduction** of ₹75,000, which is automatic.
+- **Your employer's contribution to your <Term id="NPS">pension account</Term> (NPS)**, up to **14% of Basic + <Term>DA</Term>**.
+- **Your employer's <Term id="EPF">provident fund</Term> (EPF) contribution.** One limit covers PF, NPS and superannuation together: anything your employer puts in above ₹7.5 lakh a year is taxable.
+- **Some benefits and reimbursements**, such as a company cab or your phone bill. For meal cards, [check with payroll first](/articles/personal-finance-india/salary-structuring#57-meal-cards-and-food).
+
+What goes is mostly the money you spend or invest yourself. Rent (HRA), the 80C basket, health insurance premiums, your own NPS contributions, education loan interest and interest on the home you live in: **none of these reduce your tax in the new regime.** So don't buy a tax-saving product to save tax you aren't being charged.
+
+<More title="Everything available in the new regime, with limits">
 
 | Item | Provision | Limit |
 |---|---|---|
 | **Standard deduction** | Section 19 | ₹75,000 |
 | **Employer's NPS contribution** | Section 124(2) (formerly 80CCD(2)) | **14% of Basic + DA** |
-| **Employer's EPF contribution** | Schedule II | Up to 12% of salary; combined employer contributions to PF + NPS + superannuation above ₹7.5 lakh/yr are taxable |
+| **Employer's EPF contribution** | Schedule II | Combined employer contributions to PF + NPS + superannuation above ₹7.5 lakh/yr are taxable |
 | **Gratuity on exit** | Section 19 (formerly 10(10)) | ₹20 lakh lifetime, non-government |
 | **Leave encashment on retirement** | Section 19 (formerly 10(10AA)) | ₹25 lakh lifetime, non-government |
-| **Home loan interest: let-out property** | Section 22 (formerly 24(b)) | **No limit**, but set-off of house property loss against other income is capped at ₹2 lakh |
-| **Employer-provided perquisites and reimbursements** | Section 17 and Rules | Meal cards, cab facility, telephone/internet against bills, relocation reimbursement, gift vouchers, children's education and hostel allowance; see [§5](/articles/personal-finance-india/salary-structuring) |
-| **Retirement corpus exemptions** | Schedule II | EPF maturity after 5 years, PPF, SSY |
+| **Home loan interest: let-out property** | Section 22 (formerly 24(b)) | **No limit**, but a loss can't be set off against salary, and should be treated as not carried forward |
+| **Employer-provided perquisites and reimbursements** | Section 17 and Rules | Cab facility, telephone bills, moving costs on a transfer, small gifts. Meal cards: [check with payroll](/articles/personal-finance-india/salary-structuring#57-meal-cards-and-food) |
+| **Retirement corpus exemptions** | Schedule II | EPF maturity after 5 years, <Term>PPF</Term>, <Term>SSY</Term> |
 | **Voluntary retirement compensation** | formerly 10(10C) | ₹5 lakh |
 | **Agniveer Corpus Fund** | formerly 80CCH | Full |
 
-### Not available in the new regime
+</More>
 
-- **Section 123 (80C)**: the ₹1.5 lakh basket: EPF employee contribution, PPF, ELSS, life insurance premium, tuition fees, 5-year tax-saver FD, NSC, home loan principal
-- **Section 124(1) and 124(1B)**: your *own* NPS contributions, including the additional ₹50,000
+<More title="Everything you give up in the new regime">
+
+- **Section 123 (80C)**, the ₹1.5 lakh basket: your own EPF contribution, PPF, <Term>ELSS</Term>, life insurance premium, tuition fees, 5-year tax-saver <Term>FD</Term>, <Term>NSC</Term>, home loan principal
+- **Your own NPS contributions**: within Section 123, plus the additional ₹50,000 under Section 124(3)
 - **Section 126 (80D)**: health insurance premium
 - **Section 129 (80E)**: education loan interest
 - **Section 133 (80G)**: donations
 - **Section 153 (80TTA/80TTB)**: savings account and deposit interest
-- **HRA exemption**
-- **LTA exemption**
+- **<Term>HRA</Term> exemption**, for rent
+- **<Term>LTA</Term> exemption**, for travel
+- **Children's education, hostel and uniform allowances**
 - **Home loan interest on self-occupied property** (the ₹2 lakh under old Section 24(b))
 - **Professional tax paid**
 
----
+</More>
 
 ## 4.5 The break-even calculation
 
-The old regime generally wins only for people who simultaneously pay significant rent in a metro *and* have a home loan, *or* who carry large education loan interest. For an early-career engineer renting a flat with no home loan, the new regime usually wins, often by a wide margin.
+The whole choice comes down to one sum. At your income, how much in deductions does it take to cancel out the old regime's higher rates?
 
-For any individual the question is arithmetic: whether your deductions exceed the point at which the old regime's higher rates are offset.
+Take a gross salary of **₹16,36,710**. The new regime charges ₹1,18,827, or ₹1,14,257 before cess. To owe the same under the old regime, your total income would have to fall to ₹10,05,857.
 
-### Worked from first principles
+```
+₹16,36,710 − ₹10,05,857 = ₹6,30,853
+```
 
-Take a gross salary of **₹16,36,710**.
+So the **break-even is about ₹6.31 lakh of total deductions**. Take off the ₹50,000 standard deduction and you need **₹5.81 lakh of *other* deductions** before the old regime wins at this income.
+
+<More title="The working behind that break-even">
 
 **Under the new regime:**
 
@@ -182,39 +236,52 @@ Take a gross salary of **₹16,36,710**.
   ]}
 />
 
-So total deductions must be:
-```
-₹16,36,710 − ₹10,05,857 = ₹6,30,853
-```
+</More>
 
-**Break-even ≈ ₹6.31 lakh of total deductions**, of which ₹50,000 is the standard deduction, so **₹5.81 lakh of *other* deductions** are needed before the old regime wins at this income level.
+### Can you actually reach ₹5.8 lakh?
 
-Published break-even tables circulate for every income level; they disagree with each other and with this method, mostly over whether the standard deduction sits inside the figure and whether marginal relief was applied. Compute your own rather than relying on one.
-
-### What ₹5.8 lakh of deductions actually requires
-
-For a salaried engineer, the realistic maximum stack under the old regime:
+Here's what a salaried engineer can realistically stack up under the old regime:
 
 | Deduction | Maximum | Realistic for most |
 |---|---:|---:|
 | Section 123 (80C) | ₹1,50,000 | ₹1,50,000, often filled by EPF alone |
-| Section 124(1B) (80CCD(1B)): NPS | ₹50,000 | ₹50,000 if you contribute |
+| Section 124(3) (80CCD(1B)): NPS | ₹50,000 | ₹50,000 if you contribute |
 | Section 126 (80D): health insurance | ₹75,000 (self ₹25k + senior parents ₹50k) | ₹25,000–₹75,000 |
 | HRA exemption | Formula-driven | ₹2,00,000–₹4,00,000 in a metro on real rent |
 | Section 22 (24(b)): home loan interest, self-occupied | ₹2,00,000 | ₹2,00,000 if you have a loan |
 | Section 129 (80E): education loan interest | No cap | Varies |
-| Professional tax | ₹2,400 | ₹2,400 |
+| Professional tax | ₹2,500 | Up to ₹2,500 |
 
----
+Rent and a home loan do the heavy lifting. Without at least one of them, or a big education loan, the total rarely gets there.
+
+You'll find break-even tables online for every income level. They disagree with each other and with this method, mostly over whether the standard deduction sits inside the figure and whether marginal relief was applied. Compute your own.
 
 ## 4.6 Choosing and switching
+
+If you're salaried with no business income, a wrong pick at work isn't final. You can choose again **every year**, when you file your return.
+
+In January or February your employer will ask you to declare a regime so it can work out the tax to cut from your salary (<Term>TDS</Term>). That declaration decides your cash flow during the year, not your legal position. You can declare new, find you had enough deductions for the old, and file under the old. The reverse works too. Excess TDS comes back as a refund, and if too little was cut, you pay the balance.
+
+**The catch is the date.** You make the choice by filing under your chosen regime **by the due date**.
+
+**If you have business or professional income, be more careful.** Once you've opted out of the new regime and returned to it, you cannot opt out again unless you stop having business income.
+
+<More title="The switching rules side by side">
 
 | | Salaried, no business income | With business or professional income |
 |---|---|---|
 | Default | New regime | New regime |
-| Can you switch? | **Yes, every year**, at the time of filing | **Once only.** Having opted out of the new regime and returned to it, you cannot opt out again |
-| How | Simply file under the chosen regime by the due date | Form 10-IEA (under the old Act's numbering; the successor form under the 2025 Act) |
+| Can you switch? | **Yes, every year**, at the time of filing | **Once only.** Having opted out of the new regime and returned to it, you cannot opt out again unless you stop having business income |
+| How | Simply file under the chosen regime by the due date | Choose it in the return itself, filed by the due date. Form 10-IEA is gone |
 
-**Your employer's declaration is not your final choice.** In January or February your employer will ask you to declare a regime so it can compute TDS. If your circumstances change, you can still file under the other regime and claim a refund or pay the balance. The declaration determines cash flow during the year, not your legal position.
+</More>
 
-**A practical consequence:** if you declare the new regime to your employer and later discover you had enough deductions for the old regime, you can still switch when filing. The reverse also holds. Excess TDS comes back as a refund.
+<OneThing title="Add up your old-regime deductions">
+  Go down the table in §4.5, write your own number beside each row, and add the
+  ₹50,000 standard deduction. Then enter your CTC in the
+  [salary calculator](/articles/personal-finance-india/calculator). It shows the
+  deductions you'd need for the old regime to win. If your total is lower, pick
+  the new one.
+</OneThing>
+
+If the new regime wins, your investments stop cutting your tax bill and your payslip starts to matter more. [Chapter 5](/articles/personal-finance-india/salary-structuring) goes through which parts of it can still be tax-free.

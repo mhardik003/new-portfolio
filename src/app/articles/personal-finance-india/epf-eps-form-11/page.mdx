@@ -5,199 +5,208 @@ export const metadata = {
 
 # 7. EPF, EPS, Form 11, VPF and Gratuity
 
-*The mandatory savings layer. This page contains the two most commonly-believed falsehoods in Indian salaried finance, and corrects both.*
+You're quitting without another job lined up. You've got a few months of rent to cover, and a provident fund balance that looks like exactly the right size.
 
----
+<Guess
+  question="How long must you be out of work before you can withdraw all of it?"
+  options={['You can take it straight away', '2 months', '12 months']}
+  answer={2}
+>
+
+**12 months.** It used to be two. In November 2026 the provident fund board approved going back to two, but that isn't in force yet.
+
+You may be able to take out about 75% without that wait. But withdraw before you've done five years and you can owe tax on it.
+
+</Guess>
+
+Your provident fund is probably the first serious money you'll save, and it happens without you. That's the good part. The catch is that most people learn the rules on the day they need the cash. A few of those rules can cost you years of credit or a large sum, and they're easy to follow once you've seen them.
 
 <ChapterIndex slug="epf-eps-form-11" />
 
 ## 7.1 The structure
 
-Three separate things sit inside what people call "PF":
+What your payslip calls "PF" is really three things:
 
-| Scheme | What it is | Who funds it |
-|---|---|---|
-| **EPF**: Employees' Provident Fund | A lump-sum retirement account earning a declared rate of interest | You (12%) + employer (part of its 12%) |
-| **EPS**: Employees' Pension Scheme, 1995 | A defined-benefit *pension*: a monthly payment for life, not a balance | Employer only (8.33%, capped) |
-| **EDLI**: Employees' Deposit Linked Insurance | A life insurance benefit to your nominee if you die in service | Employer (0.50% of wages) |
+- **Your savings (<Term>EPF</Term>).** You and your employer both pay in. It earns interest, and the balance is yours.
+- **A pension (<Term>EPS</Term>).** Part of your employer's money may go here instead. It pays you monthly for life, from age 58. There's no balance to withdraw.
+- **Life insurance (<Term>EDLI</Term>).** If you die while employed, it pays your nominee up to ₹7,00,000. Your employer covers the cost.
 
-All three operate under the **Employees' Provident Funds and Miscellaneous Provisions Act, 1952**, administered by the **EPFO**. The Act applies to establishments with **20 or more employees**.
+**Many engineers aren't in the pension scheme at all.** If your basic pay was above the legal limit when you first joined PF, you're normally outside it, and your employer's whole share goes into your savings. Your passbook settles it: look for a monthly EPS credit.
 
----
+<More title="Full names, who runs it, and under which law">
 
-## 7.2 How the contributions split
+- EPF is the **Employees' Provident Fund**, EPS is the **Employees' Pension Scheme**, and EDLI is **Employees' Deposit Linked Insurance**.
+- The **Employees' Provident Fund Organisation (<Term>EPFO</Term>)** runs all three.
+- They now sit under the **Code on Social Security, 2020** and new schemes notified on **29 June 2026**. The EPF Scheme, 2026 replaced the 1952 one.
+- PF applies to establishments with **20 or more employees**.
+- The limit for joining EPS counts Basic plus Dearness Allowance (<Term>DA</Term>), an inflation top-up that's rare in private tech.
+- EPS is a defined-benefit pension, with a small government top-up.
+- The EDLI payout is calculated from your recent wages.
 
-**Statutory wages** for this purpose = **Basic + Dearness Allowance** (plus retaining allowance, where applicable). Under the Labour Codes, this must be at least 50% of total remuneration (see [§2.3](/articles/personal-finance-india/offer-letter#23-the-labour-codes-changed-your-payslip)).
+</More>
 
-```
-YOU contribute       12% of Basic + DA          →  all of it to EPF
+## 7.2 How much goes in
 
-EMPLOYER contributes 12% of Basic + DA, split:
-     8.33% of wages, capped at 8.33% of ₹15,000  →  EPS   (max ₹1,250/month)
-     the remainder                                →  EPF
+You put in **12% of your basic pay**. Your employer puts in 12% too, but it's allowed to stop counting at a basic of **₹25,000 a month**. That limit is called the **wage ceiling**.
 
-EMPLOYER also pays   0.50% of wages              →  EDLI
-                     0.50% of wages              →  EPFO administrative charges
-```
+On a ₹75,000 basic, your employer's share looks like this:
 
-### Worked example: Basic ₹75,000/month
-
-| | Monthly |
+| Employer policy | Employer's monthly PF contribution |
 |---|---:|
-| Your contribution (12% of ₹75,000) | ₹9,000 → EPF |
-| Employer contribution (12% of ₹75,000) | ₹9,000, split as: |
-| &nbsp;&nbsp;→ to EPS (8.33% of ₹15,000, capped) | ₹1,250 |
-| &nbsp;&nbsp;→ to EPF (₹9,000 − ₹1,250) | ₹7,750 |
-| **Total into EPF each month** | **₹16,750** |
-| **Total into EPS each month** | **₹1,250** |
+| PF on **full Basic** | ₹9,000 |
+| PF **restricted to the ₹25,000 ceiling** | ₹3,000 |
 
-Annual: **₹2,01,000 into EPF, ₹15,000 into EPS.**
+That's a gap of **₹6,000 a month, or ₹72,000 a year**, and the headline cost-to-company (<Term>CTC</Term>) figure won't show it.
 
-### The ₹15,000 wage ceiling
+Whether you *lose* it depends on your offer. If employer PF is counted inside a fixed CTC, a capped employer usually pays you the rest as taxable salary. If it's paid on top, you simply get less.
 
-The ceiling of **₹15,000/month** has been unchanged since **1 September 2014**. It does two things:
+**To see which one you have,** open your passbook and add up your employer's monthly EPF and EPS credits. If your basic is above the ceiling and the total is about ₹3,000, you're capped. (It would have been ₹1,800 before the ceiling rose in September 2026.) If the total tracks 12% of your basic, you're not.
 
-1. **It caps the EPS contribution absolutely.** Regardless of your salary, at most ₹1,250/month goes to your pension. This is why EPS pensions are small.
-2. **It defines the employer's *minimum* obligation for EPF.** An employer may lawfully contribute 12% of ₹15,000 (= ₹1,800/month) rather than 12% of your actual Basic.
+<More title="Where every rupee goes, with a ₹75,000 example">
 
-**This is the single most valuable thing to check in an offer.** At a ₹75,000 Basic:
+The employer's 12% depends on whether you're in the pension scheme:
 
-| Employer policy | Employer's monthly EPF contribution |
-|---|---:|
-| PF on **full Basic** | ₹7,750 |
-| PF **restricted to the ₹15,000 ceiling** | ₹550 |
+- **In EPS:** 8.33% of wages, capped at 8.33% of ₹25,000 (max **₹2,083/month**), goes to EPS. The rest goes to EPF.
+- **Not in EPS:** all of it goes to EPF.
 
-A difference of **₹7,200 a month (₹86,400 a year)** in employer-funded retirement savings, invisible on the CTC line. Ask explicitly: *"Does the company contribute PF on full Basic or restrict it to the statutory ceiling?"*
+Your own 12% always goes to EPF. This employer pays PF on full Basic:
 
-> **Status, August 2026:** the ₹15,000 ceiling is under active revision. In **January 2026** the Supreme Court directed the Centre and EPFO to decide within four months, following a public interest litigation. Reporting indicates the Finance Ministry has cleared a revision to **₹25,000**, with a likely effective date around **1 April 2027**. **Not yet notified.** If implemented, it would raise both the minimum employer obligation and the EPS cap (to roughly ₹2,083/month).
+| Monthly | In EPS | Not in EPS |
+|---|---:|---:|
+| Your contribution (12% of ₹75,000), all to EPF | ₹9,000 | ₹9,000 |
+| Employer contribution (12% of ₹75,000) | ₹9,000 | ₹9,000 |
+| &nbsp;&nbsp;→ to EPS (8.33% of ₹25,000, capped) | ₹2,083 | ₹0 |
+| &nbsp;&nbsp;→ to EPF (the rest) | ₹6,917 | ₹9,000 |
+| **Total into EPF each month** | **₹15,917** | **₹18,000** |
+| **Total into EPS each month** | **₹2,083** | **₹0** |
 
----
+Over a year, in EPS: **₹1,91,004 into EPF, ₹24,996 into EPS.** Not in EPS: **₹2,16,000 into EPF.**
 
-## 7.3 Interest
+The ₹72,000 gap between a full and a capped employer is the same in or out of EPS. If you're in, ₹2,083 of either figure goes to the pension, leaving just ₹917 for EPF at the ceiling.
 
-- **Declared annually** by the EPFO's Central Board of Trustees and ratified by the Ministry of Labour and Employment.
-- **FY 2025-26: 8.25% per annum**, notified after the 239th CBT meeting in March 2026. This was the fourth consecutive year at 8.25%.
-- Credited in bulk after declaration. For FY 2025-26, EPFO completed crediting roughly **₹1.44 lakh crore to about 34 crore accounts by 15 July 2026**, through the new centralised CITES system.
-- Interest is calculated on **monthly running balances** but credited annually.
-- **No interest accrues on EPS**: EPS is a defined-benefit pension, not an accumulating balance.
-- An account becomes **inoperative** after 36 months with no contribution and the member has reached 58; before that, dormant accounts continue to earn interest.
+Your employer also pays 0.50% of wages for EDLI (max ₹125/month) and 0.50% of wages for EPFO administrative charges.
 
-> **The FY 2026-27 rate has not been declared as of August 2026.** It is typically announced between February and May of the following year.
+</More>
 
----
+<More title="What counts as wages, and what the ceiling does">
 
-## 7.4 UAN: your permanent identifier
+**Wages** here means Basic + DA, plus retaining allowance where applicable. Under the Labour Codes, allowances above half your total remuneration are added back and count as wages (see [§2.3](/articles/personal-finance-india/offer-letter#23-the-labour-codes-changed-your-payslip)).
 
-The **Universal Account Number** is a 12-digit number issued once and retained for life across every employer.
+The ceiling has been **₹25,000/month since 17 September 2026**. Before that it was ₹15,000, unchanged since September 2014. It does three things:
 
-- Every EPF account you hold links to it as a **Member ID**.
-- Activate it at the [EPFO Member Portal](https://unifiedportal-mem.epfindia.gov.in) using your Aadhaar-linked mobile number.
-- **Seed KYC**: Aadhaar, PAN and bank account. Before you need it, not when you need it. Unseeded KYC is the most common cause of stuck claims.
-- View the **passbook** at [passbook.epfindia.gov.in](https://passbook.epfindia.gov.in) to see employee share, employer share, EPS contributions and interest, per employer.
-- **File e-nomination.** Without a nomination, EDLI and EPF settlement to your family requires succession documentation. This takes ten minutes and is routinely skipped.
+1. **It caps the EPS contribution.** Whatever your salary, at most ₹2,083/month goes to your pension (it was ₹1,250). This is why EPS pensions are small.
+2. **It sets the employer's minimum for EPF.** An employer may lawfully contribute 12% of ₹25,000 (= ₹3,000/month) rather than 12% of your actual Basic.
+3. **It decides who must join.** EPF members outside EPS with wages up to ₹25,000 must now join EPS.
 
-### Transfer between jobs
+If your PF was capped at ₹15,000, it moved automatically to ₹25,000, or to your actual wages if lower. If you already contributed on higher wages, that wage base is unchanged.
 
-Since the introduction of the centralised system, **PF transfer on job change is largely automatic** where the UAN is correctly linked and KYC is seeded. Where it is not, file **Form 13** through the member portal.
+</More>
 
-**Why transfer rather than withdraw:**
-- **Continuity of service** is what counts toward the 5-year rule for tax-free withdrawal ([§7.7](#77-tax-treatment-of-pf)) and the 10-year rule for EPS pension ([§7.9](#79-eps-the-pension)). Withdrawing resets the clock.
-- The balance keeps compounding at the declared rate.
+## 7.3 What it earns
 
----
+**8.25% for the financial year 2025-26**, the third year in a row at that rate. The rate is declared once a year, when the year is nearly over or already finished. As of December 2026, the rate for 2026-27 hasn't been announced.
+
+Your balance keeps earning after you leave a job. You don't need to rush the money out.
+
+<More title="How and when interest is credited">
+
+- The rate is **declared annually** by the EPFO's Central Board of Trustees (CBT) and ratified by the Ministry of Labour and Employment. It's typically announced between February and May of the following year.
+- The 8.25% for FY 2025-26 was notified after the 239th CBT meeting in March 2026. EPFO finished crediting it by **15 July 2026**.
+- Interest is calculated on **monthly running balances** but credited annually, in bulk.
+- **No interest accrues on EPS.** It is a pension, not a balance.
+- An account becomes **inoperative**, and stops earning, only if you retired after 55, migrated permanently or died, and the money then sat unclaimed for 36 months.
+
+</More>
+
+## 7.4 One number, every job
+
+Your Universal Account Number (<Term>UAN</Term>) is a 12-digit number that stays with you for life. Each employer opens an account under it, called a **Member ID**.
+
+Three small jobs save a lot of pain later:
+
+- **Activate your UAN** in the government's **UMANG app**. You'll need your Aadhaar-linked mobile number and a face scan. This moved off the EPFO website in July 2026.
+- **Link your Aadhaar, <Term>PAN</Term> and bank account** (your <Term>KYC</Term>). Missing details are the most common cause of stuck claims.
+- **Name a nominee.** Without one, your family needs succession documents to get the money.
+
+Your [passbook](https://passbook.epfindia.gov.in) shows what you paid, what each employer paid, the pension credits and the interest.
+
+### Changing jobs? Transfer it, don't withdraw it
+
+The transfer is now largely automatic if your UAN is linked and your KYC is done. If it doesn't happen, file **Form 13** through the member portal.
+
+Withdrawing instead resets two clocks: the **5 years** you need for [tax-free withdrawal](#77-tax-treatment-of-pf), and the **10 years** you need for [the pension](#79-eps-the-pension). Transferring keeps both running, and your balance keeps growing.
 
 ## 7.5 Form 11: what it actually is
 
-**Form 11 is a self-declaration submitted when you join a new employer covered by the EPF Act.** That is its entire function.
+It's a form you fill in when you join, and all it does is tell your new employer about your PF history.
 
-### What Form 11 does
+You may have heard that it can raise your PF. That's widely repeated, and wrong. **Form 11 does not increase your PF contribution, and it creates no obligation on your employer to contribute more.**
 
-1. Declares whether you were **previously a member** of EPF or EPS.
-2. Provides your **UAN and previous Member ID**, enabling automatic transfer of your old balance.
-3. Captures KYC details: Aadhaar, PAN, bank account.
-4. Establishes whether you qualify as an **"excluded employee."**
+It does matter in one case: staying out of PF entirely. For that, **both** of these must be true:
 
-### The "excluded employee" provision
+- You're **not already an EPF member** from an earlier job.
+- Your basic (plus DA) is **above ₹25,000 a month** when you'd otherwise have to join.
 
-You may opt **out** of EPF entirely if **all** of the following hold:
+A bigger salary later doesn't get you out. You remain a member until you withdraw in full. For most engineers, the only chance to opt out was the very first job.
 
-- You were **never** an EPF or EPS member in any previous employment, **and**
-- Your **Basic + DA at the time of joining exceeds ₹15,000/month**, **and**
-- Both you and your employer agree.
+<More title="What Form 11 asks for">
 
-Also treated as excluded: someone already drawing an EPS pension, and someone who has fully withdrawn their EPF and settled out of the scheme.
+1. Whether you were **previously a member** of EPF or EPS.
+2. Your **UAN and previous Member ID**, so your old balance can transfer automatically.
+3. KYC details: Aadhaar, PAN, bank account.
+4. Whether you qualify as an **"excluded employee"**, the official name for someone who can stay out.
 
-**Once you have been an EPF member, you cannot become an excluded employee again** by taking a higher-paying job. Membership is sticky. For most engineers, the excluded-employee route was available only at the very first job, and is gone thereafter.
+It cannot elect a higher contribution rate or compel an employer to raise its own.
 
-### What Form 11 does **not** do
-
-> **Form 11 does not increase your PF contribution, and it creates no obligation on your employer to contribute more.**
-
-This is worth stating flatly because the opposite is widely repeated. Form 11 is a *joining declaration*. It records history and identity. It contains no mechanism to elect a higher contribution rate, and nothing in it compels an employer to raise its own contribution.
-
-The two actual mechanisms for putting more into PF are described next, and they behave very differently from each other.
-
----
+</More>
 
 ## 7.6 The two real ways to contribute more
 
-### Mechanism A: Joint declaration under Para 26(6)
+**Ask your employer to pay on your full basic.** This is a joint declaration under **Para 9(4)** of the EPF Scheme, 2026. HR may still call it **Para 26(6)**, its old name. You both contribute 12% of your actual basic. Your employer has to agree, and you can't force it. Most large Indian employers already do this as policy.
 
-**Paragraph 26(6) of the EPF Scheme, 1952** permits contributions on wages **above** the ₹15,000 statutory ceiling.
+**Pay in more yourself.** This is the Voluntary Provident Fund (<Term>VPF</Term>). You can put in up to **100%** of your basic, at the same interest rate and with the same lock-in.
 
-| | Detail |
-|---|---|
-| **What it does** | Both you *and* your employer contribute 12% of your **actual** Basic + DA, not 12% of ₹15,000 |
-| **Who must agree** | **Both parties.** The word "joint" is doing real work here: this is an agreement, not an election |
-| **How** | A joint declaration signed by employee and employer, submitted to the jurisdictional EPFO office, accompanied by a copy of Form 11 and the salary slip or statement for the joining month. Per EPFO's circular on the subject, new joiners contributing above the ceiling should have the Para 26(6) declaration as part of the joining kit |
-| **Effect on EPS** | **None.** The EPS contribution stays capped at ₹1,250/month regardless. The entire increase goes to EPF |
-| **Can you compel your employer?** | **No.** An employer's statutory obligation is 12% of ₹15,000. Contributing above that is voluntary on the employer's part |
+Here's the second popular myth: *"If I raise my contribution, my company has to raise theirs."* **It doesn't.** With VPF, assume all the extra money is yours.
 
-Most large Indian employers already contribute on full Basic as a matter of policy, in which case Para 26(6) has effectively been exercised for you. Check your passbook: if the employer's monthly EPF credit is around ₹550, you are on the ceiling; if it tracks 12% of your Basic, you are not.
-
-### Mechanism B: Voluntary Provident Fund (VPF)
-
-| | Detail |
-|---|---|
-| **What it does** | You contribute **more than 12%** of Basic + DA, up to **100%** of it |
-| **Who must agree** | You declare it to your employer's payroll; the employer deducts it and remits it to the same EPF account under your UAN |
-| **Employer matching** | **None. The employer is never obliged to match VPF, and in practice does not.** VPF is entirely employee-funded |
-| **Interest rate** | Same as EPF: 8.25% for FY 2025-26 |
-| **Lock-in** | Same as EPF: until retirement or a permitted exit |
-| **Changing it** | Usually only at the start of a financial year, and typically cannot be reduced mid-year. Employer policies vary |
-
-> **The second correction:** *"If I increase my contribution, my company has to increase theirs too"* is false. Under VPF, the employer contributes nothing extra. Under Para 26(6), the employer contributes more only because it has *agreed* to, and its agreement is what makes the declaration joint.
-
-### Side by side
-
-| | Para 26(6) | VPF |
+| | Para 9(4) | VPF |
 |---|---|---|
 | Raises **your** contribution | Yes, to 12% of actual Basic | Yes, up to 100% of Basic |
-| Raises **employer's** contribution | Yes, **if the employer agrees** | **No** |
-| Requires employer consent | **Yes** | Practically yes (payroll must process it), but it is not a joint statutory declaration |
-| Increases EPS | No | No |
-| Counts toward the ₹2.5 lakh interest-tax threshold | Yes | Yes |
-| Counts toward Section 123 (80C) | Yes | Yes, old regime only |
+| Raises **employer's** contribution | Yes, **if the employer agrees** | **No**, unless it chooses to match |
+| Requires employer consent | **Yes** | No joint declaration, but payroll must process it |
+| Increases your EPS pension | No | No |
+| Counts toward the [₹2.5 lakh interest-tax limit](#77-tax-treatment-of-pf) | Yes | Yes |
+| Counts toward Section 123 (80C) | Yes, old regime only | Yes, old regime only |
 
----
+<More title="How to set up either one">
+
+**Para 9(4)**
+
+- It needs an agreement in writing, signed by employee and employer. Ask HR what the EPFO office currently wants with it; the old process used a copy of Form 11 and a salary slip.
+- An employer's statutory obligation is 12% of ₹25,000. Contributing above that is voluntary on its part.
+- If you're in EPS, that contribution stays capped at ₹2,083/month. The entire increase goes to EPF.
+
+**VPF**
+
+- You contribute more than 12% of Basic + DA. Payroll deducts it and pays it into the same EPF account.
+- It earns the EPF rate: 8.25% for FY 2025-26.
+- You can reduce or stop it at any time. So can the employer, for anything extra it pays. Ask payroll how soon a change takes effect.
+- The [withdrawal rules](#78-withdrawals-and-advances) are the same as for EPF.
+
+</More>
 
 ## 7.7 Tax treatment of PF
 
-EPF is nominally **EEE**: exempt on contribution, exempt on accrual, exempt on withdrawal. Three carve-outs matter.
+PF is mostly tax-free: when your employer pays in, while it grows, and when you take it out. There are three ways to spoil that.
 
-### (a) Interest on contributions above ₹2.5 lakh
+**1. Withdrawing before five years.** After **5 years of continuous service**, a withdrawal is fully tax-free. Before that, it's generally taxable. Your years add up across employers, but only if you **transferred** the balance each time. Three jobs of two years each, with transfers, count as six. Withdraw in between and you start again from zero.
 
-Introduced by the Finance Act 2021 and carried into the Income-tax Act, 2025.
+**2. Putting in more than ₹2.5 lakh a year yourself.** Interest on the amount above that is taxed. Your employer's money doesn't count towards the limit. Compulsory PF alone won't get most engineers there, since it takes a basic of about ₹1,73,600 a month. VPF will. On a ₹75,000 basic you already put in ₹1,08,000 a year, so the tax starts once VPF passes roughly ₹1,42,000.
 
-- Where **your own** contribution (EPF + VPF combined) exceeds **₹2,50,000** in a tax year, the interest on the excess is **taxable** as income from other sources.
-- Where the employer makes **no** contribution at all (relevant to government GPF, not to private-sector engineers), the threshold is **₹5,00,000**.
-- **Employer contributions are not counted** in this threshold.
-- Your **closing balance as at 31 March 2021 and all interest on it remain fully exempt.** The computation applies only to contributions from 1 April 2021 onward.
-- EPFO maintains **two sub-accounts** (taxable and non-taxable) and applies **TDS at 10%** where PAN is seeded, 20% where it is not.
+**3. Very large employer contributions.** If your employer's payments into EPF, the National Pension System (<Term>NPS</Term>) and approved superannuation cross **₹7,50,000** a year in total, the excess is taxed, in both regimes.
 
-**What this means in practice:** ₹2.5 lakh of employee contribution corresponds to a Basic of about ₹1,73,600/month. Most engineers will not breach it through mandatory EPF alone. **You breach it through VPF.** In the ₹75,000-Basic example, mandatory contribution is ₹1,08,000 a year, so VPF above roughly ₹1,42,000 a year begins generating taxable interest.
+Your own contributions can also cut your tax bill, but in the **old regime only**. They count towards the ₹1.5 lakh Section 123 limit (formerly 80C), and compulsory PF alone fills a large part of it.
 
-### (b) The five-year rule on withdrawal
+<More title="Early withdrawal: what's taxed, and the tax deducted upfront">
 
 | Situation | Treatment |
 |---|---|
@@ -205,145 +214,164 @@ Introduced by the Finance Act 2021 and carried into the Income-tax Act, 2025.
 | Withdrawal before 5 years | **Taxable.** The employer's contribution and the interest are taxed as salary; your own contribution is taxed to the extent Section 123 (80C) was claimed on it; interest on your contribution is taxed as income from other sources |
 | Before 5 years, but employment ended due to **ill health, employer closing down, or reasons beyond your control** | Exempt |
 
-**Continuous service is cumulative across employers, provided you transferred rather than withdrew.** Three jobs of two years each, with balances transferred, count as six years. Withdraw between jobs and the clock restarts; this is the concrete cost of "closing the PF account" when changing jobs.
+**<Term>TDS</Term> on early withdrawal:** 10% under **Section 392(7)** (formerly Section 192A) where the amount is **₹50,000 or more** and service is under 5 years. Without PAN, 20%. Submit **Form 121** (which replaced Forms 15G/15H from 1 April 2026) if your total income is below the taxable limit.
 
-**TDS on early withdrawal:** 10% under **Section 392(7)** (formerly Section 192A) where the amount is **₹50,000 or more** and service is under 5 years. Without PAN, at the maximum marginal rate. Submit **Form 121** (which replaced Forms 15G/15H from 1 April 2026) if your total income is below the taxable limit.
+</More>
 
-### (c) The ₹7.5 lakh aggregate employer cap
+<More title="The ₹2.5 lakh and ₹7.5 lakh rules in detail">
 
-Employer contributions to **EPF + NPS + approved superannuation** combined, exceeding **₹7,50,000** in a year, are a **taxable perquisite**, as is the annual accretion (interest and returns) on the excess. Applies in **both** regimes. Relevant at very high Basic levels or where an employer offers all three.
+**Interest on your contributions above ₹2,50,000**
 
-### Section 123 (80C)
+- Introduced by the Finance Act 2021 and carried into the Income-tax Act, 2025. The limit counts EPF + VPF combined, per tax year, and the interest is taxed as income from other sources.
+- Where the employer makes **no** contribution at all (relevant to the government's General Provident Fund, not to private-sector engineers), the threshold is **₹5,00,000**.
+- Your **closing balance as at 31 March 2021 and all interest on it remain fully exempt.** The computation applies only to contributions from 1 April 2021 onward.
+- EPFO maintains **two sub-accounts** (taxable and non-taxable) and applies **TDS at 10%** where PAN is linked, 20% where it is not.
 
-Your own EPF and VPF contributions qualify within the ₹1.5 lakh Section 123 (formerly 80C) basket: **old regime only.** For most engineers, mandatory EPF alone fills a large part of the ₹1.5 lakh.
+**Employer contributions above ₹7,50,000**
 
----
+- The excess is a taxable perquisite, and so is the interest and returns on it each year. This is relevant at very high Basic levels or where an employer offers all three schemes.
+
+The tax-free-at-every-stage treatment is known as **<Term>EEE</Term>**.
+
+</More>
 
 ## 7.8 Withdrawals and advances
 
-You cannot treat EPF as a savings account, but it is not fully locked either.
+Taking out part of your money has become easier. Taking out all of it after you leave a job has become slower.
 
-### Full settlement (Form 19)
+**Part of it:** after **12 months** as a member you can withdraw for illness, education, marriage, housing or special circumstances. You have to leave **25%** behind, so about 75% is available.
 
-Permitted on:
-- Retirement at 58 or later
-- **Two months of continuous unemployment** after leaving a job
-- Permanent migration abroad
-- Permanent total incapacity
+**All of it:** after losing or leaving a job, you wait until you've been unemployed for **12 months**. There's no wait if you retire at 55 or later, move abroad, are retrenched, take voluntary retirement or are permanently unable to work.
 
-### Partial advances (Form 31)
+<Callout type="warning" title="Easier rules are approved, not in force">
 
-Available against specified grounds, each with its own eligibility period and limit:
+On **19 November 2026** EPFO's board approved cutting the minimum balance to **10%** and the unemployment wait to **2 months**. As of 29 December 2026 this has **not been notified**, so you can't use it. Until it is, plan on 25% and 12 months.
 
-| Purpose | Broad eligibility | Limit (indicative) |
-|---|---|---|
-| Purchase or construction of a house | 5 years of service | Up to 36 months' wages (Basic+DA), subject to conditions |
-| Home loan repayment | 10 years of service | Up to 36 months' wages |
-| Marriage: self, children, siblings | 7 years of service | 50% of your own contribution + interest |
-| Post-matriculation education: self or children | 7 years of service | 50% of your own contribution + interest |
-| Medical treatment: self or family | No minimum service | 6 months' wages or your own share, whichever is less |
-| Natural calamity | n/a | As notified |
-| One year before retirement | Age 57+ | Up to 90% of the total balance |
+</Callout>
 
-Limits and conditions are revised periodically by EPFO circular. Confirm the current position on the member portal before planning around any figure here.
+<More title="Which form, how often and how long">
 
-### EDLI
+**Full settlement (Form 19)**
 
-If you die in service, your nominee receives an insurance benefit under EDLI, currently a **maximum of ₹7,00,000**, calculated from your recent wages. This is a genuine benefit and one more reason to complete e-nomination.
+| Situation | Wait |
+|---|---|
+| Losing or leaving a job | **12 months of unemployment** (was 2) |
+| Retirement at 55 or later | None |
+| Permanent incapacity | None |
+| Moving abroad | None |
+| Retrenchment or voluntary retirement | None |
 
----
+If you have under 10 years in EPS, the EPS lump sum has its own, longer wait: **36 months**.
+
+**Partial advances (Form 31)**
+
+The minimum withdrawal is ₹1,000.
+
+| Purpose | How often |
+|---|---|
+| Illness | Confirm on the member portal |
+| Education | 10 times |
+| Marriage | 5 times |
+| Housing | 5 times |
+| Special circumstances | Twice a financial year |
+
+</More>
 
 ## 7.9 EPS: the pension
 
-The most misunderstood component, largely because people expect it to behave like EPF.
+If your passbook shows no EPS credits, you're not in the scheme and can skip this section.
 
-### Key facts
+If you are in it, keep your expectations low. **A full 35-year career produces roughly ₹13,200 a month.** That's in the rupees of the day, decades from now, with no protection against inflation. It's small because the scheme ignores any salary above the ceiling.
 
-- **Only the employer contributes**: 8.33% of wages, **capped at 8.33% of ₹15,000 = ₹1,250/month.**
-- **You cannot contribute to EPS.** VPF does not increase it. Para 26(6) does not increase it.
-- **It is not a balance.** You do not accumulate ₹1,250 a month plus interest. You accrue an *entitlement* to a monthly pension.
-- **Minimum 10 years of eligible service** to qualify for a pension. Below 10 years, you may withdraw the EPS corpus (Form 10C) instead.
-- **Pension starts at age 58.** Early pension from 50 at a reduced rate; deferring to 60 increases it.
-- Contributions stop once you turn 58.
+You also can't top it up. Neither VPF nor Para 9(4) adds to it. Your EPF, NPS and own investments have to do the retirement work.
 
-### The formula
+**You need 10 years of service to get a pension.** With less, you can take a lump sum instead, after a 36-month wait. The pension starts at 58.
+
+<More title="How the pension is calculated">
 
 ```
 Monthly pension = (Pensionable Salary × Pensionable Service) / 70
 ```
 
-- **Pensionable Salary** = average of the **last 60 months'** pensionable wages, capped at ₹15,000 unless you successfully opted for higher pension.
-- **Pensionable Service** = completed years of eligible service. Service of 20 years or more receives a **2-year bonus**.
-
-### What this produces
+- **Pensionable Salary** = average of the **last 60 months'** pensionable wages, capped at the wage ceiling unless you successfully opted for higher pension. As we read the new scheme, the ceiling applies period by period, so service before 17 September 2026 counts at no more than ₹15,000.
+- **Pensionable Service** = completed years of eligible service. Retiring on superannuation with 20 years or more adds a **2-year bonus**.
 
 | Pensionable salary | Service | Monthly pension |
 |---:|---:|---:|
-| ₹15,000 | 10 years | ₹2,143 |
-| ₹15,000 | 20 years (+2 bonus = 22) | ₹4,714 |
-| ₹15,000 | 30 years (+2 bonus = 32) | ₹6,857 |
-| ₹15,000 | 35 years (+2 bonus = 37) | ₹7,929 |
+| ₹25,000 | 10 years | ₹3,571 |
+| ₹25,000 | 20 years (+2 bonus = 22) | ₹7,857 |
+| ₹25,000 | 30 years (+2 bonus = 32) | ₹11,429 |
+| ₹25,000 | 35 years (+2 bonus = 37) | ₹13,214 |
 
-**A full 35-year career produces a pension of roughly ₹7,900 per month, in nominal rupees, decades from now.** The minimum pension under EPS-95 is ₹1,000/month.
+These assume ₹25,000 throughout. Service before September 2026 would bring the figure down. The minimum pension is ₹1,000/month.
 
-The reason is entirely the ₹15,000 cap. If the ceiling rises to ₹25,000 as reported, the same 35-year career would produce roughly ₹13,200/month, still not a retirement plan on its own.
+</More>
 
-**The correct way to hold this:** EPS is a small inflation-unprotected annuity, not a retirement solution. The retirement work is done by EPF, NPS and your own investing.
+<More title="Who pays in, early pension and lump sums">
 
-### Higher pension
+- **Your employer funds it**: 8.33% of wages, capped at 8.33% of ₹25,000 = ₹2,083/month. The Central Government adds 1.16%, still on at most ₹15,000 of wages (max ₹174/month). You cannot contribute.
+- **You don't accumulate ₹2,083 a month plus interest.** You accrue an *entitlement* to a monthly pension.
+- Early pension is available from 50 at a reduced rate; deferring to 60 increases it.
+- Contributions stop once you turn 58.
+- The lump sum for under 10 years of service is claimed on Form 10C.
 
-The Supreme Court judgment of **4 November 2022** permitted certain employees to opt for pension computed on **actual salary** rather than the capped ₹15,000, subject to conditions on prior joint options and the payment of arrears. EPFO opened application windows in 2023.
+</More>
 
-> **Status, August 2026:** implementation continues to be litigated and administratively revised, with disputes over eligibility, the treatment of past joint options, arrears computation, and which salary components count. If you applied, track your specific application; if you did not, the windows for most categories have closed. Treat any general statement about "higher pension" with caution and verify against EPFO's current circulars for your own case.
+<More title="Pension on your actual salary: the 2022 Supreme Court ruling">
 
----
+The Supreme Court judgment of **4 November 2022** permitted certain employees to opt for pension computed on **actual salary** rather than the capped wage (₹15,000 at the time), subject to conditions on prior joint options and the payment of arrears. EPFO opened application windows in 2023.
+
+**Status, August 2026:** implementation continues to be litigated and administratively revised, with disputes over eligibility, the treatment of past joint options, arrears computation, and which salary components count. If you applied, track your specific application; if you did not, the windows for most categories have closed. Verify your own case against EPFO's current circulars.
+
+</More>
 
 ## 7.10 Gratuity
 
-Governed by the **Payment of Gratuity Act, 1972**, and now also engaged by the Code on Social Security, 2020.
+Gratuity is a thank-you payment from your employer, set by law. The thanks normally start at **5 years** with the **same employer**. Unlike PF, your years don't carry over when you switch.
 
-### The formula
-
-```
-Gratuity = (Last drawn Basic + DA) × 15/26 × completed years of service
-```
-
-The 15/26 represents 15 days' wages for each completed year, on the basis of a 26-day working month.
-
-**Eligibility:** 5 years of continuous service with the **same employer**. Unlike EPF, this does **not** carry across employers. Waived in the event of death or permanent disablement.
-
-**Rounding:** service beyond a completed year is rounded up if it exceeds 6 months. 5 years 7 months counts as 6 years; 5 years 5 months counts as 5.
-
-**Tax exemption:** up to **₹20,00,000** lifetime for non-government employees (₹25,00,000 for central government employees). The cap is cumulative across all employers over your career, not per employer. **Exempt in both regimes.**
-
-**Payment timeline:** within 30 days of becoming payable.
-
-### Worked example
-
-Basic ₹75,000/month at exit, 6 completed years:
+You get 15 days' wages for each year you worked. On a final basic of ₹75,000, after 6 years:
 
 ```
 ₹75,000 × 15/26 × 6 = ₹2,59,615
 ```
 
-Fully exempt, being well below ₹20 lakh.
+It's tax-free in both regimes, up to ₹20,00,000 over your whole career.
 
-### The 4.81% in your CTC
+You've been watching this money already. It's the **4.81% of basic** listed in your CTC. On a ₹9,00,000 yearly basic, that's ₹43,290 a year. **Leave before five years and you'll normally get none of it.**
 
-Employers show gratuity in CTC at **4.81% of Basic**; this is `15/26 ÷ 12`, the annual accrual rate. **You forfeit it entirely if you leave before 5 years.** For a ₹9,00,000 Basic that is ₹43,290 a year of CTC that you have a roughly-even chance of never receiving, given median tenure in Indian tech.
+Just short of five years? Some people claim after 4 years and 240 days, using a court argument from the old law that is contested. Don't count on it, but don't assume you'll get nothing either. Ask HR in writing before you pick your last day.
 
-> **Status, August 2026:** the Code on Social Security, 2020 reduces the qualifying period to **one year for fixed-term employees**. The five-year requirement continues to apply to permanent employees. State rules under the Codes continue to be notified.
+<More title="The formula, exceptions and how to claim">
 
----
+```
+Gratuity = (Last drawn Basic + DA) × 15/26 × completed years of service
+```
 
-## 7.11 Checklist
+- The formula takes a month as 26 working days. The 4.81% is the annual accrual rate, `15/26 ÷ 12`.
+- **Rounding:** service beyond a completed year is rounded up if it exceeds 6 months. 5 years 7 months counts as 6 years; 5 years 5 months counts as 5.
+- **Exceptions to five years:** it's waived on death or disablement, and fixed-term contracts need only **one year**.
+- **Tax exemption:** up to **₹20,00,000** lifetime for non-government employees (₹25,00,000 for central government employees). The cap is cumulative across all employers, not per employer.
+- **Claiming it:** apply to your employer on **Form IV** under the central rules of 2026 (it was Form I). State rules may differ. Payment is due within 30 days of becoming payable.
+- **The law:** sections 53 to 58 of the Code on Social Security, 2020, which replaced the Payment of Gratuity Act, 1972 from **21 November 2025**.
 
-Things that are quick, one-time, and routinely left undone:
+</More>
 
-- [ ] **Activate your UAN** and seed Aadhaar, PAN and bank account
-- [ ] **File e-nomination**: for EPF, EPS and EDLI
-- [ ] **Check your passbook** and confirm whether the employer contributes on full Basic or on the ₹15,000 ceiling
+## 7.11 Before you close this tab
+
+<OneThing title="File your PF nomination">
+  It takes about ten minutes on the EPF member portal ([link in chapter 18](/articles/personal-finance-india/forms-and-links)), and it's routinely skipped. It tells EPFO who to pay your savings, pension and insurance to if you die. **If you've married since you last filed one, it's no longer valid**, so file it again. While you're logged in, check that your Aadhaar, PAN and bank account are linked.
+</OneThing>
+
+<More title="The full checklist">
+
+- [ ] **Activate your UAN** and link Aadhaar, PAN and bank account
+- [ ] **File e-nomination**: for EPF, EPS and EDLI, and again after you marry
+- [ ] **Check your passbook** and confirm whether the employer contributes on full Basic or on the ₹25,000 ceiling, and whether you are in EPS
 - [ ] **Confirm past PF has transferred** rather than sitting dormant under an old Member ID
 - [ ] **Never withdraw between jobs**: it resets the 5-year and 10-year clocks
 - [ ] **If considering VPF**, check whether your total employee contribution would cross ₹2.5 lakh
 - [ ] **Before resigning**, check whether you are near the 5-year gratuity mark
+
+</More>
+
+PF arrives whether you ask or not. The next account usually doesn't: [chapter 8](/articles/personal-finance-india/nps) looks at NPS, which can cut your tax even in the new regime and then holds on to your money until 60.

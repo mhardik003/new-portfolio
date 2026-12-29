@@ -4,6 +4,19 @@ import { useMemo, useState } from 'react'
 import clsx from 'clsx'
 import { STD_DEDUCTION, breakEvenDeductions, totalTax } from '@/lib/tax'
 
+/* ------------------------------------------------------------- PF limits */
+
+// The monthly wage ceiling rose from ₹15,000 to ₹25,000 on 17 September 2026. It
+// caps both the employer's minimum PF and the 8.33% that goes to the pension.
+const PF_WAGE_CEILING = 25000
+// Pension service from before that date still counts at the old ceiling.
+const OLD_WAGE_CEILING = 15000
+
+const CAPPED_PF_LABEL = `Capped at ₹${PF_WAGE_CEILING.toLocaleString('en-IN')} wage`
+
+// "Capped" can never mean more than 12% of the actual Basic.
+const cappedPfWage = (basicMonthly) => Math.min(basicMonthly, PF_WAGE_CEILING)
+
 /* ------------------------------------------------------------------ helpers */
 
 const inr = (n) =>
@@ -141,7 +154,7 @@ function SalaryBreakdown() {
   const [npsPct, setNpsPct] = useState(0)
   const [benefits, setBenefits] = useState(12000)
   const [gratuityInCtc, setGratuityInCtc] = useState('yes')
-  const [profTax, setProfTax] = useState(2400)
+  const [profTax, setProfTax] = useState(2500)
   const [city, setCity] = useState('metro')
   const [rent, setRent] = useState(30000)
   const [d80c, setD80c] = useState(150000)
@@ -153,14 +166,16 @@ function SalaryBreakdown() {
     const basic = (ctc * basicPct) / 100
     const hra = (basic * hraPct) / 100
     const employerPfAmt =
-      employerPf === 'full' ? basic * 0.12 : 15000 * 0.12 * 12
+      (employerPf === 'full' ? basic : cappedPfWage(basic / 12) * 12) * 0.12
     const gratuity = gratuityInCtc === 'yes' ? basic * 0.0481 : 0
     const employerNps = (basic * Math.min(npsPct, 14)) / 100
     const special =
       ctc - basic - hra - employerPfAmt - gratuity - employerNps - benefits
 
     const gross = basic + hra + special
-    const employeePf = basic * 0.12
+    // An employer that caps its own share normally caps yours too.
+    const employeePf =
+      (employerPf === 'full' ? basic : cappedPfWage(basic / 12) * 12) * 0.12
 
     // New regime — HRA fully taxable, no Chapter VI-A beyond employer NPS.
     const newTaxable = Math.max(0, gross - STD_DEDUCTION.new)
@@ -184,7 +199,11 @@ function SalaryBreakdown() {
       Math.min(dNps, 50000) +
       Math.min(dHome, 200000) +
       profTax
-    const oldTaxable = Math.max(0, gross - oldDeductions)
+    // Private employers: tax-free up to 14% of Basic in the new regime but only
+    // 10% in the old, where anything above that is taxed as salary.
+    const taxedNps = Math.max(0, employerNps - basic * 0.1)
+    const oldGross = gross + taxedNps
+    const oldTaxable = Math.max(0, oldGross - oldDeductions)
     const oldTax = totalTax(oldTaxable, 'old')
 
     const inHand = (tax) => (gross - employeePf - tax - profTax) / 12
@@ -209,7 +228,7 @@ function SalaryBreakdown() {
       oldInHand: inHand(oldTax),
       better,
       saving: Math.abs(newTax - oldTax),
-      breakEven: breakEvenDeductions(gross),
+      breakEven: breakEvenDeductions(gross) + taxedNps,
       valid: special >= 0,
     }
   }, [
@@ -243,7 +262,7 @@ function SalaryBreakdown() {
             />
             <NumberField
               label="Basic as % of CTC"
-              hint="Labour Codes require at least 50%"
+              hint="Often 50% since the Labour Codes"
               value={basicPct}
               onChange={setBasicPct}
               min={20}
@@ -258,17 +277,17 @@ function SalaryBreakdown() {
             />
             <SelectField
               label="Employer PF"
-              hint="Ask HR; worth ₹86,400/yr at a ₹75k Basic"
+              hint="Ask HR; worth ₹72,000/yr at a ₹75k Basic"
               value={employerPf}
               onChange={setEmployerPf}
               options={[
                 { value: 'full', label: '12% of full Basic' },
-                { value: 'ceiling', label: 'Capped at ₹15,000 wage' },
+                { value: 'ceiling', label: CAPPED_PF_LABEL },
               ]}
             />
             <NumberField
               label="Employer NPS, % of Basic"
-              hint="Max 14%. The only deduction left in the new regime"
+              hint="Tax-free up to 14% in the new regime, 10% in the old"
               value={npsPct}
               onChange={setNpsPct}
               min={0}
@@ -292,7 +311,7 @@ function SalaryBreakdown() {
             />
             <NumberField
               label="Professional tax / year"
-              hint="State-specific; ₹2,400 in Karnataka"
+              hint="State-specific; ₹2,500 in Karnataka"
               value={profTax}
               onChange={setProfTax}
               step={100}
@@ -333,7 +352,7 @@ function SalaryBreakdown() {
               step={5000}
             />
             <NumberField
-              label="Section 124(1B): NPS"
+              label="Section 124(3): NPS"
               hint="Your own contribution. Max ₹50,000"
               value={dNps}
               onChange={setDNps}
@@ -380,7 +399,9 @@ function SalaryBreakdown() {
           />
         </Panel>
 
-        <div className="grid gap-4 sm:grid-cols-2">
+        {/* Side by side only while this column is full width. From `lg` it is half
+            the page, and two panels leave too little room for a rupee figure. */}
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
           <Panel
             title={r.better === 'new' ? 'New regime: cheaper' : 'New regime'}
           >
@@ -442,6 +463,7 @@ function EpfProjection() {
   const [basicMonthly, setBasicMonthly] = useState(75000)
   const [vpfPct, setVpfPct] = useState(0)
   const [employerPf, setEmployerPf] = useState('full')
+  const [epsMember, setEpsMember] = useState('no')
   const [balance, setBalance] = useState(0)
   const [years, setYears] = useState(30)
   const [servedYears, setServedYears] = useState(0)
@@ -456,10 +478,11 @@ function EpfProjection() {
     let firstYearEmployee = 0
 
     for (let y = 0; y < years; y++) {
-      const employee = basic * 12 * ((12 + vpfPct) / 100)
+      const pfWage = employerPf === 'full' ? basic : cappedPfWage(basic)
+      const employee = (pfWage * 0.12 + basic * (vpfPct / 100)) * 12
       const employerTotal =
-        employerPf === 'full' ? basic * 12 * 0.12 : 15000 * 12 * 0.12
-      const eps = Math.min(employerTotal, 15000 * 12 * 0.0833)
+        (employerPf === 'full' ? basic : cappedPfWage(basic)) * 12 * 0.12
+      const eps = epsMember === 'yes' ? cappedPfWage(basic) * 12 * 0.0833 : 0
       const employerToEpf = employerTotal - eps
       const yearly = employee + employerToEpf
       if (y === 0) firstYearEmployee = employee
@@ -468,11 +491,21 @@ function EpfProjection() {
       basic *= 1 + hike / 100
     }
 
-    // EPS: pensionable salary is capped at ₹15,000, service of 20 years or more
-    // earns a 2-year bonus, and 10 years of service is the minimum to qualify.
+    // EPS: 10 years of service is the minimum to qualify, and 20 or more earns a
+    // 2-year bonus. The ceiling applies period by period, so the pensionable
+    // salary is a service-weighted average of the old and new ceilings.
     const service = servedYears + years
     const pensionableService = service >= 20 ? service + 2 : service
-    const epsPension = service >= 10 ? (15000 * pensionableService) / 70 : 0
+    const finalBasic = basicMonthly * (1 + hike / 100) ** Math.max(0, years - 1)
+    const pensionableSalary = service
+      ? (Math.min(finalBasic, OLD_WAGE_CEILING) * servedYears +
+          cappedPfWage(finalBasic) * years) /
+        service
+      : 0
+    const epsQualifies = epsMember === 'yes' && service >= 10
+    const epsPension = epsQualifies
+      ? (pensionableSalary * pensionableService) / 70
+      : 0
 
     return {
       corpus,
@@ -482,13 +515,14 @@ function EpfProjection() {
       service,
       pensionableService,
       epsPension,
-      epsQualifies: service >= 10,
+      epsQualifies,
       taxableFlag: firstYearEmployee > 250000,
     }
   }, [
     basicMonthly,
     vpfPct,
     employerPf,
+    epsMember,
     balance,
     years,
     servedYears,
@@ -520,7 +554,17 @@ function EpfProjection() {
             onChange={setEmployerPf}
             options={[
               { value: 'full', label: '12% of full Basic' },
-              { value: 'ceiling', label: 'Capped at ₹15,000 wage' },
+              { value: 'ceiling', label: CAPPED_PF_LABEL },
+            ]}
+          />
+          <SelectField
+            label="In the pension scheme (EPS)?"
+            hint="Usually no if your first PF job paid a Basic above the ceiling. Your passbook shows it"
+            value={epsMember}
+            onChange={setEpsMember}
+            options={[
+              { value: 'no', label: 'No' },
+              { value: 'yes', label: 'Yes' },
             ]}
           />
           <NumberField
@@ -538,7 +582,7 @@ function EpfProjection() {
           />
           <NumberField
             label="EPF years already served"
-            hint="Counts toward the EPS pension below"
+            hint="Before September 2026. Counts toward the EPS pension"
             value={servedYears}
             onChange={setServedYears}
             min={0}
@@ -567,11 +611,13 @@ function EpfProjection() {
           <Row label="Total contributed" value={inr(r.contributed)} muted />
           <Row label="Interest earned" value={inr(r.interest)} muted />
           <div className="my-1 border-t border-zinc-200 dark:border-zinc-700" />
-          <Row
-            label="Total EPS service"
-            value={`${r.service} yrs${r.service >= 20 ? ' (+2 bonus)' : ''}`}
-            muted
-          />
+          {epsMember === 'yes' && (
+            <Row
+              label="Total EPS service"
+              value={`${r.service} yrs${r.service >= 20 ? ' (+2 bonus)' : ''}`}
+              muted
+            />
+          )}
           <Row
             label="EPS pension, per month"
             value={r.epsQualifies ? inr(r.epsPension) : 'Not eligible'}
@@ -579,13 +625,18 @@ function EpfProjection() {
           />
         </Panel>
 
-        <Note label="Why the pension looks small">
-          EPS takes 8.33% of wages capped at ₹15,000, so at most ₹1,250 a month
-          goes in regardless of what you earn. The pension is{' '}
-          {r.epsQualifies
-            ? 'pensionable salary × service ÷ 70, on a ₹15,000 pensionable salary'
-            : 'nil below 10 years of service; you withdraw the EPS corpus instead'}
-          . Neither VPF nor a Para 26(6) declaration increases it.
+        <Note
+          label={
+            epsMember === 'yes'
+              ? 'Why the pension looks small'
+              : 'Why there is no pension'
+          }
+        >
+          {epsMember === 'no'
+            ? 'Outside EPS, your employer’s whole share goes into your EPF balance instead. That is normal for engineers who started on a Basic above the ceiling.'
+            : r.epsQualifies
+              ? 'EPS takes 8.33% of wages capped at ₹25,000, so at most ₹2,083 a month goes in whatever you earn. The pension is pensionable salary × service ÷ 70, and service before 17 September 2026 counts at no more than ₹15,000. VPF does not increase it.'
+              : 'A pension needs 10 years of service. Below that, you withdraw the EPS amount instead.'}
         </Note>
 
         {r.taxableFlag && (

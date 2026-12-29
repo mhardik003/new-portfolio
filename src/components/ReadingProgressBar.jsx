@@ -25,7 +25,7 @@ export function ReadingProgressBar() {
   return (
     <div className="fixed top-0 left-0 w-full z-50 h-1.5 bg-gray-200/50 dark:bg-gray-800/50 backdrop-blur">
       <div 
-        className="h-full bg-gradient-to-r from-blue-500 to-indigo-600 transition-all duration-150 ease-out"
+        className="h-full bg-teal-500 transition-all duration-150 ease-out"
         style={{ width: `${scrollProgress}%` }}
       />
     </div>

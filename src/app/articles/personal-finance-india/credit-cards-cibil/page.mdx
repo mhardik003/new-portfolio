@@ -5,143 +5,156 @@ export const metadata = {
 
 # 10. Credit Cards and CIBIL
 
-*Indian card mechanics, and how a credit record is actually built.*
+Your card bill is due tomorrow. You round the payment down a little, meaning to clear the rest next month.
 
----
+<Guess
+  question="You pay ₹1 less than the full amount due. From when does the bank charge interest?"
+  options={['The next statement date', 'The due date you just missed', 'The day of each purchase']}
+  answer={2}
+>
+
+The interest-free period is all or nothing. Miss the full amount, even by ₹1, and interest is charged back to **the date of each transaction**.
+
+New purchases lose their free days too. They start costing you interest immediately, until the whole balance is cleared.
+
+</Guess>
+
+A card used one way is free, and even pays you a little. Used another way, it costs 30% to 48% a year before compounding. The same card does both, and the switch between them is whether you pay the full bill.
+
+**If you're carrying a balance right now, do these first:**
+
+1. **Pay at least the minimum, on time, every month.** It protects your credit score. Up to three days late, there's [no late fee and no report](#108-rules-that-protect-you) to the credit bureaus.
+2. **Stop putting new spending on that card.** New purchases have no free days until the balance is gone.
+3. **Send every spare rupee to the balance**, after a small emergency fund. [Chapter 11](/articles/personal-finance-india/loans-and-debt#117-paying-off-debt-efficiently) has the order for several debts.
+
+It's a hard kind of debt to leave because of how the interest works. The sections below show why, and none of it is a verdict on you.
 
 <ChapterIndex slug="credit-cards-cibil" />
 
 ## 10.1 What a credit card is
 
-An **unsecured revolving loan** on a roughly 30-day cycle. Unsecured means nothing is pledged, which is why the rate is the highest of any mainstream borrowing in India. Revolving means the balance carries forward and re-borrows automatically unless you clear it.
+It's two products on one piece of plastic:
 
-Two independent things are bundled into one product:
+1. **A way to pay**, with free credit for a few weeks. This is genuinely useful, and free if you clear the bill.
+2. **A very expensive loan**, which switches on the moment you don't pay the full statement amount.
 
-1. **A payment instrument** with a free credit period, genuinely useful and free if used correctly.
-2. **A very expensive loan facility**: activated the moment you fail to pay the full statement amount.
+Most of the harm comes from using the first and switching on the second by accident.
 
-Most of the harm comes from people using (1) and unintentionally activating (2).
-
----
+The loan is **unsecured**, meaning you've pledged nothing, so its rate is the highest of any mainstream borrowing in India. It's also **revolving**: on a cycle of roughly 30 days, whatever you don't clear carries forward and is borrowed again automatically.
 
 ## 10.2 Starting with no credit history
 
-New borrowers (including new graduates and people returning from abroad) have no credit history, so lenders will not lend, so no history forms. Entry products that solve this:
+Lenders want to see a record before they lend, and you can't build a record until someone lends to you. New graduates and people returning from abroad both hit this.
 
-- **Secured credit card** against a fixed deposit. Limit is typically 80%–90% of the FD; the FD continues to earn interest. Approval is near-automatic since the bank holds the collateral
+The simplest way in is a **secured credit card**. You open a fixed deposit (<Term>FD</Term>), and the bank gives you a card with a limit of typically 80%–90% of it. The deposit keeps earning interest, and approval is near-automatic because the bank is holding your money.
+
+<More title="Three other ways to start a credit record">
+
 - **Student credit card**
-- **Consumer durable loan**: a small, short EMI on an appliance or phone
-- **Being reported as a co-applicant** on a family loan, which does build your record (and your liability)
+- **Consumer durable loan**: a small, short loan on an appliance or phone, repaid in equated monthly instalments (<Term id="EMI">EMIs</Term>)
+- **Being reported as a co-applicant** on a family loan. It builds your record, but you're also liable for the loan
 
----
+</More>
 
 ## 10.3 The billing cycle and the grace period
 
-```
-Statement cycle       │←──────── ~30 days ────────→│
-Purchases posted      │  ▲          ▲         ▲    │
-Statement generated   │                            │ ← statement date
-Payment due           │                            │←── ~15–20 days ──→│ due date
-```
+Two dates run your card. On the **statement date**, the bank adds up about 30 days of purchases. On the **due date**, about 15–20 days later, you have to pay.
 
-- A purchase made **the day after** a statement date sits for the whole next cycle plus the payment window, up to about **45–50 interest-free days**.
-- A purchase made **the day before** a statement date gets only the payment window, about **15–20 days**.
+So your free credit depends on when you buy:
 
-**The grace period is conditional and all-or-nothing.** It applies only if you pay the **total amount due in full** by the due date. Pay ₹1 less than the full amount, and:
+- **The day after a statement date:** the purchase waits out the whole next cycle plus the payment window. That's up to about **45–50 interest-free days**.
+- **The day before a statement date:** you get only the payment window, about **15–20 days**.
 
-- Interest is charged **retrospectively from each transaction date**, not from the due date
-- **New purchases lose the grace period entirely** and start accruing interest immediately
-- The grace period does not return until the balance is cleared in full
+That free period, called the **grace period**, comes with one condition: you pay the **total amount due, in full**, by the due date. If you don't:
 
-This is the mechanism people mean when they say credit card debt is hard to escape. It is not a penalty rate; it is the withdrawal of a subsidy.
+- interest is charged **from each transaction date**, not from the due date
+- **new purchases** start accruing interest immediately
+- the free period doesn't come back until the balance is cleared in full
 
----
+This is what people mean when they say card debt is hard to escape.
 
 ## 10.4 The arithmetic
 
-Indian card finance charges run **2.5%–4.0% per month**.
+Card interest is quoted by the month, which makes it look small. Indian cards charge **2.5%–4.0% per month**. At 3.5%, compounding turns that into **51.1% a year**. You also pay **18% goods and services tax (<Term>GST</Term>)** on the interest and on every fee.
 
-| Monthly rate | Nominal APR | **Effective annual rate** |
+<More title="Monthly rates turned into yearly ones">
+
+| Monthly rate | Nominal <Term>APR</Term> | **Effective annual rate** |
 |---:|---:|---:|
 | 2.5% | 30.0% | **34.5%** |
 | 3.0% | 36.0% | **42.6%** |
 | 3.5% | 42.0% | **51.1%** |
 | 4.0% | 48.0% | **60.1%** |
 
-Plus **18% GST** on the interest and on every fee.
+</More>
 
 ### The minimum due
 
-The minimum amount due is typically **5% of the outstanding balance**. Paying it keeps your account current and protects your credit score, and does close to nothing to the debt.
+Paying the minimum keeps your account current and protects your credit score. It does close to nothing to the debt.
 
-**₹1,00,000 outstanding at 3.5% per month, paying only the 5% minimum each month, with no new spending:**
+Say you owe **₹1,00,000** at 3.5% per month. Each month you pay 5% plus the GST on the interest, and you never use the card again.
 
-| After | Balance |
+| After | You still owe |
 |---:|---:|
 | 12 months | ~₹81,700 |
 | 24 months | ~₹66,700 |
 | 36 months | ~₹54,400 |
 
-Three years, roughly ₹1,40,800 paid, and ₹54,400 still owing. The minimum due is engineered so that interest consumes most of the payment.
+**In three years you've paid roughly ₹1,57,900, and you still owe ₹54,400.** The minimum is engineered so that interest consumes most of the payment. If you've been paying it faithfully and the balance barely moves, this is why. Anything you add above the minimum goes further than it looks.
 
-### Cash withdrawal
+<More title="How banks work out the minimum">
 
-Withdrawing cash on a credit card is the single most expensive routine transaction available to a retail customer in India:
+It depends on the bank. HDFC Bank asks for 5% of the balance plus GST, fees and any EMIs. SBI Card asks for all of the month's charges plus 2% of the rest.
 
-- **No grace period.** Interest accrues from the withdrawal date.
-- **Cash advance fee** of 2.5%–3% of the amount, minimum ₹300–₹500.
-- **GST at 18%** on the fee.
+</More>
 
-### Other charges
+### Charges that catch people out
+
+**Cash from an ATM.** This is the most expensive routine transaction a retail customer in India can make. Interest runs from the day you withdraw, with no free period. There's also a fee of 2.5%–3% of the amount (minimum ₹300–₹500), plus 18% GST on the fee.
+
+**Anything priced in foreign currency.** Expect a markup of **3.5% of the transaction**, plus GST. That includes cloud services and software subscriptions as well as travel.
+
+**"Would you like to pay in rupees?"** If a foreign merchant offers this, decline. It's called dynamic currency conversion, and the exchange rate is usually poor.
+
+<More title="Other card charges">
 
 | Charge | Typical |
 |---|---|
 | Annual fee | ₹0–₹10,000, often waived on a spending threshold |
 | Late payment fee | Slab-based, ₹100–₹1,300 |
 | Over-limit fee | 2.5% of the excess |
-| **Foreign currency markup** | **3.5% of the transaction**, plus GST. Significant for engineers paying for cloud services, SaaS subscriptions or foreign travel |
-| Dynamic currency conversion | If a foreign merchant offers to bill you in INR, the exchange rate applied is usually poor. Decline it |
 | Rent payment via card | 1%–2% platform fee, frequently exceeding the reward earned |
 | EMI conversion | Interest of 13%–18% p.a. plus a processing fee. Cheaper than revolving, still expensive |
 
----
+</More>
 
 ## 10.5 Rewards, and when they are real
 
-Reward rates in India typically run **0.5%–3.3%** in value terms, higher on co-branded and travel cards.
+Rewards are real only if you clear the bill in full, every cycle, without exception. They typically return **0.5%–3.3%** of what you spend, and more on co-branded and travel cards.
 
-The arithmetic is unambiguous: **any reward rate is dwarfed by any interest rate.**
+Compare the two sides at ₹1,00,000. Spend it on a card with a 2% reward and you gain **₹2,000**. Carry it as a balance for a year at 3.5% a month and you lose **₹51,100**.
 
-```
-Reward on ₹1,00,000 of spending at 2%      =  ₹2,000 gained
-Interest on ₹1,00,000 revolved for 1 year  =  ₹51,100 lost
-```
+So treat rewards as a small rebate on things you were going to buy anyway. They're never a reason to spend.
 
-A card earns you money only if the balance is cleared in full, every cycle, without exception. Rewards are a rebate on money you were going to spend; they are never a reason to spend.
+<More title="What to check before choosing a card for its rewards">
 
-**Points worth checking before optimising for rewards:**
 - Redemption value per point varies enormously; 1 point is not 1 rupee
 - Points expire
 - Categories are frequently excluded: rent, fuel, wallet loads, insurance, education, government payments, EMI conversions
-- Milestone benefits require reaching a spending threshold, which distorts behaviour
-- The annual fee must be netted off
+- Milestone benefits require reaching a spending threshold, which can push you to spend more
+- Subtract the annual fee from whatever you earn
 
----
+</More>
 
-## 10.6 The Indian credit bureau system
+## 10.6 Your credit score
 
-India has **four RBI-licensed credit information companies**:
+When you apply for a loan, the lender looks up how you've handled the earlier ones. Four companies licensed by the Reserve Bank of India (<Term>RBI</Term>) keep that record: **TransUnion CIBIL**, **Experian**, **Equifax** and **CRIF High Mark**. CIBIL is the most widely referenced, so people say "CIBIL score" for all of them.
 
-- **TransUnion CIBIL**: the most widely referenced; "CIBIL score" is used colloquially for credit score generally
-- **Experian**
-- **Equifax**
-- **CRIF High Mark**
+Different lenders report to different bureaus, so **your scores will differ**. That's normal.
 
-Lenders report to them when you apply for credit, when credit is sanctioned, and on each payment. Different lenders report to different bureaus, so **your scores will differ across bureaus.**
+The score runs from **300 to 900**. At 750 or above you get the best rates and the quickest approvals. If you've never borrowed, you'll see **NA** or **NH**, which means no history. It isn't a bad score.
 
-### The score
-
-**Range: 300–900.** Broadly:
+<More title="What each score band means">
 
 | Band | Reading |
 |---|---|
@@ -152,80 +165,77 @@ Lenders report to them when you apply for credit, when credit is sanctioned, and
 | 300–549 | Poor |
 | **NA / NH** | **No history**: a new borrower with no credit record |
 
+</More>
+
 ### What builds it
 
-Published weightings vary between sources; the ordering is consistent even where the percentages are not:
+Published weightings vary between sources, but the order is consistent:
 
 | Factor | Approximate weight | What it measures |
 |---|---:|---|
-| **Payment history** | 30%–35% | On-time payment across all accounts. The dominant factor |
-| **Credit utilisation** | 25%–30% | Balance used as a proportion of total limit. **Below 30% is the conventional guidance** |
-| **Credit age and mix** | ~25% | Length of history; a mix of secured (loans) and unsecured (cards) credit |
-| **New enquiries** | ~20% | Hard enquiries from fresh applications. Several in a short period reads as distress |
+| **Payment history** | 30%–35% | Whether you pay on time, across all accounts. The biggest factor |
+| **Credit utilisation** | 25%–30% | How much of your total limit you're using. **Below 30% is the conventional guidance** |
+| **Credit age and mix** | ~25% | How long you've had credit, and whether you have both secured (loans) and unsecured (cards) |
+| **New enquiries** | ~20% | Fresh applications. Several in a short period reads as distress |
 
-### Mechanics worth knowing
+**Three rules cover most of it:** don't pay interest, don't miss a payment, don't spend too much of your limit.
 
-- **Utilisation is measured on the statement date**, not on the due date. Paying in full every month still shows high utilisation if you routinely spend near your limit before the statement generates. Making a mid-cycle part payment reduces the reported figure.
-- **Do not close your oldest card.** Closing it shortens your credit age and reduces total available limit, raising utilisation on both counts.
-- **Accepting a limit increase lowers utilisation** at the same spending level.
-- **Hard vs soft enquiry:** applying for credit is a hard enquiry and affects the score. Checking your own report is a soft enquiry and does not.
-- **You are entitled to one free full credit report per bureau per calendar year** under RBI rules. Four bureaus, four free reports.
-- **Errors are common**: closed loans still showing open, accounts that are not yours, incorrect defaults. Both the bureau and the reporting lender have defined timelines to investigate disputes.
-- **Being an add-on cardholder** on someone else's card does not build your own history. A **secured card against a fixed deposit** does.
+### Things that surprise people
 
-**Three rules cover most of it:** do not pay interest, do not miss a payment, do not spend too much of your limit.
+**You can pay in full every month and still look stretched.** Since 1 July 2026, lenders report roughly weekly: on the 9th, 16th, 23rd and month-end. If your balance is near the limit on one of those dates, that's what gets recorded. A part payment before the date brings it down.
 
----
+**Closing your oldest card can hurt.** It shortens your credit age and cuts your total limit, which pushes utilisation up. Accepting a limit increase does the opposite, as long as you spend the same.
 
-## 10.7 Credit card debt as a financial position
+**Checking your own report is harmless.** That's a soft enquiry. Applying for credit is a hard enquiry, and that one affects your score.
 
-Placed against the alternatives:
+**An add-on card builds nothing for you.** Being an add-on cardholder on someone else's account doesn't create your own history. A secured card against a fixed deposit does.
 
-```
-Guaranteed return from clearing card debt at 3.5%/month  ≈  51.1% effective, risk-free, tax-free
-Long-run historical equity return, annualised            ≈  12%, volatile, taxed
-EPF declared rate                                        =   8.25%
-```
+**Mistakes are common.** Look for closed loans still showing open, accounts that aren't yours and defaults that never happened. RBI rules give you one free full report per bureau per calendar year, so that's four a year. If you find an error, both the bureau and the lender have defined timelines to investigate.
 
-**No legitimate Indian investment returns 51% with certainty.** Repaying a revolving card balance therefore dominates every other use of the same rupee, with one qualification: **the emergency fund may take precedence**, because being without liquidity is what causes people to revolve a balance in the first place.
+## 10.7 Clear the card before you invest
 
-The behavioural failure mode is **mental accounting** (see [§1.8](/articles/personal-finance-india/first-principles#18-humans-are-not-rational)): maintaining a ₹2 lakh "travel fund" earning 3% while revolving ₹80,000 at 51%. Money is fungible. The buckets are in your head, not in the arithmetic.
+Clearing a card balance at 3.5% a month is like earning **51.1%** a year, risk-free and tax-free. Shares have returned about **12%** a year over the long run, with big swings and tax. The Employees' Provident Fund (<Term>EPF</Term>) declared **8.25%**. **No legitimate Indian investment returns 51% with certainty.**
 
----
+So the balance comes before every other use of the same rupee, with one exception. **An emergency fund may come first**, because having no cash is what makes people carry a balance in the first place.
 
-## 10.8 What the 2026 rules give the cardholder
+Watch for savings sitting next to debt. Say you keep ₹2 lakh in a travel fund earning 3%, while ₹80,000 on your card costs 51%. The two feel separate, and it's an easy habit to fall into. It's called **mental accounting** (see [§1.8](/articles/personal-finance-india/first-principles#18-humans-are-not-rational)). Using part of the fund to clear the card leaves you better off.
 
-The Reserve Bank amended the credit card framework with effect from 2026. Two changes materially improve the borrower's position:
+## 10.8 Rules that protect you
 
-### Three-day grace period before penalty
-Banks must allow **at least three days** past the due date before:
-- reporting the account as past due to credit bureaus, **and**
-- levying late payment charges
+The RBI's credit card rules already protect you in several ways. These are existing rules, not new ones for 2026.
 
-Clear the dues within that window and the late fee is waived and the bureau is not informed.
+**You get three days after the due date.** Only when a payment is **more than three days** late can the bank charge a late fee or report you to the credit bureaus as past due. If you've just missed a date, clear the dues within that window and neither happens.
 
-### No interest on unpaid fees and taxes
-Previously, an unpaid late fee (and the GST on it) was added to the outstanding balance and itself began accruing interest at card rates. **Under the amended rules, unpaid charges, levies and taxes cannot be added to the balance on which interest is computed.**
+**Fees can't snowball.** Unpaid charges, levies and taxes **can't be added to the balance that earns interest**. A ₹500 late fee, and the GST on it, can't itself grow at card rates.
 
-This removes a compounding-on-penalties mechanism that could turn a ₹500 late fee into a materially larger sum.
+**Late fees apply only to what's still unpaid**, not to the whole bill.
 
-### Also in force
+<More title="Other rules in force: closing a card, consent and card networks">
 
-- **Late payment charges apply only to the unpaid amount**, not the whole bill.
-- **Card network choice**: customers must be offered a choice of card network (Visa, Mastercard, RuPay, Diners) rather than having one imposed, for eligible portfolios.
-- **Card closure within 7 working days** of a valid request, with ₹500/day compensation for delay.
+- **Card closure within 7 working days** of a valid request, or the bank owes you ₹500 for each calendar day of delay.
 - **Unsolicited cards and unrequested limit increases are prohibited**: explicit consent is required.
+- **Card network choice**: customers must be offered a choice of card network (Visa, Mastercard, RuPay, Diners) rather than having one imposed, for eligible portfolios.
 - **Tokenisation** of card-on-file data at merchants is mandatory; merchants may not store raw card numbers.
 
----
+</More>
 
-## 10.9 Checklist
+## 10.9 What to do next
 
-- [ ] Pay the **total amount due**, never the minimum; set an auto-debit for the full statement amount
+<OneThing title="Set up auto-debit for the total amount due">
+  Open your card's app, find the auto-debit setting and check which amount is selected. Choose the **total amount due**, not the minimum, if your account can cover it. If it can't yet, set the minimum so you never miss a date, and pay whatever extra you can by hand.
+</OneThing>
+
+<More title="The full checklist">
+
+- [ ] Pay the **total amount due** whenever you can, rather than the minimum; set an auto-debit for the full statement amount
 - [ ] Know your **statement date** and your **due date**; they are different
-- [ ] Keep reported utilisation **below 30%**; make a mid-cycle payment if your spend is close to the limit
+- [ ] Keep reported utilisation **below 30%**; make a part payment before the next reporting date if your balance is close to the limit
 - [ ] Never withdraw **cash** on a credit card
 - [ ] Pull your **free credit report** from all four bureaus once a year and dispute errors
 - [ ] Do not close your **oldest** card
 - [ ] Decline **dynamic currency conversion** abroad; check the 3.5% forex markup
 - [ ] Treat any revolving balance as the **highest-priority claim** on spare cash after the emergency fund
+
+</More>
+
+A card is only one kind of borrowing. [Chapter 11](/articles/personal-finance-india/loans-and-debt) covers the rest, from education loans to home loans, and which to pay off first when you have several.

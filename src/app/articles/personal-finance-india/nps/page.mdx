@@ -5,74 +5,89 @@ export const metadata = {
 
 # 8. NPS: National Pension System
 
-*Regulated by the Pension Fund Regulatory and Development Authority (PFRDA). The only meaningful tax deduction still available in the new regime, and the least liquid instrument most engineers will own.*
+Payroll sends you a form with a box marked "NPS". Tick it and your tax goes down this month. The form is less chatty about what happens when you want the money back.
 
----
+<Guess
+  question="Say you reach 60 with ₹50 lakh in NPS. How much can you take as cash, free of tax?"
+  options={['Up to ₹30 lakh', 'Up to ₹40 lakh', 'All ₹50 lakh']}
+  answer={0}
+>
 
-NPS is usually described as a pension scheme, and behaves only partly like one. **During accumulation, it is a low-cost, tax-advantaged, equity-capped mutual fund with a hard lock-in to age 60.** **At exit, a mandatory portion is converted into an annuity**: an insurance product paying a fixed monthly amount for life, taxed at your slab rate, generally not inflation-indexed, and priced by the annuity provider at prevailing rates.
+**60% of it, so ₹30 lakh.** The pension regulator lets you withdraw up to 80%, which is ₹40 lakh. But the tax exemption still stops at 60%. As the law reads in December 2026, the extra ₹10 lakh would be taxed at your slab rate.
 
-That second half is the part people underweight. Annuity rates in India have historically been in the region of 6%–7% for a life annuity without return of purchase price, and the payment does not rise with inflation. A ₹40 lakh annuity purchase yielding ₹2.4 lakh a year buys materially less in year 25 than in year 1.
+At least 20% has to buy a monthly pension, and that's taxed as income too.
 
----
+</Guess>
+
+The National Pension System (<Term>NPS</Term>) is a low-cost retirement fund with a tax break. It's worth a serious look, especially if you're in the new tax regime. Look at the exit first, though, because two things are hard to undo:
+
+- **Your money is locked in until 60** if you joined through your employer.
+- **If you have more than ₹12 lakh at the end, at least 20% must buy an annuity.** That's an insurance product that pays you a fixed amount every month for life. The payment is taxed at your slab rate and generally doesn't rise with inflation.
 
 <ChapterIndex slug="nps" />
 
-## 8.1 Structure
+## 8.1 Two accounts, one of them locked
+
+**Tier I** is the retirement account. It has the tax break and the lock.
+
+**Tier II** is optional, and you can only open it if you have Tier I. You can take money out at any time, but private-sector employees get no tax deduction for putting it in. It works like a mutual fund with unusually low fees and slightly awkward tax.
+
+When people say NPS, they usually mean Tier I. So does the rest of this chapter, unless it says otherwise. Your account number (<Term>PRAN</Term>) stays with you when you change jobs.
+
+<More title="Tier I and Tier II side by side">
 
 | | **Tier I** | **Tier II** |
 |---|---|---|
 | Purpose | Retirement account | Voluntary investment account |
-| Lock-in | Until **age 60** | **None** (withdraw any time) |
-| Tax deduction on contribution | Yes (see [§8.3](#83-tax-deductions-the-three-sections)) | **None** for private-sector employees |
+| Lock-in | Until **age 60**; outside employer schemes, **15 years** also counts | **None** (withdraw any time) |
+| Tax deduction on contribution | Yes (see [§8.3](#83-the-tax-break-and-who-has-to-pay-in)) | **None** for private-sector employees |
 | Minimum to open | ₹500 | ₹1,000 |
 | Minimum per year | ₹1,000 | Nil |
 | Requires Tier I? | n/a | **Yes** |
 | Exit taxation | Partly exempt, partly annuitised | Gains taxed (see [§8.6](#86-tier-ii)) |
 
-You are issued a **PRAN** (Permanent Retirement Account Number), which follows you across employers, like a UAN.
+PRAN stands for Permanent Retirement Account Number. Government employees get a Section 123 (80C) deduction on Tier II with a 3-year lock-in; private-sector employees do not.
 
-**Tier II is, functionally, a mutual fund with unusually low fees and slightly awkward tax treatment.** It carries no lock-in and no deduction. Government employees get a Section 123 (80C) deduction on Tier II with a 3-year lock-in; private-sector employees do not.
+</More>
 
----
+## 8.2 Where your money goes
 
-## 8.2 Asset classes
+Your money is split between shares, company bonds and government bonds. You can set the split yourself, called **Active Choice**, or let your age set it, called **Auto Choice**.
 
-Your Tier I money is allocated across four asset classes:
+**If you say nothing, you get the default:** 50% in shares, cut back as you get older. That may be less than you'd choose at 24. With Active Choice you can hold up to **75%** in shares, and some schemes allow 80%–100%.
+
+Cost is where NPS shines. If you join directly, fees are about **0.04%–0.12%** a year. Going through a distributor raises that to 0.24%–0.32%. An actively managed share fund charges 0.5%–2.0%.
+
+The returns depend on the market, and you can lose money.
+
+<More title="Asset classes and the age-based options">
 
 | Class | What it holds | Cap |
 |---|---|---|
-| **E**: Equity | Index and large-cap equity | **75%** maximum |
+| **E**: Equity | Index and large-cap equity | **75%** maximum under Active Choice |
 | **C**: Corporate debt | Corporate bonds, fixed deposits | 100% |
 | **G**: Government securities | Central and state government bonds | 100% |
-| **A**: Alternative investments | Real estate investment trusts (REITs), infrastructure investment trusts (InvITs), alternative investment funds (AIFs), mortgage-backed securities (MBS) | **5%** maximum |
 
-**Equity is capped at 75%.** You cannot run a 100%-equity NPS account. This is a structural feature of the scheme, not a setting.
+A fourth class, for alternative investments, was merged into the others in 2025. Schemes under the **Multiple Scheme Framework (MSF)** are the exception to the 75% cap: they may hold 80%–100% in equity.
 
-### Choosing the allocation
+**Auto Choice (Lifecycle funds)** sets your allocation by age and moves toward debt automatically:
 
-**Active Choice**: you set the percentages yourself, subject to the caps. Equity may be held at 75% up to age 50, after which it tapers down by regulation.
-
-**Auto Choice (Lifecycle funds)**: allocation is set by your age and glides toward debt automatically:
-
-| Fund | Equity at age ≤35 | Behaviour |
+| Fund | Starting equity | Behaviour |
 |---|---:|---|
-| **LC75**: Aggressive | 75% | Equity held at 75% until 35, then reduced annually until 55 |
+| **LC75** | 75% | Equity held at 75% until 35, then reduced annually until 55 |
+| **Aggressive** | 50% | Held at 50% until 45, then reduced to 35% at 55 |
 | **LC50**: Moderate | 50% | The default if you express no preference |
 | **LC25**: Conservative | 25% | Tapers from a low base |
 
-Under LC75, from your 36th birthday the allocation is automatically rebalanced out of equity each year until age 55.
+</More>
 
-### Fund managers
+<More title="Fund managers, fees and past returns">
 
-Eleven PFRDA-registered pension fund managers, including SBI, LIC, UTI, HDFC, ICICI Prudential, Kotak Mahindra, Aditya Birla, Axis, Tata, Max and DSP. You may change your fund manager and your investment choice (historically limited in frequency); check the current limit on the portal of your **Central Recordkeeping Agency (CRA)**, which is where both changes are made.
+**Managers:** there are twelve registered with the regulator (<Term>PFRDA</Term>), including SBI, LIC, UTI, HDFC, ICICI Prudential, Kotak Mahindra, Aditya Birla, Axis, Tata, Max and DSP. You may change your fund manager and your investment choice, within a limit of **two change requests per account per financial year**. Both are made on the portal of your Central Recordkeeping Agency (<Term>CRA</Term>).
 
-### Costs
+**Fees:** index funds charge 0.05%–0.30%, for comparison. Central recordkeeping and transaction charges apply separately. They are small in absolute terms but proportionally significant on very small accounts.
 
-NPS is among the cheapest managed products available in India. Pension fund management fees are regulated on a slab basis and sit in the range of roughly **0.03%–0.09%** of assets, against **0.5%–2.0%** for actively-managed equity mutual funds and **0.05%–0.20%** for index funds. Central recordkeeping and transaction charges apply separately and are small in absolute terms but proportionally significant on very small accounts.
-
-### Returns
-
-Indicative long-run figures as reported by fund managers and the NPS Trust:
+**Returns:** indicative long-run figures as reported by fund managers and the NPS Trust:
 
 | Scheme | Approximate 10-year annualised return |
 |---|---:|
@@ -80,146 +95,165 @@ Indicative long-run figures as reported by fund managers and the NPS Trust:
 | Corporate debt (C) | ~7%–9% |
 | Government securities (G) | ~6%–8% |
 
-Past returns; not a projection. The E schemes are largely index-tracking, so their long-run behaviour resembles that of the broad Indian equity market.
+These are past returns. The E schemes mostly hold large listed companies, so their long-run behaviour resembles that of the broad Indian equity market.
 
----
+</More>
 
-## 8.3 Tax deductions: the three sections
+## 8.3 The tax break, and who has to pay in
 
-Under the Income-tax Act, 2025, all NPS deductions live in **Section 124** (formerly Section 80CCD).
+In the new regime, **your own NPS contributions save you no tax**. Your **employer's** do. An employer can put in up to **14%** of your basic pay (plus <Term>DA</Term>, if you get it) and you pay no tax on that money.
+
+It's the only significant investment-linked deduction left in the new regime. The new regime is the default and wins for most early-career engineers, so for many people this is all the tax planning there is.
+
+You can't arrange it alone. The money has to go through payroll. Paying in yourself and calling it your employer's contribution doesn't work.
+
+Here's what it saves on a basic of ₹9,00,000 a year. That's the ₹18 lakh offer from [chapter 6](/articles/personal-finance-india/worked-example), where the top slab is 15%. The last column applies only once total income is above ₹24 lakh.
+
+| Employer NPS rate | Annual contribution | Tax saved in the 15% slab | Tax saved in the 30% slab |
+|---:|---:|---:|---:|
+| 10% | ₹90,000 | ₹14,040 | ₹28,080 |
+| **14% (maximum)** | **₹1,26,000** | **₹19,656** | **₹39,312** |
+
+**The money usually comes out of your own pay.** Most employers that offer NPS fit it inside your existing cost-to-company (<Term>CTC</Term>) and shrink your special allowance to match. So you give up cash now, minus the tax on it, for savings you can't touch until 60. [Chapter 6 works through that trade](/articles/personal-finance-india/worked-example#step-6-variant-what-employer-nps-does).
+
+<More title="All three deductions, with section numbers">
+
+Under the Income-tax Act, 2025, NPS deductions sit mostly in **Section 124** (formerly Section 80CCD), with your own basic contribution under Section 123.
 
 | Provision | Old number | What it covers | Limit | Old regime | **New regime** |
 |---|---|---|---|---|---|
-| **124(1)** | 80CCD(1) | **Your own** contribution | Within the ₹1.5 lakh Section 123 (80C) ceiling | ✅ | ❌ |
-| **124(1B)** | 80CCD(1B) | **Your own** contribution, additional | ₹50,000 **over and above** ₹1.5 lakh | ✅ | ❌ |
-| **124(2)** | 80CCD(2) | **Employer's** contribution | **14% of Basic + DA** | ✅ | ✅ |
+| **123** | 80CCD(1) | **Your own** contribution | Within the ₹1.5 lakh Section 123 (80C) ceiling | ✅ | ❌ |
+| **124(3)** | 80CCD(1B) | **Your own** contribution, additional | ₹50,000 **over and above** ₹1.5 lakh | ✅ | ❌ |
+| **124(1) and 124(2)** | 80CCD(2) | **Employer's** contribution (private sector) | Share of Basic + Dearness Allowance (DA) | ✅ **10%** | ✅ **14%** |
 
-### Section 124(2) is the important one
+**The ₹7.5 lakh cap:** employer contributions to Employees' Provident Fund (<Term>EPF</Term>) + NPS + superannuation combined, above ₹7,50,000 a year, become a taxable perquisite in both regimes.
 
-It is **the only significant investment-linked deduction that survives in the new regime.** Since the new regime is the default and wins for most early-career engineers, this is, for many people, the entire remaining tax-planning surface.
+</More>
 
-It is also not a deduction you can arrange yourself. The employer must actually *contribute*: NPS has to exist as a payroll component and the money has to reach your PRAN. Declaring your own contribution as the employer's does not convert it. One question to payroll settles both halves of that:
+## 8.4 At 60, two rulebooks disagree
 
-> *"Does the company offer NPS as a payroll component under Section 124(2), and is the contribution on top of my CTC or carved out of it?"*
+How much you can withdraw depends on how much you've built up. These are the pension regulator's rules, relaxed on 16 December 2025 for non-government subscribers:
 
-**At a ₹9,00,000 Basic, the answers are worth:**
-
-| Employer NPS rate | Annual contribution | Tax saved at 30% + 4% cess |
-|---:|---:|---:|
-| 0% | ₹0 | ₹0 |
-| 10% | ₹90,000 | ₹28,080 |
-| **14% (maximum)** | **₹1,26,000** | **₹39,312** |
-
-Most Indian employers that offer NPS restructure it **within** existing CTC; the special allowance shrinks by the NPS amount. So the real trade is: **cash today, minus tax, versus a locked contribution until 60.** See [§6, Step 6](/articles/personal-finance-india/worked-example#step-6-variant-what-employer-nps-does) for the full arithmetic.
-
-**Note the ₹7.5 lakh cap:** employer contributions to EPF + NPS + superannuation combined, above ₹7,50,000 a year, become a taxable perquisite in both regimes.
-
----
-
-## 8.4 Exit at 60: and the rule mismatch
-
-This is the most confusing area in NPS as of August 2026, because **the regulator and the tax law currently disagree.**
-
-### What PFRDA permits (from 16 December 2025)
-
-The **NPS Exit and Withdrawal (Amendment) Regulations, 2025**, notified on 16 December 2025, significantly relaxed exit rules for non-government subscribers:
-
-| Corpus at exit | Lump sum permitted | Annuity required |
+| What you have at exit | Cash you can take | Annuity required |
 |---|---|---|
 | Up to **₹8 lakh** | **100%** | None |
-| Above **₹12 lakh**, with **15+ years** in NPS | **Up to 80%** | 20% |
-| Otherwise | Up to 60% | 40% |
+| **₹8–12 lakh** | Up to **₹6 lakh**, or up to 80% | With the ₹6 lakh: an annuity, or periodic payouts over at least 6 years. With 80%: at least 20% |
+| Above **₹12 lakh** | **Up to 80%** | At least 20% |
 
-Lump sums may also be taken through **Systematic Lump Sum Withdrawal (SLW)** or **Systematic Unit Redemption (SUR)** rather than as a single payment.
+The tax law hasn't caught up.
 
-**Previously**, non-government subscribers could withdraw at most 60%, with 40% mandatorily annuitised.
+<Callout type="warning" title="You can withdraw 80%, but only 60% is tax-free">
 
-### What the tax law exempts
+The regulator allows an 80% lump sum in specified cases. The tax exemption still covers **60%**. On the face of the current rules, **the extra 20% would be taxed at your slab rate**. No amendment had fixed this as of December 2026.
 
-The income-tax exemption for the NPS lump sum (formerly Section 10(12A)) covers **60% of the corpus**.
+If you're close to leaving NPS, check both the tax rules and the regulator's circulars as they stand then. Don't rely on either one alone.
 
-> **The mismatch, as at August 2026:** PFRDA permits an 80% lump sum in specified cases; the tax exemption still covers 60%. On the face of the current provisions, **withdrawing the additional 20% would be taxable at your slab rate.** The two frameworks have not been reconciled, and no clarifying amendment had been notified as at August 2026.
->
-> This is a live issue. If you are approaching exit, verify the position against the then-current tax provisions and PFRDA circulars rather than relying on either rule in isolation.
+</Callout>
 
-### Annuity taxation
+### The compulsory pension
 
-The annuity purchase itself is not taxed. The **monthly pension you subsequently receive is fully taxable at your slab rate** as income. There is no exemption on annuity income.
+Buying the annuity isn't taxed. The monthly pension it pays is **fully taxed at your slab rate**.
 
-So NPS is **EET**, not EEE: Exempt on contribution, Exempt on accumulation, **partly Taxed** on exit (60% of the lump sum exempt, the annuity stream fully taxed).
+Rates have historically been around 6%–7% for a life annuity that doesn't return your money at the end. So ₹40 lakh might buy you ₹2.4 lakh a year. You'd get the same ₹2.4 lakh in year 25, when it buys much less.
 
----
+<More title="When you can exit, and ways to take the cash">
+
+- The rules above are for a normal exit. If you joined through your job, that means reaching your retirement age, usually around 60. Otherwise it's age 60 or 15 years' subscription. **The 15-year route is not available for schemes you subscribed to through your job.**
+- You may stay invested up to age 85.
+- Lump sums may also be taken through **Systematic Lump Sum Withdrawal (SLW)** or **Systematic Unit Redemption (SUR)** rather than as a single payment.
+- The exit rules come from the **NPS Exit and Withdrawal (Amendment) Regulations, 2025**, notified on 16 December 2025. The 60% tax exemption was formerly Section 10(12A).
+- The annuity provider sets the price, at prevailing rates.
+- In tax shorthand, NPS is <Term>EET</Term>, not <Term>EEE</Term>: exempt on contribution, exempt on accumulation, **partly taxed** on exit.
+
+</More>
 
 ## 8.5 Exit before 60, and partial withdrawal
 
-### Premature exit
+Leaving early flips the numbers against you. **At least 80% must buy an annuity, and you get at most 20% in cash.** The exception is a small balance: at ₹5 lakh or less, you can withdraw everything.
 
-If you exit before 60, the ratio inverts: **only 20% may be taken as a lump sum, and 80% must be annuitised.** A full withdrawal is permitted where the corpus is below a specified small-value threshold.
+So treat money you put into Tier I as gone until 60.
 
-This is a severe constraint and is the principal reason to treat NPS Tier I contributions as genuinely irreversible.
+There's a small emergency door. After **3 years**, you can take out up to **25% of your own contributions**, tax-free, for certain needs such as medical treatment or buying a home. Your employer's money and the growth don't count towards that 25%. If your employer pays in and you don't, there's nothing to draw on.
 
-### Partial withdrawal (Tier I, while still invested)
+If you die before 60, your nominee or legal heir receives the whole balance, free of tax. They don't have to buy an annuity.
 
-Permitted subject to:
-- **3 years** of membership
-- Maximum **25% of your own contributions**, not the employer's, and not the accumulated returns
-- Maximum **three times** over the life of the account
-- Only for specified purposes: higher education or marriage of children, purchase or construction of a first house, treatment of specified critical illnesses, disability, skill development, or establishing a venture
+<More title="The conditions for a partial withdrawal">
+
+- Maximum **25% of your own contributions** each time, not the employer's, and not the accumulated returns
+- Maximum **four times** before age 60, at least **4 years apart**
+- After **3 years** in the scheme
+- Only for listed purposes, such as children's higher education or marriage, buying or building a home (once), medical treatment, or repaying a loan from a regulated lender
 
 Partial withdrawals within these limits are tax-exempt.
 
-### On death
-
-The entire accumulated corpus is paid to the nominee or legal heir, and is **exempt from tax**. There is no compulsory annuitisation on death before 60.
-
----
+</More>
 
 ## 8.6 Tier II
 
-- **No lock-in, no exit load, no deduction** for private-sector employees.
-- Same four asset classes, same fund managers, same low fees.
-- **Taxation is the practical problem:** there is no explicit statutory provision defining the capital gains treatment of Tier II withdrawals for private-sector subscribers, and practice varies between treating gains as capital gains and treating them as income from other sources at slab rate. The conservative reading is slab rate.
-- Because of this ambiguity, Tier II is generally used by people who specifically want NPS's cost structure and are content with the uncertainty, rather than as a default alternative to mutual funds.
+You can withdraw whenever you like, there's no exit fee, and up to **100%** can go into shares. The fund managers and asset classes are the same as Tier I.
 
----
+Tax is the practical problem. No rule clearly says how private-sector withdrawals are taxed. Some people treat the profit as a capital gain, others as ordinary income at their slab rate. The cautious reading is slab rate.
 
 ## 8.7 NPS versus EPF versus mutual funds
 
-Stated as a comparison of mechanics, not a ranking.
+Each one is best at something, and none wins outright.
+
+- **NPS is best on the way in** if you're in the new regime, and worst on the way out. That's the compulsory annuity and the tax on it.
+- **Your provident fund (EPF) has the cleanest tax.** It's fully exempt after five years. The return is declared for you, 8.25% for 2025-26, with only limited exposure to shares.
+- **Equity mutual funds are easiest to get out of.** You can sell at any time. They get no deduction in the new regime, but long-term gains are taxed at 12.5%, which compares well with slab-rate tax on an annuity.
+
+Your choice depends on your tax slab, whether your employer offers NPS, and how much it would bother you not to be able to reach the money.
+
+<More title="The full three-way comparison">
 
 | | **EPF** | **NPS Tier I** | **Equity mutual fund** |
 |---|---|---|---|
 | Who contributes | You + employer, mandatory | You and/or employer, voluntary | You |
-| Return | **Declared**: 8.25% for FY 2025-26 | **Market-linked**, equity capped at 75% | Market-linked, no cap |
-| Cost | No explicit fee to you | ~0.03%–0.09% PFM fee + CRA charges | 0.05%–0.20% index; 0.5%–2.0% active |
-| Liquidity | Advances on specified grounds; full exit on 2 months' unemployment | Age 60; 25% of own contributions after 3 years on specified grounds | T+2 to T+3, any time |
-| Deduction: old regime | Section 123, within ₹1.5 lakh | Sections 124(1), 124(1B), 124(2) | ELSS only, within ₹1.5 lakh |
+| Return | **Declared**: 8.25% for FY 2025-26 | **Market-linked**, equity capped at 75% (80%–100% in MSF schemes) | Market-linked, no cap |
+| Cost | No explicit fee to you | 0.04%–0.12% direct, 0.24%–0.32% via a distributor, + CRA charges | 0.05%–0.30% index; 0.5%–2.0% active |
+| Liquidity | About 75% of the balance after 12 months' membership, on specified grounds; full exit after 12 months' unemployment | Age 60 (or 15 years outside employer schemes); up to 25% of own contributions on listed grounds | T+2 to T+3 (two to three working days after you sell), any time |
+| Deduction: old regime | Section 123, within ₹1.5 lakh | Sections 123, 124(1), 124(3) | <Term>ELSS</Term> only, within ₹1.5 lakh |
 | Deduction: **new regime** | Employer share not taxable | **Section 124(2): 14% of Basic+DA** | **None** |
-| Tax at exit | **Fully exempt** after 5 years | 60% of lump sum exempt; annuity fully taxed | 12.5% LTCG above ₹1.25 lakh/yr |
-| Forced annuity | No | **Yes** | No |
+| Tax at exit | **Fully exempt** after 5 years | Up to 60% of corpus exempt; annuity fully taxed | 12.5% <Term>LTCG</Term> above ₹1.25 lakh/yr |
+| Forced annuity | No | **At least 20%** above ₹12 lakh | No |
 | Nominal risk of loss | None | Yes | Yes |
 
-### The trade-offs, stated
-
-- **NPS has the best contribution-stage tax treatment in the new regime and the worst exit-stage treatment** of the three, because of the mandatory annuity and its full taxability.
-- **EPF has the cleanest tax profile**: genuinely exempt at exit after five years, but a fixed, administratively-declared return with no equity participation beyond EPFO's own limited ETF allocation.
-- **Equity mutual funds have the worst contribution-stage treatment** in the new regime (none at all) and by far the best liquidity, with a 12.5% long-term rate that compares favourably to slab-rate annuity income.
-
-There is no dominant option. The choice turns on your marginal rate, whether your employer offers NPS, and how much you value liquidity, none of which a document can determine for you.
-
----
+</More>
 
 ## 8.8 Related schemes
 
-**NPS Vatsalya** is an NPS account for a minor, opened and operated by a parent or guardian, converting into a standard Tier I account when the child turns 18. The **Unified Pension Scheme (UPS)** is an assured-payout alternative to NPS available only to central government employees, and the **Atal Pension Yojana (APY)** is a small guaranteed-pension scheme (₹1,000–₹5,000/month) for the unorganised sector whose eligibility rules exclude income-tax payers.
+You'll see a few similar names. None of them is the box on your payroll form.
 
----
+<More title="NPS Vatsalya, UPS and Atal Pension Yojana">
 
-## 8.9 Checklist
+- **NPS Vatsalya** is an NPS account for a minor, opened and operated by a parent or guardian. It converts into a standard Tier I account when the child turns 18.
+- The **Unified Pension Scheme (UPS)** is an assured-payout alternative to NPS designed for central government employees.
+- The **Atal Pension Yojana (<Term id="APY_PENSION">APY</Term>)** is a small guaranteed-pension scheme (₹1,000–₹5,000/month) for the unorganised sector. Its eligibility rules exclude income-tax payers.
+
+</More>
+
+## 8.9 Before you tick the box
+
+<OneThing
+  title="Ask payroll whether they offer employer NPS"
+  message={`Hi, I have a question about NPS.
+
+1. Does the company offer NPS as a payroll component under Section 124(2) (the old 80CCD(2))?
+2. If so, is the contribution on top of my CTC, or carved out of it?
+3. What percentage of Basic can I choose, and when can I opt in?`}
+>
+  Many employers don't offer it, and many that do won't mention it. Asking doesn't commit you to anything. If it's carved out of your pay, weigh the tax saved against the lock-in before you say yes.
+</OneThing>
+
+<More title="The full checklist">
 
 - [ ] Find out whether your employer offers **NPS under Section 124(2)**; many do not, and many that do make it opt-in and do not advertise it
 - [ ] If it is offered, establish whether the contribution is **added to** or **carved out of** your CTC
 - [ ] Open a PRAN and confirm your **investment choice**; the default is LC50 (Moderate), which may not be what you would pick
-- [ ] Note that Tier I money is **inaccessible until 60**, with narrow exceptions
+- [ ] Note that Tier I money is **locked until 60** (or for 15 years outside employer schemes), with narrow exceptions
 - [ ] File a **nomination** on the PRAN
-- [ ] Understand before contributing that a portion of the exit corpus is **compulsorily annuitised** and that annuity income is fully taxable
+- [ ] Understand before contributing that above ₹12 lakh, at least 20% of the exit corpus is **compulsorily annuitised**, and that annuity income is fully taxable
+
+</More>
+
+All of this assumes you reach 60 in good health with your savings intact. [Chapter 9](/articles/personal-finance-india/insurance) is about protecting them if a hospital bill or something worse arrives first.
