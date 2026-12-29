@@ -13,7 +13,7 @@ import AIC from '@/images/logos/AIC.png'
 import LG from '@/images/logos/lg.png'
 import INDIAAI from '@/images/logos/indiaai.png'
 import SONY from '@/images/logos/sony.png'
-import STRIPE from '@/images/logos/stripe.svg'
+import STRIPE from '@/images/logos/stripe.jpg'
 import BLS from '@/images/logos/bls.png'
 
 import SERC from '@/images/logos/SERC.png'
